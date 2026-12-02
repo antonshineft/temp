@@ -128,20 +128,19 @@ QA scan for Week 4: 63 frames and 265 text layers, all copy from the brief apart
 
 ## Flags
 
-0. **Illustrations need clinical review.** They are simplified line drawings:
+1. **AI images.** The photos below were generated with OpenArt (GPT Image 2.5 Sunburst) and saved to OpenArt › Personal Project. They contain no faces, labels or legible text.
+   - **Week 1:** hands and notebook (Three Questions); home-office desk with headset (Behind the Message).
+   - **Weeks 2–4:** preconception flat-lay, unlabelled medicine bottle, phone on a sofa, notebook in bed, blood tube in a rack, hands at a kitchen table, embryology lab, pencil and eraser.
+
+   **Behind the Message especially:** the brief asks for approved photos of the patient services team working remotely. The desk photo is a stand-in, so please swap in real team photos if they're available.
+
+   OpenArt use: 10 images at 40 credits each (GPT Image 2.5 Sunburst, high, 2K), about 400 credits.
+2. **Illustrations need clinical review.** These are simplified line drawings, built by hand rather than with AI:
    - the reproductive anatomy schematic (Cervical Health)
    - the ovary/follicle schematic (AMH, Egg Freezing B3)
    - the egg-cell drawings (Egg Freezing B), where the polar body is used to show a mature egg
-4. **Calendar day numbers** (Dates Can Move B) are illustrative cycle days 1–14, not real dates.
-5. **Pre-Pregnancy copy is set twice:** as the static post and as the optional carousel, in each version, so RMA can pick either.
-
-1. **AI images.** The photos below were generated with OpenArt (GPT Image 2.5 Sunburst) and saved to OpenArt › Personal Project. They contain no faces, labels or legible text.
-   - **Three Questions:** hands and notebook.
-   - **Behind the Message:** home-office desk with headset.
-   - **Generated for weeks 2–4:** preconception flat-lay, unlabelled medicine bottle, phone on a sofa, notebook in bed, blood tube in a rack, hands at a kitchen table, embryology lab, pencil and eraser.
-
-   OpenArt use: 10 images at 40 credits each (GPT Image 2.5 Sunburst, high, 2K), about 400 credits. The illustrations were drawn by hand rather than with Recraft (170 credits each).
-
-   **Behind the Message especially:** the brief asks for approved photos of the patient services team working remotely. The desk photo is a stand-in, so please swap in real team photos if they're available.
-2. **Added label:** the REI cover credit line naming Dr. George (see fact-check 1).
-3. **Behind the Message** follows the brief's steps. It makes no promises about response time or appointment workflow, but the internal note asks to confirm RMA's actual intake sequence before finalizing.
+3. **Added label:** the REI cover credit line naming Dr. George (see fact-check 1).
+4. **Behind the Message** follows the brief's steps. It makes no promises about response time or appointment workflow, but the internal note asks to confirm RMA's actual intake sequence before finalizing.
+5. **Calendar day numbers** (Dates Can Move B) are illustrative cycle days 1–14, not real dates.
+6. **Pre-Pregnancy is set twice in each version:** as the static post and as the optional carousel, so RMA can pick either.
+7. **Question Box Story 3** leaves its lower half empty for the real Instagram question sticker, added in the app. Text stays out of the top 250 px and bottom 340 px safe zones.
