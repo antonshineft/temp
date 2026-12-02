@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="640" viewBox="0 0 600 640" fill="none" stroke="#003887" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <!-- fallopian tubes -->
+  <path id="tube-l" d="M186 178 C150 150 118 140 92 150 C78 156 70 168 66 182"/>
+  <path d="M66 182 q-16 -6 -26 -2 M66 182 q-18 4 -24 14 M66 182 q-4 12 -2 26" stroke-width="4"/>
+  <path id="tube-r" d="M414 178 C450 150 482 140 508 150 C522 156 530 168 534 182"/>
+  <path d="M534 182 q16 -6 26 -2 M534 182 q18 4 24 14 M534 182 q4 12 2 26" stroke-width="4"/>
+  <!-- ovaries -->
+  <ellipse id="ovary-l" cx="112" cy="236" rx="42" ry="27" transform="rotate(-18 112 236)"/>
+  <ellipse id="ovary-r" cx="488" cy="236" rx="42" ry="27" transform="rotate(18 488 236)"/>
+  <path d="M150 226 C165 218 175 210 186 200" stroke-width="4"/>
+  <path d="M450 226 C435 218 425 210 414 200" stroke-width="4"/>
+  <!-- uterus (fundus to isthmus) -->
+  <path id="uterus" d="M262 372 C226 334 186 268 182 186 C180 140 230 128 300 128 C370 128 420 140 418 186 C414 268 374 334 338 372"/>
+  <!-- uterine cavity -->
+  <path id="cavity" d="M228 196 C262 212 338 212 372 196 C356 258 326 318 306 362 L294 362 C274 318 244 258 228 196 Z" stroke-width="4"/>
+  <!-- cervix -->
+  <path id="cervix" d="M262 372 L262 438 C262 452 282 458 300 458 C318 458 338 452 338 438 L338 372"/>
+  <path id="canal" d="M300 362 L300 452" stroke-width="4"/>
+  <!-- vagina -->
+  <path id="vagina-l" d="M262 410 C246 412 236 420 236 440 C236 500 238 556 240 612"/>
+  <path id="vagina-r" d="M338 410 C354 412 364 420 364 440 C364 500 362 556 360 612"/>
+</svg>

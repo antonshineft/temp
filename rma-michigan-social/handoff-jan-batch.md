@@ -6,6 +6,7 @@ Figma: Sandbox page, below the December batch.
 - Source images are in "Source images — January", to the right of the weeks.
 - Week 1: https://www.figma.com/design/4EVDWThiP9h3nuSMMQoArn/RMA-of-Michigan--Anton-?node-id=421-15189
 - Week 2: https://www.figma.com/design/4EVDWThiP9h3nuSMMQoArn/RMA-of-Michigan--Anton-?node-id=428-18842
+- Week 3: https://www.figma.com/design/4EVDWThiP9h3nuSMMQoArn/RMA-of-Michigan--Anton-?node-id=433-24575
 
 The system carries over from November and December:
 - Type: Lora for headings and body, DM Sans for the one credit line.
@@ -33,8 +34,10 @@ A hidden, locked frame on the Sandbox page, "_January build helpers (code, hidde
 | 2 | Before You Try to Conceive: What Should Actually Be Reviewed? (7) | A, B, C | Built, QA passed |
 | 2 | Don't Stop a Medication Because You're Trying to Conceive (6, or static) | A carousel, B static, C carousel | Built, QA passed |
 | 2 | Fertility Question Box (feed + 4 Stories, 1080×1920) | A, B, C | Built, QA passed |
-| 3 | Cervical Health Awareness Month (6), Endometriosis (7), AMH Explained (6) | | Next |
-| 4 | Egg Freezing (8), Why Treatment Dates Can Move (7), National Pre-Pregnancy Awareness Month (static + 5) | | To do |
+| 3 | Cervical Health Awareness Month (6) | A, B, C | Built, QA passed |
+| 3 | Endometriosis: What Should You Actually Bring Up With a Fertility Doctor? (7) | A, B, C | Built, QA passed |
+| 3 | AMH Explained (6) | A, B, C | Built, QA passed |
+| 4 | Egg Freezing (8), Why Treatment Dates Can Move (7), National Pre-Pregnancy Awareness Month (static + 5) | | Next |
 
 ## Week 1: versions, Taste Engine and Impeccable
 
@@ -72,6 +75,24 @@ Instagram Stories: text stays below y 250 (profile bar), and logo and text stay 
 
 QA scan for Week 2: 49 frames and 141 text layers, all matching the brief. The logo is placed correctly everywhere. Four display-headline widows were found: two fixed, two accepted as single long words.
 
+## Week 3: versions, Taste Engine and Impeccable
+
+Illustrations: the uterus/cervix/vagina diagram and the ovary-with-follicles drawing are hand-built vector line art, not AI images. They are simplified schematics, so the clinical team should check them. The source SVGs are in `jan-build/illustrations/`.
+
+| Version | Taste Engine said | Impeccable review | Change |
+|---|---|---|---|
+| Cervical · A, illustration-led | Section layouts. | The navy cover carries the diagram in white with the cervix filled. Slide 2 labels Uterus, Cervix and Vagina, the words from the slide's own sentence. Screening slides make no fertility claim. | None. |
+| Cervical · B, the diagram carries through | Section layouts / alignments: one structural idea. | The same drawing sits in the same corner of every slide with the cervix filled, so the series feels anchored, as the brief asks for a simple anatomical illustration. The widow rule had shrunk the slide 4 heading. | Slide 4 heading set at 52 in its column, 3 lines. |
+| Cervical · C, poster type | Title/Body/CTA stack. | Lead-in plus phrase at scale. | Cover re-wrapped to 92 so "Health." isn't alone. |
+| Endometriosis · A, photo-led (notebook, hot-water bottle) | Section layouts. | The photo is calm, not dramatic, and cropped so no face shows. The topics use icons for symptoms, history, cycle, goals and options, as the brief asks: "icons to distinguish symptoms, medical history, and questions". | Cover subhead restored to 64 after the widow rule shrank it, then re-wrapped. |
+| Endometriosis · B, appointment notebook | No side-tab accents: the tabs are the notebook's structure, not a stripe on a card. | Five icon tabs, one per topic; the active tab joins the white page, like a real tabbed notebook. It reads as an appointment-prep resource. The text first sat high on the page. | Page text centred. |
+| Endometriosis · C, bold poster | Title/Body/CTA stack. | "Endometriosis:" at 128 for the bold, straightforward cover the brief asks for. | None. |
+| AMH · A, photo-led (blood tube) | Section layouts. | The tube and rack carry no labels, values or ranges, so no lab results are fabricated. | None. |
+| AMH · B, follicle illustration | Section layouts. | The ovary drawing shows developing follicles: the dashed ring is the surrounding cells, the dot the egg. It sits on every slide and illustrates "cells surrounding developing ovarian follicles". No AMH numbers anywhere. | Cover drawing scaled down to clear the headline. |
+| AMH · C, poster type | Typographic play: the variation is scale only, applied to the whole word. | "AMH" at 360 as the cover's anchor; inner slides use lead-in plus phrase. | "AMH" pulled inside the margins (it was 1043 px wide). |
+
+QA scan for Week 3: 57 frames and 134 text layers, all copy from the brief except the three diagram labels, which are the copy's own words. Logos are placed correctly and no illustration crosses y 1060. Three cover widows and one margin overflow were fixed.
+
 ## Fact-check and suggestions (for RMA to decide; the graphics use the brief's copy as written)
 
 1. **REI brief note: "Dr. Jenny George is *the* Reproductive Endocrinologist at RMA."** Dr. Dana Siegel's spotlight (Sept–Oct page) carries the same title, "Reproductive Endocrinologist". Dr. Brad T. Miller is listed as Founder and Medical Director. The REI cover credits Dr. George as "Dr. Jenny S. George, Reproductive Endocrinologist", which is an added label: confirm it, or remove it if the post should feature all physicians.
@@ -87,6 +108,8 @@ QA scan for Week 2: 49 frames and 141 text layers, all matching the brief. The l
 8. **AMH title mismatch.** The brief's heading is "What This Fertility Blood Test Can (and Can't) Tell You". The slide copy (used in the graphics) is "What Can This Fertility Blood Test Actually Tell You?".
 
 ## Flags
+
+0. **Illustrations need clinical review:** the reproductive anatomy schematic (Cervical Health) and the ovary/follicle schematic (AMH) are simplified line drawings.
 
 1. **AI images.** The photos below were generated with OpenArt (GPT Image 2.5 Sunburst) and saved to OpenArt › Personal Project. They contain no faces, labels or legible text.
    - **Three Questions:** hands and notebook.
