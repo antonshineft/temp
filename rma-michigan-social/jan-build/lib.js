@@ -2,7 +2,7 @@
 const C={NAVY:'#003887',DEEP:'#062D50',W:'#FFFFFF',MIST:'#ECF1F8',LINE:'#D6DDE8',INK:'#1A1A2E',BODY:'#3A3A4A',GREY:'#6E7482',SAND:'#FFF8F1'};
 const hex=h=>({r:parseInt(h.slice(1,3),16)/255,g:parseInt(h.slice(3,5),16)/255,b:parseInt(h.slice(5,7),16)/255});
 const S=(h,op)=>[{type:'SOLID',color:hex(h),opacity:op==null?1:op}];
-const q=s=>s.replace(/'/g,'’').replace(/OB\/GYN/g,'OB/'+String.fromCharCode(0x2060)+'GYN');
+const q=s=>s.replace(/'/g,'’').replace(/OB\/GYN/g,'OB/'+String.fromCharCode(0x2060)+'GYN').replace(/Pre-Pregnancy/g,'Pre-'+String.fromCharCode(0x2060)+'Pregnancy');
 const LS=String.fromCharCode(0x2028);
 const bot=n=>n.y+n.height;
 async function init(){
@@ -20,7 +20,7 @@ function fontOf(t){return t.fontName===figma.mixed?t.getRangeFontName(0,1):t.fon
 function wordW(t){let m=0; const tmp=figma.createText(); tmp.fontName=fontOf(t); tmp.fontSize=t.fontSize===figma.mixed?t.getRangeFontSize(0,1):t.fontSize; tmp.letterSpacing=t.letterSpacing===figma.mixed?{unit:'PERCENT',value:0}:t.letterSpacing; for(const w of t.characters.split(/\s+/)){ if(!w) continue; tmp.characters=w; if(tmp.width>m) m=tmp.width; } tmp.remove(); return Math.ceil(m)+4;}
 function bal(t,minFrac){const W0=t.width,H0=t.height; let lo=Math.max(Math.round(W0*(minFrac||.55)),wordW(t)),hi=Math.round(W0); if(lo>=hi) return t; while(hi-lo>3){const m=Math.round((lo+hi)/2); t.resize(m,t.height); if(t.height>H0+0.5) lo=m; else hi=m;} t.resize(hi,t.height); return t;}
 function isWidow(t){const w=t.characters.trim().split(/\s+/); if(w.length<3) return false; const tmp=t.clone(); t.parent.appendChild(tmp); tmp.characters=t.characters.trim().slice(0,t.characters.trim().lastIndexOf(' ')); tmp.resize(t.width,tmp.height); const r=lines(tmp)<lines(t); tmp.remove(); return r;}
-function noWidow(t,minSize){if(t.characters.trim().split(/\s+/).length<=3) return t; const w0=t.width, s0=t.fontSize; if(!isWidow(t)) return t; for(let f=0.96;f>=0.7;f-=0.04){ t.resize(Math.round(w0*f),t.height); if(t.width>=wordW(t) && !isWidow(t)) return t; } t.resize(w0,t.height); let sz=s0; const floor=Math.max(minSize||20,Math.round(s0*0.75)); while(isWidow(t) && sz>floor){ sz-=2; t.fontSize=sz; } if(isWidow(t)) t.fontSize=s0; return t;}
+function noWidow(t,minSize){if(t.characters.trim().split(/\s+/).length<=3) return t; const w0=t.width, s0=t.fontSize; if(!isWidow(t)) return t; for(let f=0.96;f>=0.7;f-=0.04){ t.resize(Math.round(w0*f),t.height); if(t.width>=wordW(t) && !isWidow(t)) return t; } t.resize(w0,t.height); let sz=s0; const floor=Math.max(minSize||20,Math.round(s0*0.9)); while(isWidow(t) && sz>floor){ sz-=2; t.fontSize=sz; } if(isWidow(t)) t.fontSize=s0; return t;}
 function lines(t){return Math.round(t.height/(t.fontSize*(t.lineHeight.unit==='PERCENT'?t.lineHeight.value/100:t.lineHeight.value/t.fontSize)));}
 function IMG(p,hash,iw,ih,crop,x,y,w,h,fx,fy,name){let [cx,cy,cw,ch]=crop||[0,0,iw,ih]; const ar=w/h;
   if(cw/ch>ar){const nw=ch*ar; cx+=(cw-nw)*(fx==null?.5:fx); cw=nw;} else {const nh=cw/ar; cy+=(ch-nh)*(fy==null?.5:fy); ch=nh;}

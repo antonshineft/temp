@@ -44,7 +44,7 @@ A hidden, locked frame on the Sandbox page, "_January build helpers (code, hidde
 
 ## Week 1: versions, Taste Engine and Impeccable
 
-Each version got a Taste Engine `lookup_slop` check and an Impeccable craft-floor review of the rendered frames. "Change" records what was fixed after the first render.
+Each version got an Impeccable craft-floor review of the rendered frames. Taste Engine `lookup_slop` checks were run per concept, and versions that share a pattern (for example the C poster rows) share one lookup. "Change" records what was fixed after the first render.
 
 | Version | Taste Engine said | Impeccable review | Change |
 |---|---|---|---|
@@ -100,17 +100,32 @@ QA scan for Week 3: 57 frames and 134 text layers, all copy from the brief excep
 
 | Version | Taste Engine said | Impeccable review | Change |
 |---|---|---|---|
-| Egg Freezing · A, photo-led (embryology lab) | Section layouts. | Microscope, cryo tank with vapour, pipette over a dish; no labels or screens. The steps use icons for egg, syringe, procedure, microscope, snowflake and flask. | None. |
-| Egg Freezing · B, step by step (brief: "an egg cell and the freezing process") | Section layouts: one structural idea. | The drawn egg cell moves through each stage: one mature egg, then the ovary with follicles (stimulation), then three retrieved eggs. At evaluation the immature egg (no polar body) fades and the mature eggs get a check. Frozen eggs get a frost ring and a snowflake; at fertilization a sperm approaches. Minimal text per slide, as asked. | None. |
+| Egg Freezing · A, photo-led (embryology lab) | Section layouts (same lookup as the other photo-led A rows). | Microscope, cryo tank with vapour, pipette over a dish; no labels or screens. The steps use icons for egg, syringe, procedure, microscope, snowflake and flask. | None. |
+| Egg Freezing · B, step by step (brief: "an egg cell and the freezing process") | Weak matches only (0.39): typographic play and slide-to-slide continuity. No anti-pattern flagged; the continuity dimension is what the concept delivers. | The drawn egg cell moves through each stage: one mature egg, then the ovary with follicles (stimulation), then three retrieved eggs. At evaluation the immature egg (no polar body) fades and the mature eggs get a check. Frozen eggs get a frost ring and a snowflake; at fertilization a sperm approaches. Minimal text per slide, as asked. | None. |
 | Egg Freezing · C, poster type | Title/Body/CTA stack. | The closing splits "…an option for the future," / "but it cannot guarantee a future pregnancy." so the guarantee caveat is the big line. | None. |
 | Dates Can Move · A, photo-led (pencil and eraser) | Section layouts. | The eraser makes the point without a calendar or scheduling look. A plant crossed the headline. | Soft white scrim behind the headline. |
-| Dates Can Move · B, the calendar shifts (brief's calendar concept; the New Year B calendar language you liked) | Hero-to-next transition: the same calendar on every slide, only the blocks change. | A two-week grid. Monitoring visits (activity, then ultrasound and blood-test icons) lead to the next-step block on day 9. On slide 5 it moves to day 11, with a dashed "moved from" outline and an arrow. The day numbers 1–14 are illustrative only, not real dates. There are no event labels, so it doesn't read as a scheduling announcement. | None. |
+| Dates Can Move · B, the calendar shifts (brief's calendar concept; the New Year B calendar language you liked) | Section layouts, side-tab accents and slide-to-slide continuity (0.46). No side-tab accents; the same calendar on every slide gives the continuity. | A two-week grid. Monitoring visits (activity, then ultrasound and blood-test icons) lead to the next-step block on day 9. On slide 5 it moves to day 11, with a dashed "moved from" outline and an arrow. The day numbers 1–14 are illustrative only, not real dates. There are no event labels, so it doesn't read as a scheduling announcement. | None. |
 | Dates Can Move · C, poster type | Title/Body/CTA stack. | "Dates Can Move." at 170 on the cover. | None. |
 | Pre-Pregnancy · A, photo-led (static + carousel) | Section layouts. | Two people at a kitchen table with an open notebook: no pregnancy imagery, as the brief asks. The questions use a question icon as the bullet. "Pre-Pregnancy" broke at the hyphen. | A word joiner keeps "Pre-Pregnancy" together. The fade was extended under the static's body line, and lead lines were re-wrapped so "Month." isn't alone. |
-| Pre-Pregnancy · B, appointment notes (brief: "appointment-notes concept, with highlighted questions") | Card checks: no side-tab accents. | A sand note card (the RMA note colour), one conversation per card. The questions carry a light navy highlighter, the established RMA emphasis. The headline highlight on the static sat across two lines and read as a block. | Headline highlight removed; questions keep theirs; content centred on the card. |
+| Pre-Pregnancy · B, appointment notes (brief: "appointment-notes concept, with highlighted questions") | Weak matches only (0.34): contact-form layout and side-tab accents. The card has none. | A sand note card (the RMA note colour), one conversation per card. The questions carry a light navy highlighter, the established RMA emphasis. The headline highlight on the static sat across two lines and read as a block. | Headline highlight removed; questions keep theirs; content centred on the card. |
 | Pre-Pregnancy · C, poster type | Title/Body/CTA stack. | One conversation per slide at scale. Slide 4 ran 2 px past the safe line. | Slide 4 title set to 96. |
 
 QA scan for Week 4: 63 frames and 265 text layers, all copy from the brief apart from the illustrative calendar day numbers. Logos are placed correctly. Lead-line widows and two safe-line overruns were fixed.
+
+## Final QA (all four weeks, after every fix)
+
+One scan over the four week sections found 0 issues across 220 frames and 665 text layers. It checked:
+
+- **Coverage:** every string in `jan-build/copy.json` appears in each A, B and C row.
+- **No added text:** nothing outside the brief apart from the diagram labels, the "?" glyphs and the REI credit line. Multi-paragraph bodies are set as one text layer, which is why they read as joined strings.
+- **Safe zone:** no layer other than photos and fades below y 1060 (Stories: above the bottom 340 px).
+- **Logo:** one RMA logo per frame, centred, at y 1140.
+- **Type and colour:** Lora and DM Sans only, no #F2B489 or #F66504.
+- **Layout:** text inside the margins, and no one-word last lines.
+
+The scan is in `jan-build/qa.js`.
+
+All ten AI photos were checked at full size. Hands look natural, and there's no lettering on the microscope, cryo tank, lab, laptop or medicine bottle.
 
 ## Fact-check and suggestions (for RMA to decide; the graphics use the brief's copy as written)
 
@@ -125,6 +140,7 @@ QA scan for Week 4: 63 frames and 265 text layers, all copy from the brief apart
 6. **Medication cover: "Don't Stop a Medication Because You're Trying to Conceive."** Read alone, it could suggest never stopping any medication, but some medications do need to be changed before conception. The slides clarify this. Consider "Don't Stop a Medication on Your Own…" so the cover alone carries the internal note's point (consult before stopping or changing).
 7. **AMH caption: "…ovarian reserve, or the remaining quantity of eggs."** AMH is an indirect marker, an estimate of the remaining egg supply rather than a count. Consider "an estimate of the remaining quantity of eggs".
 8. **AMH title mismatch.** The brief's heading is "What This Fertility Blood Test Can (and Can't) Tell You". The slide copy (used in the graphics) is "What Can This Fertility Blood Test Actually Tell You?".
+9. **Question Box title.** The brief's heading is "What Are You Too Embarrassed to Ask?", but the graphic text (used) is "What Have You Always Wanted to Ask?". The softer graphic wording fits better; just confirm the caption matches.
 
 ## Flags
 
@@ -134,7 +150,9 @@ QA scan for Week 4: 63 frames and 265 text layers, all copy from the brief apart
 
    **Behind the Message especially:** the brief asks for approved photos of the patient services team working remotely. The desk photo is a stand-in, so please swap in real team photos if they're available.
 
-   OpenArt use: 10 images at 40 credits each (GPT Image 2.5 Sunburst, high, 2K), about 400 credits.
+   **OpenArt credits:** these 10 images were quoted at 40 credits each (GPT Image 2.5 Sunburst, high, 2K), about 400 in total.
+   - The account balance fell from 4,298 to 2,265 during the session.
+   - The library also shows 21 other generations from today: product and Valentine's images made with Nano Banana 2 and GPT Image 2.6. They are not part of this work, so the balance drop isn't all from January.
 2. **Illustrations need clinical review.** These are simplified line drawings, built by hand rather than with AI:
    - the reproductive anatomy schematic (Cervical Health)
    - the ovary/follicle schematic (AMH, Egg Freezing B3)
@@ -144,3 +162,5 @@ QA scan for Week 4: 63 frames and 265 text layers, all copy from the brief apart
 5. **Calendar day numbers** (Dates Can Move B) are illustrative cycle days 1–14, not real dates.
 6. **Pre-Pregnancy is set twice in each version:** as the static post and as the optional carousel, so RMA can pick either.
 7. **Question Box Story 3** leaves its lower half empty for the real Instagram question sticker, added in the app. Text stays out of the top 250 px and bottom 340 px safe zones.
+8. **Dr. George's photo** (REI A cover and closing) is the 900 × 1125 px September spotlight file, enlarged about 1.3× to fill the slide. If RMA has the original high-resolution portrait, swap it in.
+9. **Question Box feed:** "Fertility Question Box" is set as the headline in all three versions, with "What Have You Always Wanted to Ask?" under it, so there's no small label above the headline.
