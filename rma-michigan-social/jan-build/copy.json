@@ -1,0 +1,149 @@
+{
+  "w1_rei": {
+    "name": "What Does a Reproductive Endocrinologist Actually Do?",
+    "short": "REI",
+    "slides": [
+      {"h": "What Does a Reproductive Endocrinologist Actually Do?"},
+      {"h": "They're specialists in reproductive health.", "b": ["Reproductive endocrinologists are OB/GYN physicians who complete additional fellowship training in reproductive endocrinology and infertility."]},
+      {"h": "They investigate the bigger picture.", "b": ["This can include evaluating ovulation, hormone levels, reproductive anatomy, and other factors that may affect fertility."]},
+      {"h": "They help identify possible next steps.", "b": ["Depending on your circumstances, treatment may include ovulation induction, IUI, IVF, fertility preservation, or other approaches."]},
+      {"h": "They help you understand your options.", "b": ["Not every fertility concern requires the same treatment, and IVF isn't automatically the starting point."]},
+      {"h": "A fertility evaluation is a starting point for understanding what's going on.", "b": ["Your physician can help explain what the findings mean and what options may be appropriate."]}
+    ]
+  },
+  "w1_questions": {
+    "name": "Three Questions We Wish Every Fertility Patient Felt Comfortable Asking",
+    "short": "Three Questions",
+    "slides": [
+      {"h": "Three Questions We Wish Every Fertility Patient Felt Comfortable Asking."},
+      {"n": "1.", "h": "What could be affecting my fertility?", "b": ["Understanding your medical history, cycle patterns, and reproductive health can help guide an evaluation."]},
+      {"n": "2.", "h": "What are my treatment options?", "b": ["Ask what options may be appropriate for your circumstances, why they're being recommended, and what each involves."]},
+      {"n": "3.", "h": "What happens if the first approach doesn't work?", "b": ["It's okay to ask about alternative approaches, possible adjustments, and what comes next."]},
+      {"h": "You deserve to understand your care.", "b": ["Bring your questions to the appointment, even the ones you're not sure how to ask."]}
+    ]
+  },
+  "w1_contact": {
+    "name": "Behind the Message: What Happens After You Contact RMA?",
+    "short": "Behind the Message",
+    "slides": [
+      {"h": "You Reached Out to RMA.", "h2": "Now What?"},
+      {"h": "First, connect with our team.", "b": ["Your initial inquiry provides you with an opportunity to ask questions and learn about the process of getting started."]},
+      {"h": "Next, coordinate your consultation.", "b": ["Our team can help explain scheduling and any information you may need before your appointment."]},
+      {"h": "Meet with a physician.", "b": ["Your initial consultation is an opportunity to discuss your medical history, reproductive health, and family-building goals."]},
+      {"h": "Understand your next steps.", "b": ["Depending on your circumstances, your physician may recommend additional testing, evaluation, or a discussion of potential treatment options."]},
+      {"h": "Not sure what to expect?", "b": ["Our team can help explain the process before you get started."]}
+    ]
+  },
+  "w2_preconception": {
+    "name": "Before You Try to Conceive: What Should Actually Be Reviewed?",
+    "short": "Before You Try",
+    "slides": [
+      {"h": "Before You Try to Conceive:", "h2": "What Should Actually Be Reviewed?"},
+      {"h": "Your health history.", "b": ["Previous diagnoses, surgeries, pregnancies, and other relevant medical history can help inform preconception planning."]},
+      {"h": "Your menstrual cycle.", "b": ["Cycle regularity, changes, and patterns can provide useful information about reproductive health and ovulation."]},
+      {"h": "Your medications and supplements.", "b": ["Prescription medications, over-the-counter products, and supplements are all worth reviewing with your healthcare provider."]},
+      {"h": "Your existing health conditions.", "b": ["Conditions such as diabetes, thyroid disorders, and high blood pressure may require additional planning before pregnancy."]},
+      {"h": "Your partner's health, too.", "b": ["Depending on your circumstances, reproductive health evaluations may involve both partners, including consideration of sperm health."]},
+      {"h": "You don't need to have everything figured out before trying to conceive.", "b": ["A preconception appointment can help you understand what deserves attention first."]}
+    ]
+  },
+  "w2_medication": {
+    "name": "Don't Stop a Medication Because You're Trying to Conceive",
+    "short": "Medication",
+    "slides": [
+      {"h": "Don't Stop a Medication Because You're Trying to Conceive."},
+      {"h": "Not every medication needs to be stopped before pregnancy.", "b": ["Some medications can be continued as part of a pregnancy-planning or treatment plan."]},
+      {"h": "Others may need to be reviewed.", "b": ["Depending on the medication and your health history, an alternative or adjustment may be recommended."]},
+      {"h": "Stopping medication can carry risks, too.", "b": ["Leaving certain health conditions untreated may affect your health and a future pregnancy."]},
+      {"h": "Before making a change, talk with your healthcare provider.", "b": ["Review prescriptions, over-the-counter medications, vitamins, and supplements."]},
+      {"h": "Planning for pregnancy includes taking care of your health right now."}
+    ]
+  },
+  "w2_questionbox": {
+    "name": "Fertility Question Box: What Are You Too Embarrassed to Ask?",
+    "short": "Question Box",
+    "feed": {"h": "Fertility Question Box", "h2": "What Have You Always Wanted to Ask?", "b": ["No question is too small to start a conversation."]},
+    "stories": [
+      {"h": "Let's talk about fertility.", "b": ["What's something you've always wondered but haven't felt comfortable asking?"]},
+      {"h": "Questions about IVF? Fertility testing? Male fertility? Treatment options?", "b": ["We're opening the floor."]},
+      {"h": "What's on your mind?", "b": ["Drop your questions for the team below."], "sticker": true},
+      {"h": "Your question might help someone else, too.", "b": ["We'll select general questions to guide our future educational posts."]}
+    ]
+  },
+  "w3_cervical": {
+    "name": "Cervical Health Awareness Month: Your Cervix Is Part of Your Reproductive Health",
+    "short": "Cervical Health",
+    "slides": [
+      {"h0": "January is Cervical Health Awareness Month.", "h": "Your Cervix Is Part of Your Reproductive Health."},
+      {"h": "First, what does the cervix do?", "b": ["The cervix connects the uterus to the vagina and plays a role in menstruation, pregnancy, and childbirth."]},
+      {"h": "Cervical health includes preventive care.", "b": ["Routine cervical cancer screening helps identify abnormal cervical cell changes or high-risk HPV infections that may require follow-up."]},
+      {"h": "Some cervical conditions may require additional attention.", "b": ["Certain cervical procedures or structural conditions, such as cervical stenosis, may be relevant to reproductive health in specific circumstances."]},
+      {"h": "What should you keep in mind?", "b": ["Routine cervical cancer screening is important, but it is not a fertility test.", "Your medical history and individual concerns help determine what follow-up may be appropriate."]},
+      {"h": "Have questions about your cervical health?", "b": ["Talk with your healthcare provider about the screenings and follow-up that are appropriate for you."]}
+    ]
+  },
+  "w3_endometriosis": {
+    "name": "Endometriosis: What Should You Actually Bring Up With a Fertility Doctor?",
+    "short": "Endometriosis",
+    "slides": [
+      {"h": "Endometriosis:", "h2": "What Should You Actually Bring Up With a Fertility Doctor?"},
+      {"h": "Your symptoms.", "b": ["Mention pelvic pain, painful periods, pain during intercourse, or other symptoms you've experienced."]},
+      {"h": "Your medical history.", "b": ["Have you received an endometriosis diagnosis? Have you had previous surgeries, imaging, or other evaluations?"]},
+      {"h": "Your menstrual cycle.", "b": ["Share what your cycles are like, including changes, irregularities, or patterns you've noticed."]},
+      {"h": "Your fertility goals.", "b": ["Are you trying to conceive now, planning for the future, or looking to understand how endometriosis may affect your reproductive health?"]},
+      {"h": "Ask about your options.", "b": ["Depending on your symptoms, medical history, and goals, your physician may discuss additional evaluation or treatment approaches."]},
+      {"h": "You don't have to minimize your symptoms.", "b": ["Bring your questions. The details of your experience are worth discussing."]}
+    ]
+  },
+  "w3_amh": {
+    "name": "AMH Explained — What This Fertility Blood Test Can (and Can't) Tell You",
+    "short": "AMH",
+    "slides": [
+      {"h": "AMH Explained:", "h2": "What Can This Fertility Blood Test Actually Tell You?"},
+      {"h": "First, what is AMH?", "b": ["AMH stands for anti-Müllerian hormone.", "It is a hormone produced by cells surrounding developing ovarian follicles and is commonly used as one marker of ovarian reserve."]},
+      {"h": "What can it help assess?", "b": ["AMH can provide information about ovarian reserve and help physicians estimate how the ovaries may respond to fertility medications during treatment."]},
+      {"h": "What can't it tell you?", "b": ["AMH does not measure egg quality.", "It also cannot independently predict whether someone will become pregnant naturally."]},
+      {"h": "One result doesn't tell the whole story.", "b": ["Your age, medical history, ultrasound findings, and other evaluation results help your physician interpret AMH."]},
+      {"h": "Have an AMH result you're unsure how to interpret?", "b": ["Ask your physician what it means in the context of your reproductive health and goals."]}
+    ]
+  },
+  "w4_eggfreezing": {
+    "name": "Egg Freezing: What Exactly Gets Frozen?",
+    "short": "Egg Freezing",
+    "slides": [
+      {"h": "Egg Freezing:", "h2": "What Exactly Gets Frozen?"},
+      {"h": "First, what is egg freezing?", "b": ["Egg freezing, also called oocyte cryopreservation, preserves mature eggs for potential future use."]},
+      {"h": "It starts with ovarian stimulation.", "b": ["Medication encourages the ovaries to develop multiple follicles containing eggs."]},
+      {"h": "Then, the eggs are retrieved.", "b": ["A physician collects the eggs during a procedure performed under sedation or anesthesia."]},
+      {"h": "The eggs are evaluated.", "b": ["An embryologist examines the retrieved eggs to determine which have reached the maturity stage appropriate for freezing."]},
+      {"h": "The mature eggs are frozen.", "b": ["A process called vitrification uses rapid cooling to preserve the eggs for potential future use."]},
+      {"h": "What happens if you decide to use them?", "b": ["The eggs can be thawed and fertilized with sperm in a laboratory as part of an IVF process."]},
+      {"h": "Egg freezing can preserve an option for the future, but it cannot guarantee a future pregnancy.", "b": ["A fertility specialist can help you understand the process and potential outcomes."]}
+    ]
+  },
+  "w4_dates": {
+    "name": "Why Fertility Treatment Dates Can Move",
+    "short": "Dates Can Move",
+    "slides": [
+      {"h": "Why Fertility Treatment Dates Can Move."},
+      {"h": "Treatment timing depends on your response.", "b": ["During a treatment cycle, your physician monitors how your follicles develop and how your body responds to medication."]},
+      {"h": "What does monitoring actually show?", "b": ["Ultrasounds help assess follicle growth and development.", "Blood tests can measure hormone levels, providing additional information about your response to medication."]},
+      {"h": "Those findings help guide the next step.", "b": ["Your physician reviews the monitoring results to determine whether medication should continue, be adjusted, or whether an upcoming procedure is appropriately timed."]},
+      {"h": "What might cause a schedule change?", "b": ["Follicles may need more time to develop, medication doses may need adjustment, or your physician may determine that a different timing is more appropriate."]},
+      {"h": "A schedule change deserves an explanation.", "b": ["If your treatment dates move, it's reasonable to ask what the monitoring results showed and how the adjustment affects your next step."]},
+      {"h": "Fertility treatment involves careful monitoring.", "b": ["And sometimes, the plan changes based on what that monitoring shows."]}
+    ]
+  },
+  "w4_prepregnancy": {
+    "name": "National Pre-Pregnancy Awareness Month",
+    "short": "Pre-Pregnancy",
+    "static": {"h0": "January is National Pre-Pregnancy Awareness Month.", "h": "Thinking about pregnancy?", "b": ["Preconception health is worth discussing before you start trying."]},
+    "slides": [
+      {"h0": "January is National Pre-Pregnancy Awareness Month.", "h": "Thinking about pregnancy? Here's what to discuss before you start trying."},
+      {"h": "Your Health History", "lead": "Start with your medical history.", "list": ["Do any existing health conditions need additional attention before pregnancy?", "Are there previous surgeries or reproductive health concerns worth discussing?", "Does your family history raise any considerations?"]},
+      {"h": "Medications & Supplements", "lead": "Review what you're taking.", "b": ["Prescription medications, over-the-counter products, and supplements can all be part of the conversation.", "Ask your healthcare provider whether anything needs to be adjusted before pregnancy. Never discontinue a prescribed medication without medical guidance."]},
+      {"h": "Your Reproductive Health", "lead": "Talk about your menstrual cycle and reproductive history.", "list": ["Are your cycles regular?", "Have you experienced particularly painful or heavy periods?", "Do you have a history of conditions such as PCOS or endometriosis?", "Are there any concerns about ovulation or fertility?"]},
+      {"h": "Your Next Steps", "lead": "Make a plan that considers your health.", "b": ["Preconception care is an opportunity to identify potential concerns, discuss preventive care, and understand what steps may be appropriate before pregnancy.", "You don't have to figure everything out on your own; our team at RMA of Michigan is here to help."]}
+    ]
+  }
+}

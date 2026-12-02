@@ -1,0 +1,77 @@
+# January batch: RMA of Michigan (RMAMI January Social Graphics Brief)
+
+Figma: Sandbox page, below the December batch.
+- Each week is a Figma section named as in the brief, for example "RF January 1-7, 2027".
+- Each asset is a section inside its week, with rows A, B and C.
+- Source images are in "Source images — January", to the right of the weeks.
+- Week 1: https://www.figma.com/design/4EVDWThiP9h3nuSMMQoArn/RMA-of-Michigan--Anton-?node-id=421-15189
+
+The system carries over from November and December:
+- Type: Lora for headings and body, DM Sans for the one credit line.
+- Colour: navy #003887 with white, mist #ECF1F8 and ink #1A1A2E/#3A3A4A. No peach.
+- Logo: the RMA logo sits bottom centre at y 1140. Content stays above y 1060 on every slide.
+- Icons: Lucide, at one stroke weight.
+- Copy: taken verbatim from the brief. All 162 strings were checked against the PDF text with `jan-build/verify_copy.py`.
+- Typography: straight apostrophes are set as curly ones. "OB/GYN" carries a word joiner so it never breaks at the slash.
+
+Build files are in `jan-build/`:
+- `copy.json`: the brief's slide copy.
+- `lib.js`: the layout helpers.
+- `qa.js`: the QA scan.
+- `images.json`: image hashes and sources.
+
+A hidden, locked frame on the Sandbox page, "_January build helpers (code, hidden) — delete after sign-off", holds the same helper code. Delete it once January is approved.
+
+## Status
+
+| Week | Asset | Versions | Status |
+|---|---|---|---|
+| 1 | What Does a Reproductive Endocrinologist Actually Do? (6) | A, B, C | Built, QA passed |
+| 1 | Three Questions We Wish Every Fertility Patient Felt Comfortable Asking (5) | A, B, C | Built, QA passed |
+| 1 | Behind the Message: What Happens After You Contact RMA? (6) | A, B, C | Built, QA passed |
+| 2 | Before You Try to Conceive (7), Don't Stop a Medication (6), Fertility Question Box (Stories + feed) | | Next |
+| 3 | Cervical Health Awareness Month (6), Endometriosis (7), AMH Explained (6) | | To do |
+| 4 | Egg Freezing (8), Why Treatment Dates Can Move (7), National Pre-Pregnancy Awareness Month (static + 5) | | To do |
+
+## Week 1: versions, Taste Engine and Impeccable
+
+Each version got a Taste Engine `lookup_slop` check and an Impeccable craft-floor review of the rendered frames. "Change" records what was fixed after the first render.
+
+| Version | Taste Engine said | Impeccable review | Change |
+|---|---|---|---|
+| REI · A, photo-led (Dr. Jenny S. George, then light slides) | Section layouts: an icon over a heading over a body risks reading as a template. Also checks the hero-to-next transition. | The photo bookends the carousel: cover and closing use the same portrait, so it reads as one piece. The inner slides first had a dead band above the logo. | The inner text block is now centred in the safe area. The cover photo is cropped so the headline clears her chin. The closing fade no longer crosses her smile. |
+| REI · B, the answer builds | No side-tab accents; typographic play limited to a state change. | The concept carries it: each slide adds one "They…" line, so the carousel builds the answer to the cover's question. The current line now always lands on the same baseline (y 560). | Earlier answers stack above that line and are dimmed. The closing slide shows all four answers above the conclusion. |
+| REI · C, poster type | Title/Body/CTA stack; empty space has to look intended. | Scale and tone carry each slide: a dimmed lead-in, then a large phrase. Line balancing first split words ("Endocrinolog-ist", "reproduct-ive"). | Balancing now respects the widest word. On the cover, "Endocrinologist" alone on the second lead-in line is accepted as a single long word. |
+| Three Questions · A, photo-led | Section layouts. | The cover photo (hands on a notebook) sets up the "bring your questions" closing slide, which reuses it. | None beyond QA. |
+| Three Questions · B, the conversation (brief's speech bubbles) | Alignments: left/right bounce is fine when it's intentional. Contrast checked. | Patient questions are navy bubbles on the right; explanations are white reply bubbles on the left. The three "?" bubbles on the cover stand for the three questions to come. | The cover bubbles had dropped into the logo zone and were pulled up. |
+| Three Questions · C, oversized question marks (brief) | Hero-to-next transition: the repeated glyph ties the slides together. | The 1500 px "?" bleeds off each slide. The questions are the copy's own numbered sequence, so the numbers carry information. | Questions set at one size (84) so none ends on a single word. The cover headline was re-wrapped to avoid a widow ("Asking."). |
+| Behind the Message · A, photo-led (desk) | Section layouts. | The headline sits in navy on the bright wall of the photo. The steps use icons for message, calendar, stethoscope and route. | None beyond QA. |
+| Behind the Message · B, one route across the carousel | Hero-to-next transition: "great" means one continuous element across slides. This is that. | A single navy line runs through all six slides with one stop per step. It starts at the cover's "you reached out" (mail icon) and ends at "Not sure what to expect?" (help icon). | None. |
+| Behind the Message · C, poster type | Title/Body/CTA stack. | "Now What?" at 190 px. The widow rule first shrank the short display lines on slides 5 and 6. | Display lines of three words or fewer may now break naturally, and the shrink is capped at 75%. |
+
+QA scan for Week 1 (`jan-build/qa.js`): 51 frames, each with one centred logo at y 1140. Nothing sits below y 1060 or outside the margins. Fonts are Lora or DM Sans only, with no #F2B489 or #F66504. Two widows were found and fixed.
+
+## Fact-check and suggestions (for RMA to decide; the graphics use the brief's copy as written)
+
+1. **REI brief note: "Dr. Jenny George is *the* Reproductive Endocrinologist at RMA."** Dr. Dana Siegel's spotlight (Sept–Oct page) carries the same title, "Reproductive Endocrinologist". Dr. Brad T. Miller is listed as Founder and Medical Director. The REI cover credits Dr. George as "Dr. Jenny S. George, Reproductive Endocrinologist", which is an added label: confirm it, or remove it if the post should feature all physicians.
+2. **National Pre-Pregnancy Awareness Month is in January.** But it was created in 2023 by a company (Poplin, a pre-pregnancy wellness brand) and is listed on NationalToday. It is not a government or medical-society observance. Confirm against the Innovation Fertility 2027 observance calendar, as the brief says. Sources: [NationalToday](https://nationaltoday.com/national-pre-pregnancy-awareness-month/), [Business Wire, Jan 2023](https://businesswire.com/news/home/20230103005539/en/Poplin-Pioneers-In-Pre-pregnancy-Awareness-Category). Separately, a VA page lists April as Preconception Health Awareness Month: [VA Madison](https://www.va.gov/madison-health-care/stories/april-preconception-health-awareness-month/).
+3. **Three Questions: the slides and the caption ask different questions.**
+   - Slides: what could be affecting my fertility / what are my treatment options / what happens if the first approach doesn't work.
+   - Caption bullets: what might be contributing to my fertility concerns / why are you recommending this approach / what other options should I understand.
+   - Suggest aligning them so the post and caption reinforce each other.
+4. **Week 2 #1 (Before You Try to Conceive) and Week 4 #3 (Pre-Pregnancy carousel) overlap heavily.** Both cover health history, medications and the menstrual cycle within about two weeks. Suggest using the Week 4 static version only, or steering Week 4 toward preventive care (screenings, vaccinations), which only its caption covers.
+5. **Egg Freezing slide 7: "The eggs can be thawed…".** For vitrified eggs, clinicians usually say "warmed". Ask the clinical team whether to say "warmed (thawed)".
+6. **Medication cover: "Don't Stop a Medication Because You're Trying to Conceive."** Read alone, it could suggest never stopping any medication, but some medications do need to be changed before conception. The slides clarify this. Consider "Don't Stop a Medication on Your Own…" so the cover alone carries the internal note's point (consult before stopping or changing).
+7. **AMH caption: "…ovarian reserve, or the remaining quantity of eggs."** AMH is an indirect marker, an estimate of the remaining egg supply rather than a count. Consider "an estimate of the remaining quantity of eggs".
+8. **AMH title mismatch.** The brief's heading is "What This Fertility Blood Test Can (and Can't) Tell You". The slide copy (used in the graphics) is "What Can This Fertility Blood Test Actually Tell You?".
+
+## Flags
+
+1. **AI images.** The photos below were generated with OpenArt (GPT Image 2.5 Sunburst) and saved to OpenArt › Personal Project. They contain no faces, labels or legible text.
+   - **Three Questions:** hands and notebook.
+   - **Behind the Message:** home-office desk with headset.
+   - **Generated for weeks 2–4:** preconception flat-lay, unlabelled medicine bottle, phone on a sofa, notebook in bed, blood tube in a rack, hands at a kitchen table.
+
+   **Behind the Message especially:** the brief asks for approved photos of the patient services team working remotely. The desk photo is a stand-in, so please swap in real team photos if they're available.
+2. **Added label:** the REI cover credit line naming Dr. George (see fact-check 1).
+3. **Behind the Message** follows the brief's steps. It makes no promises about response time or appointment workflow, but the internal note asks to confirm RMA's actual intake sequence before finalizing.
