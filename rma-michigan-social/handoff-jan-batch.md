@@ -7,6 +7,7 @@ Figma: Sandbox page, below the December batch.
 - Week 1: https://www.figma.com/design/4EVDWThiP9h3nuSMMQoArn/RMA-of-Michigan--Anton-?node-id=421-15189
 - Week 2: https://www.figma.com/design/4EVDWThiP9h3nuSMMQoArn/RMA-of-Michigan--Anton-?node-id=428-18842
 - Week 3: https://www.figma.com/design/4EVDWThiP9h3nuSMMQoArn/RMA-of-Michigan--Anton-?node-id=433-24575
+- Week 4: https://www.figma.com/design/4EVDWThiP9h3nuSMMQoArn/RMA-of-Michigan--Anton-?node-id=438-31244
 
 The system carries over from November and December:
 - Type: Lora for headings and body, DM Sans for the one credit line.
@@ -37,7 +38,9 @@ A hidden, locked frame on the Sandbox page, "_January build helpers (code, hidde
 | 3 | Cervical Health Awareness Month (6) | A, B, C | Built, QA passed |
 | 3 | Endometriosis: What Should You Actually Bring Up With a Fertility Doctor? (7) | A, B, C | Built, QA passed |
 | 3 | AMH Explained (6) | A, B, C | Built, QA passed |
-| 4 | Egg Freezing (8), Why Treatment Dates Can Move (7), National Pre-Pregnancy Awareness Month (static + 5) | | Next |
+| 4 | Egg Freezing: What Exactly Gets Frozen? (8) | A, B, C | Built, QA passed |
+| 4 | Why Fertility Treatment Dates Can Move (7) | A, B, C | Built, QA passed |
+| 4 | National Pre-Pregnancy Awareness Month (static + 5-slide carousel) | A, B, C (each with static + carousel) | Built, QA passed |
 
 ## Week 1: versions, Taste Engine and Impeccable
 
@@ -93,6 +96,22 @@ Illustrations: the uterus/cervix/vagina diagram and the ovary-with-follicles dra
 
 QA scan for Week 3: 57 frames and 134 text layers, all copy from the brief except the three diagram labels, which are the copy's own words. Logos are placed correctly and no illustration crosses y 1060. Three cover widows and one margin overflow were fixed.
 
+## Week 4: versions, Taste Engine and Impeccable
+
+| Version | Taste Engine said | Impeccable review | Change |
+|---|---|---|---|
+| Egg Freezing · A, photo-led (embryology lab) | Section layouts. | Microscope, cryo tank with vapour, pipette over a dish; no labels or screens. The steps use icons for egg, syringe, procedure, microscope, snowflake and flask. | None. |
+| Egg Freezing · B, step by step (brief: "an egg cell and the freezing process") | Section layouts: one structural idea. | The drawn egg cell moves through each stage: one mature egg, then the ovary with follicles (stimulation), then three retrieved eggs. At evaluation the immature egg (no polar body) fades and the mature eggs get a check. Frozen eggs get a frost ring and a snowflake; at fertilization a sperm approaches. Minimal text per slide, as asked. | None. |
+| Egg Freezing · C, poster type | Title/Body/CTA stack. | The closing splits "…an option for the future," / "but it cannot guarantee a future pregnancy." so the guarantee caveat is the big line. | None. |
+| Dates Can Move · A, photo-led (pencil and eraser) | Section layouts. | The eraser makes the point without a calendar or scheduling look. A plant crossed the headline. | Soft white scrim behind the headline. |
+| Dates Can Move · B, the calendar shifts (brief's calendar concept; the New Year B calendar language you liked) | Hero-to-next transition: the same calendar on every slide, only the blocks change. | A two-week grid. Monitoring visits (activity, then ultrasound and blood-test icons) lead to the next-step block on day 9. On slide 5 it moves to day 11, with a dashed "moved from" outline and an arrow. The day numbers 1–14 are illustrative only, not real dates. There are no event labels, so it doesn't read as a scheduling announcement. | None. |
+| Dates Can Move · C, poster type | Title/Body/CTA stack. | "Dates Can Move." at 170 on the cover. | None. |
+| Pre-Pregnancy · A, photo-led (static + carousel) | Section layouts. | Two people at a kitchen table with an open notebook: no pregnancy imagery, as the brief asks. The questions use a question icon as the bullet. "Pre-Pregnancy" broke at the hyphen. | A word joiner keeps "Pre-Pregnancy" together. The fade was extended under the static's body line, and lead lines were re-wrapped so "Month." isn't alone. |
+| Pre-Pregnancy · B, appointment notes (brief: "appointment-notes concept, with highlighted questions") | Card checks: no side-tab accents. | A sand note card (the RMA note colour), one conversation per card. The questions carry a light navy highlighter, the established RMA emphasis. The headline highlight on the static sat across two lines and read as a block. | Headline highlight removed; questions keep theirs; content centred on the card. |
+| Pre-Pregnancy · C, poster type | Title/Body/CTA stack. | One conversation per slide at scale. Slide 4 ran 2 px past the safe line. | Slide 4 title set to 96. |
+
+QA scan for Week 4: 63 frames and 265 text layers, all copy from the brief apart from the illustrative calendar day numbers. Logos are placed correctly. Lead-line widows and two safe-line overruns were fixed.
+
 ## Fact-check and suggestions (for RMA to decide; the graphics use the brief's copy as written)
 
 1. **REI brief note: "Dr. Jenny George is *the* Reproductive Endocrinologist at RMA."** Dr. Dana Siegel's spotlight (Sept–Oct page) carries the same title, "Reproductive Endocrinologist". Dr. Brad T. Miller is listed as Founder and Medical Director. The REI cover credits Dr. George as "Dr. Jenny S. George, Reproductive Endocrinologist", which is an added label: confirm it, or remove it if the post should feature all physicians.
@@ -109,12 +128,19 @@ QA scan for Week 3: 57 frames and 134 text layers, all copy from the brief excep
 
 ## Flags
 
-0. **Illustrations need clinical review:** the reproductive anatomy schematic (Cervical Health) and the ovary/follicle schematic (AMH) are simplified line drawings.
+0. **Illustrations need clinical review.** They are simplified line drawings:
+   - the reproductive anatomy schematic (Cervical Health)
+   - the ovary/follicle schematic (AMH, Egg Freezing B3)
+   - the egg-cell drawings (Egg Freezing B), where the polar body is used to show a mature egg
+4. **Calendar day numbers** (Dates Can Move B) are illustrative cycle days 1–14, not real dates.
+5. **Pre-Pregnancy copy is set twice:** as the static post and as the optional carousel, in each version, so RMA can pick either.
 
 1. **AI images.** The photos below were generated with OpenArt (GPT Image 2.5 Sunburst) and saved to OpenArt › Personal Project. They contain no faces, labels or legible text.
    - **Three Questions:** hands and notebook.
    - **Behind the Message:** home-office desk with headset.
-   - **Generated for weeks 2–4:** preconception flat-lay, unlabelled medicine bottle, phone on a sofa, notebook in bed, blood tube in a rack, hands at a kitchen table.
+   - **Generated for weeks 2–4:** preconception flat-lay, unlabelled medicine bottle, phone on a sofa, notebook in bed, blood tube in a rack, hands at a kitchen table, embryology lab, pencil and eraser.
+
+   OpenArt use: 10 images at 40 credits each (GPT Image 2.5 Sunburst, high, 2K), about 400 credits. The illustrations were drawn by hand rather than with Recraft (170 credits each).
 
    **Behind the Message especially:** the brief asks for approved photos of the patient services team working remotely. The desk photo is a stand-in, so please swap in real team photos if they're available.
 2. **Added label:** the REI cover credit line naming Dr. George (see fact-check 1).
