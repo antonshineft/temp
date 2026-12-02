@@ -1,0 +1,48 @@
+<svg width="2304" height="1296" viewBox="0 0 2304 1296" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="cytoplasm-clip">
+      <circle cx="0" cy="0" r="417" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="2304" height="1296" fill="#FFFFFF" />
+
+  <g id="gv-egg" transform="translate(460 648)">
+    <g stroke="#003887" stroke-width="10">
+      <circle r="220" fill="#DCE5F3" />
+      <circle r="191.2" fill="#FFFFFF" />
+      <circle r="170.4" fill="#DCE5F3" />
+    </g>
+    <g transform="scale(0.4)" clip-path="url(#cytoplasm-clip)" fill="none" stroke="#003887" stroke-width="5" stroke-linecap="round" stroke-dasharray="0.1 26">
+      <path d="M-442-408H442 M-442-360H442 M-442-312H442 M-442-264H442 M-442-216H442 M-442-168H442 M-442-120H442 M-442-72H442 M-442-24H442 M-442 24H442 M-442 72H442 M-442 120H442 M-442 168H442 M-442 216H442 M-442 264H442 M-442 312H442 M-442 360H442 M-442 408H442" />
+      <path d="M-429-384H455 M-429-336H455 M-429-288H455 M-429-240H455 M-429-192H455 M-429-144H455 M-429-96H455 M-429-48H455 M-429 0H455 M-429 48H455 M-429 96H455 M-429 144H455 M-429 192H455 M-429 240H455 M-429 288H455 M-429 336H455 M-429 384H455" />
+    </g>
+    <circle r="51" fill="#FFFFFF" stroke="#003887" stroke-width="8" />
+    <circle r="10" fill="#003887" />
+  </g>
+
+  <g id="metaphase-i-egg" transform="translate(1152 648)">
+    <g stroke="#003887" stroke-width="10">
+      <circle r="220" fill="#DCE5F3" />
+      <circle r="191.2" fill="#FFFFFF" />
+      <circle r="170.4" fill="#DCE5F3" />
+    </g>
+    <g transform="scale(0.4)" clip-path="url(#cytoplasm-clip)" fill="none" stroke="#003887" stroke-width="5" stroke-linecap="round" stroke-dasharray="0.1 26">
+      <path d="M-442-408H442 M-442-360H442 M-442-312H442 M-442-264H442 M-442-216H442 M-442-168H442 M-442-120H442 M-442-72H442 M-442-24H442 M-442 24H442 M-442 72H442 M-442 120H442 M-442 168H442 M-442 216H442 M-442 264H442 M-442 312H442 M-442 360H442 M-442 408H442" />
+      <path d="M-429-384H455 M-429-336H455 M-429-288H455 M-429-240H455 M-429-192H455 M-429-144H455 M-429-96H455 M-429-48H455 M-429 0H455 M-429 48H455 M-429 96H455 M-429 144H455 M-429 192H455 M-429 240H455 M-429 288H455 M-429 336H455 M-429 384H455" />
+    </g>
+  </g>
+
+  <g id="metaphase-ii-egg" transform="translate(1844 648)">
+    <circle r="246.4" fill="none" stroke="#003887" stroke-width="12" />
+    <g stroke="#003887" stroke-width="10">
+      <circle r="220" fill="#DCE5F3" />
+      <circle r="191.2" fill="#FFFFFF" />
+      <circle r="170.4" fill="#DCE5F3" />
+    </g>
+    <g transform="scale(0.4)" clip-path="url(#cytoplasm-clip)" fill="none" stroke="#003887" stroke-width="5" stroke-linecap="round" stroke-dasharray="0.1 26">
+      <path d="M-442-408H442 M-442-360H442 M-442-312H442 M-442-264H442 M-442-216H442 M-442-168H442 M-442-120H442 M-442-72H442 M-442-24H442 M-442 24H442 M-442 72H442 M-442 120H442 M-442 168H442 M-442 216H442 M-442 264H442 M-442 312H442 M-442 360H442 M-442 408H442" />
+      <path d="M-429-384H455 M-429-336H455 M-429-288H455 M-429-240H455 M-429-192H455 M-429-144H455 M-429-96H455 M-429-48H455 M-429 0H455 M-429 48H455 M-429 96H455 M-429 144H455 M-429 192H455 M-429 240H455 M-429 288H455 M-429 336H455 M-429 384H455" />
+    </g>
+    <circle cx="117.2" cy="-140" r="15.2" fill="#003887" stroke="#003887" stroke-width="4" />
+  </g>
+</svg>

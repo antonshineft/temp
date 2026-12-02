@@ -1,0 +1,25 @@
+<svg width="2304" height="1296" viewBox="0 0 2304 1296" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="cytoplasm-clip">
+      <circle cx="1152" cy="648" r="417" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="2304" height="1296" fill="#FFFFFF" />
+  <g id="sperm">
+    <path d="M 170 651 C 230 635 278 622 326 630 C 391 640 430 667 481 660 C 533 654 568 630 615 635 C 646 638 667 645 690 648" fill="none" stroke="#003887" stroke-width="6" stroke-linecap="round" />
+    <path d="M 690 648 H 727" fill="none" stroke="#003887" stroke-width="14" stroke-linecap="round" />
+    <ellipse cx="756" cy="648" rx="32" ry="22" fill="#003887" />
+  </g>
+  <g id="egg" transform="translate(400.8 97.2) scale(0.85)">
+    <g stroke="#003887" stroke-width="10">
+      <circle cx="1152" cy="648" r="550" fill="#DCE5F3" />
+      <circle cx="1152" cy="648" r="478" fill="#FFFFFF" />
+      <circle cx="1152" cy="648" r="426" fill="#DCE5F3" />
+    </g>
+    <g clip-path="url(#cytoplasm-clip)" fill="none" stroke="#003887" stroke-width="5" stroke-linecap="round" stroke-dasharray="0.1 26">
+      <path d="M 710 240 H 1594 M 710 288 H 1594 M 710 336 H 1594 M 710 384 H 1594 M 710 432 H 1594 M 710 480 H 1594 M 710 528 H 1594 M 710 576 H 1594 M 710 624 H 1594 M 710 672 H 1594 M 710 720 H 1594 M 710 768 H 1594 M 710 816 H 1594 M 710 864 H 1594 M 710 912 H 1594 M 710 960 H 1594 M 710 1008 H 1594 M 710 1056 H 1594" />
+      <path d="M 723 264 H 1607 M 723 312 H 1607 M 723 360 H 1607 M 723 408 H 1607 M 723 456 H 1607 M 723 504 H 1607 M 723 552 H 1607 M 723 600 H 1607 M 723 648 H 1607 M 723 696 H 1607 M 723 744 H 1607 M 723 792 H 1607 M 723 840 H 1607 M 723 888 H 1607 M 723 936 H 1607 M 723 984 H 1607 M 723 1032 H 1607" />
+    </g>
+    <circle cx="1445" cy="298" r="38" fill="#003887" stroke="#003887" stroke-width="10" />
+  </g>
+</svg>

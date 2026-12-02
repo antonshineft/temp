@@ -80,18 +80,18 @@ QA scan for Week 2: 49 frames and 141 text layers, all matching the brief. The l
 
 ## Week 3: versions, Taste Engine and Impeccable
 
-Illustrations: the uterus/cervix/vagina diagram and the ovary-with-follicles drawing are hand-built vector line art, not AI images. They are simplified schematics, so the clinical team should check them. The source SVGs are in `jan-build/illustrations/`.
+Illustrations (updated Dec 2, your request): the B rows of Cervical Health, AMH and Egg Freezing now use vector illustrations generated with OpenArt GPT Image 2.6 Sunburst as SVG. The plan is in `jan-build/illustration-plan.md` and the final SVGs are in `jan-build/illustrations/openart/`. They are simplified schematics, so the clinical team should check them.
 
 | Version | Taste Engine said | Impeccable review | Change |
 |---|---|---|---|
 | Cervical · A, illustration-led | Section layouts. | The navy cover carries the diagram in white with the cervix filled. Slide 2 labels Uterus, Cervix and Vagina, the words from the slide's own sentence. Screening slides make no fertility claim. | None. |
-| Cervical · B, the diagram carries through | Section layouts / alignments: one structural idea. | The same drawing sits in the same corner of every slide with the cervix filled, so the series feels anchored, as the brief asks for a simple anatomical illustration. The widow rule had shrunk the slide 4 heading. | Slide 4 heading set at 52 in its column, 3 lines. |
+| Cervical · B, scientific illustrations (OpenArt GPT vectors) | Section layouts / components: one figure panel per slide, same position and size. | Each slide has its own topic illustration: (1) the reproductive tract with the cervix in navy; (2) a close-up of the cervical canal connecting uterus and vagina; (3) a magnified callout of healthy squamous cervical cells (screening); (4) a typical next to a narrowed canal (stenosis); (5) the cervix in navy with the other organs in outline only (screening is not a fertility test); (6) back to the full tract. All six share one anchor drawing, embedded as SVG source in every prompt so the anatomy stays identical. | Figure panels replace the corner diagram; the closing slide is navy. |
 | Cervical · C, poster type | Title/Body/CTA stack. | Lead-in plus phrase at scale. | Cover re-wrapped to 92 so "Health." isn't alone. |
 | Endometriosis · A, photo-led (notebook, hot-water bottle) | Section layouts. | The photo is calm, not dramatic, and cropped so no face shows. The topics use icons for symptoms, history, cycle, goals and options, as the brief asks: "icons to distinguish symptoms, medical history, and questions". | Cover subhead restored to 64 after the widow rule shrank it, then re-wrapped. |
 | Endometriosis · B, appointment notebook | No side-tab accents: the tabs are the notebook's structure, not a stripe on a card. | Five icon tabs, one per topic; the active tab joins the white page, like a real tabbed notebook. It reads as an appointment-prep resource. The text first sat high on the page. | Page text centred. |
 | Endometriosis · C, bold poster | Title/Body/CTA stack. | "Endometriosis:" at 128 for the bold, straightforward cover the brief asks for. | None. |
 | AMH · A, photo-led (blood tube) | Section layouts. | The tube and rack carry no labels, values or ranges, so no lab results are fabricated. | None. |
-| AMH · B, follicle illustration | Section layouts. | The ovary drawing shows developing follicles: the dashed ring is the surrounding cells, the dot the egg. It sits on every slide and illustrates "cells surrounding developing ovarian follicles". No AMH numbers anywhere. | Cover drawing scaled down to clear the headline. |
+| AMH · B, scientific illustrations (OpenArt GPT vectors) | Section layouts / components. Nested cards: AMH 5's three outlined boxes inside the figure panel would be cards in a card. | (1) The ovary with follicles at every stage (primordial, primary, secondary, antral with the egg on its cumulus); (2) one antral follicle with the granulosa cells, the cells that make AMH, in navy and hormone dots drifting out; (3) the ovarian reserve as many small antral follicles; (4) an egg in faint outline inside a dashed ring, for the egg quality AMH can't measure; (5) a blood tube, an ultrasound view and the ovary: one result among several. | AMH 5 box outlines removed, items enlarged 1.25×. AMH 4 outline tint darkened from #B9C9E4 to #8EA3C8 so it reads on a phone. The ovary's outline seam was fixed (redrawn as an ellipse). |
 | AMH · C, poster type | Typographic play: the variation is scale only, applied to the whole word. | "AMH" at 360 as the cover's anchor; inner slides use lead-in plus phrase. | "AMH" pulled inside the margins (it was 1043 px wide). |
 
 QA scan for Week 3: 57 frames and 134 text layers, all copy from the brief except the three diagram labels, which are the copy's own words. Logos are placed correctly and no illustration crosses y 1060. Three cover widows and one margin overflow were fixed.
@@ -101,7 +101,7 @@ QA scan for Week 3: 57 frames and 134 text layers, all copy from the brief excep
 | Version | Taste Engine said | Impeccable review | Change |
 |---|---|---|---|
 | Egg Freezing · A, photo-led (embryology lab) | Section layouts (same lookup as the other photo-led A rows). | Microscope, cryo tank with vapour, pipette over a dish; no labels or screens. The steps use icons for egg, syringe, procedure, microscope, snowflake and flask. | None. |
-| Egg Freezing · B, step by step (brief: "an egg cell and the freezing process") | Weak matches only (0.39): typographic play and slide-to-slide continuity. No anti-pattern flagged; the continuity dimension is what the concept delivers. | The drawn egg cell moves through each stage: one mature egg, then the ovary with follicles (stimulation), then three retrieved eggs. At evaluation the immature egg (no polar body) fades and the mature eggs get a check. Frozen eggs get a frost ring and a snowflake; at fertilization a sperm approaches. Minimal text per slide, as asked. | None. |
+| Egg Freezing · B, step by step (OpenArt GPT vectors) | Weak matches only (0.39): typographic play and slide-to-slide continuity. No anti-pattern flagged. | The same drawn egg (zona pellucida, perivitelline space, cytoplasm, polar body) carries the story: (1) ice crystals around it; (2) the mature egg; (3) a stimulated ovary with several large follicles; (4) an aspiration needle collecting an egg into a tube; (5) GV, MI and MII eggs, with the mature one marked; (6) vitrification on a carrier into liquid nitrogen; (7) a sperm approaching; (8) back to the cover. | Cover and closing artwork scaled to 90% so the crystals clear the panel edge; slide 5 enlarged 1.2×; the egg's polar body enlarged to read at phone size. The dotted cytoplasm texture was converted so it survives Figma's SVG import. |
 | Egg Freezing · C, poster type | Title/Body/CTA stack. | The closing splits "…an option for the future," / "but it cannot guarantee a future pregnancy." so the guarantee caveat is the big line. | None. |
 | Dates Can Move · A, photo-led (pencil and eraser) | Section layouts. | The eraser makes the point without a calendar or scheduling look. A plant crossed the headline. | Soft white scrim behind the headline. |
 | Dates Can Move · B, the calendar shifts (brief's calendar concept; the New Year B calendar language you liked) | Section layouts, side-tab accents and slide-to-slide continuity (0.46). No side-tab accents; the same calendar on every slide gives the continuity. | A two-week grid. Monitoring visits (activity, then ultrasound and blood-test icons) lead to the next-step block on day 9. On slide 5 it moves to day 11, with a dashed "moved from" outline and an arrow. The day numbers 1–14 are illustrative only, not real dates. There are no event labels, so it doesn't read as a scheduling announcement. | None. |
@@ -153,10 +153,15 @@ All ten AI photos were checked at full size. Hands look natural, and there's no 
    **OpenArt credits:** these 10 images were quoted at 40 credits each (GPT Image 2.5 Sunburst, high, 2K), about 400 in total.
    - The account balance fell from 4,298 to 2,265 during the session.
    - The library also shows 21 other generations from today: product and Valentine's images made with Nano Banana 2 and GPT Image 2.6. They are not part of this work, so the balance drop isn't all from January.
-2. **Illustrations need clinical review.** These are simplified line drawings, built by hand rather than with AI:
-   - the reproductive anatomy schematic (Cervical Health)
-   - the ovary/follicle schematic (AMH, Egg Freezing B3)
-   - the egg-cell drawings (Egg Freezing B), where the polar body is used to show a mature egg
+2. **Illustrations need clinical review.** The B rows of Cervical Health, AMH and Egg Freezing use simplified vector illustrations generated with OpenArt GPT Image 2.6 (17 SVGs). Please check in particular:
+   - the cervical canal close-up and the stenosis comparison (Cervical 2 and 4)
+   - granulosa cells shown as the AMH source (AMH 2)
+   - GV, MI and MII maturity shown by nucleus and polar body (Egg Freezing 5)
+   - the retrieval needle and vitrification carrier (Egg Freezing 4 and 6), which are schematic, not procedure-accurate
+
+   **OpenArt credits for these:** 17 SVG generations at 72 credits each (2K, medium). SVG output only accepts text prompts, so consistency comes from putting each series' anchor SVG code into the prompts. The balance went from 2,205 to 1,134.
+
+   The A rows (Cervical, AMH, Egg Freezing) and the earlier hand-built line art are unchanged; the hand-built SVGs remain in `jan-build/illustrations/`.
 3. **Added label:** the REI cover credit line naming Dr. George (see fact-check 1).
 4. **Behind the Message** follows the brief's steps. It makes no promises about response time or appointment workflow, but the internal note asks to confirm RMA's actual intake sequence before finalizing.
 5. **Calendar day numbers** (Dates Can Move B) are illustrative cycle days 1–14, not real dates.
