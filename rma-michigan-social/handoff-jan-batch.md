@@ -5,6 +5,7 @@ Figma: Sandbox page, below the December batch.
 - Each asset is a section inside its week, with rows A, B and C.
 - Source images are in "Source images — January", to the right of the weeks.
 - Week 1: https://www.figma.com/design/4EVDWThiP9h3nuSMMQoArn/RMA-of-Michigan--Anton-?node-id=421-15189
+- Week 2: https://www.figma.com/design/4EVDWThiP9h3nuSMMQoArn/RMA-of-Michigan--Anton-?node-id=428-18842
 
 The system carries over from November and December:
 - Type: Lora for headings and body, DM Sans for the one credit line.
@@ -29,8 +30,10 @@ A hidden, locked frame on the Sandbox page, "_January build helpers (code, hidde
 | 1 | What Does a Reproductive Endocrinologist Actually Do? (6) | A, B, C | Built, QA passed |
 | 1 | Three Questions We Wish Every Fertility Patient Felt Comfortable Asking (5) | A, B, C | Built, QA passed |
 | 1 | Behind the Message: What Happens After You Contact RMA? (6) | A, B, C | Built, QA passed |
-| 2 | Before You Try to Conceive (7), Don't Stop a Medication (6), Fertility Question Box (Stories + feed) | | Next |
-| 3 | Cervical Health Awareness Month (6), Endometriosis (7), AMH Explained (6) | | To do |
+| 2 | Before You Try to Conceive: What Should Actually Be Reviewed? (7) | A, B, C | Built, QA passed |
+| 2 | Don't Stop a Medication Because You're Trying to Conceive (6, or static) | A carousel, B static, C carousel | Built, QA passed |
+| 2 | Fertility Question Box (feed + 4 Stories, 1080×1920) | A, B, C | Built, QA passed |
+| 3 | Cervical Health Awareness Month (6), Endometriosis (7), AMH Explained (6) | | Next |
 | 4 | Egg Freezing (8), Why Treatment Dates Can Move (7), National Pre-Pregnancy Awareness Month (static + 5) | | To do |
 
 ## Week 1: versions, Taste Engine and Impeccable
@@ -50,6 +53,24 @@ Each version got a Taste Engine `lookup_slop` check and an Impeccable craft-floo
 | Behind the Message · C, poster type | Title/Body/CTA stack. | "Now What?" at 190 px. The widow rule first shrank the short display lines on slides 5 and 6. | Display lines of three words or fewer may now break naturally, and the shrink is capped at 75%. |
 
 QA scan for Week 1 (`jan-build/qa.js`): 51 frames, each with one centred logo at y 1140. Nothing sits below y 1060 or outside the margins. Fonts are Lora or DM Sans only, with no #F2B489 or #F66504. Two widows were found and fixed.
+
+## Week 2: versions, Taste Engine and Impeccable
+
+| Version | Taste Engine said | Impeccable review | Change |
+|---|---|---|---|
+| Before You Try · A, photo-led (preconception flat-lay) | Section layouts. | The flat-lay (navy notebook, water, plain capsules) avoids pregnancy imagery, as the brief asks. The inner slides use icons for history, cycle, medications, conditions and partner. | Cover headline set to 86 so it ends "Be Reviewed?" instead of leaving "Reviewed?" alone. |
+| Before You Try · B, health record (brief's "personal health-record visual") | Card checks: no side-tab accents; hierarchy comes from state and type, not a colour stripe. | A clipboard sheet lists the five review areas, using the slide headings as row labels. Each slide checks one row and highlights it (navy@8% band, bold label). The explanation sits under the sheet. The closing slide shows all five checked: a resource worth saving. | None. |
+| Before You Try · C, poster type | Title/Body/CTA stack. | "Your" + the review area at 140. The cover ends with "Reviewed?" alone on a line; accepted as one long display word. | None. |
+| Medication · A, photo-led | Section layouts. | The unlabelled amber bottle keeps it calm, not alarming, as the brief asks. A plant ran behind the headline. | Photo re-cropped, plus a soft white scrim behind the headline. |
+| Medication · B, static (brief allows static) | Above the fold: one complete statement. | The cover headline sits on the photo-to-navy fade, with slide 5's "Before making a change, talk with your healthcare provider." as the one supporting line. That covers the internal note: consult before stopping or changing. | None. |
+| Medication · C, poster type | Title/Body/CTA stack. | The full statement at scale; the cover splits "Don't Stop a Medication" and "Because You're Trying to Conceive." "Medication" alone on a line is accepted as display. | None. |
+| Question Box · A, photo-led | Section layouts / transitions. | One photo (phone on a sofa) carries the feed post and Stories 1, 3 and 4. Story 2 sets the four topic questions one per line. The feed crop first hid the phone, and the body line sat on the light blanket. | Feed photo re-cropped to show the phone; fade deepened behind the text. |
+| Question Box · B, the conversation | Section layouts. | The same chat language as Three Questions B, so the series reads as one: topic questions in navy bubbles, RMA's replies in white. | None. |
+| Question Box · C, oversized question marks | Transitions: the glyph carries across, matching Three Questions C. | Story 3 has no glyph, so the sticker area stays clear. Story 4's headline had wrapped into a narrow 5-line column. | Set to 100, 3 lines. |
+
+Instagram Stories: text stays below y 250 (profile bar), and logo and text stay above the bottom 340 px (reply bar). **Story 3 leaves the lower half empty for the real Instagram question sticker, added in the app.** A note on the canvas under each Story 3 says so.
+
+QA scan for Week 2: 49 frames and 141 text layers, all matching the brief. The logo is placed correctly everywhere. Four display-headline widows were found: two fixed, two accepted as single long words.
 
 ## Fact-check and suggestions (for RMA to decide; the graphics use the brief's copy as written)
 
