@@ -3,7 +3,8 @@
 Figma: Sandbox page, below the December batch.
 - Each week is a Figma section named as in the brief, for example "RF January 1-7, 2027".
 - Each asset is a section inside its week, with rows A, B and C.
-- Source images are in "Source images — January", to the right of the weeks.
+- Source images are in "Source images — January", to the right of the weeks: https://www.figma.com/design/4EVDWThiP9h3nuSMMQoArn/RMA-of-Michigan--Anton-?node-id=426-16736
+- Alternate photos are in "Photo options — January", to the right of the Source section: https://www.figma.com/design/4EVDWThiP9h3nuSMMQoArn/RMA-of-Michigan--Anton-?node-id=458-31478
 - Week 1: https://www.figma.com/design/4EVDWThiP9h3nuSMMQoArn/RMA-of-Michigan--Anton-?node-id=421-15189
 - Week 2: https://www.figma.com/design/4EVDWThiP9h3nuSMMQoArn/RMA-of-Michigan--Anton-?node-id=428-18842
 - Week 3: https://www.figma.com/design/4EVDWThiP9h3nuSMMQoArn/RMA-of-Michigan--Anton-?node-id=433-24575
@@ -51,10 +52,10 @@ Each version got an Impeccable craft-floor review of the rendered frames. Taste 
 | REI · A, photo-led (Dr. Jenny S. George, then light slides) | Section layouts: an icon over a heading over a body risks reading as a template. Also checks the hero-to-next transition. | The photo bookends the carousel: cover and closing use the same portrait, so it reads as one piece. The inner slides first had a dead band above the logo. | The inner text block is now centred in the safe area. The cover photo is cropped so the headline clears her chin. The closing fade no longer crosses her smile. |
 | REI · B, the answer builds | No side-tab accents; typographic play limited to a state change. | The concept carries it: each slide adds one "They…" line, so the carousel builds the answer to the cover's question. The current line now always lands on the same baseline (y 560). | Earlier answers stack above that line and are dimmed. The closing slide shows all four answers above the conclusion. |
 | REI · C, poster type | Title/Body/CTA stack; empty space has to look intended. | Scale and tone carry each slide: a dimmed lead-in, then a large phrase. Line balancing first split words ("Endocrinolog-ist", "reproduct-ive"). | Balancing now respects the widest word. On the cover, "Endocrinologist" alone on the second lead-in line is accepted as a single long word. |
-| Three Questions · A, photo-led | Section layouts. | The cover photo (hands on a notebook) sets up the "bring your questions" closing slide, which reuses it. | None beyond QA. |
+| Three Questions · A, photo-led | Section layouts. | The cover photo (hands on a notebook) sets up the "bring your questions" closing slide, which reuses it. | None beyond QA. The A row has since been removed from the file; its Pexels replacement (4841704) is in the Source section. |
 | Three Questions · B, the conversation (brief's speech bubbles) | Alignments: left/right bounce is fine when it's intentional. Contrast checked. | Patient questions are navy bubbles on the right; explanations are white reply bubbles on the left. The three "?" bubbles on the cover stand for the three questions to come. | The cover bubbles had dropped into the logo zone and were pulled up. |
 | Three Questions · C, oversized question marks (brief) | Hero-to-next transition: the repeated glyph ties the slides together. | The 1500 px "?" bleeds off each slide. The questions are the copy's own numbered sequence, so the numbers carry information. | Questions set at one size (84) so none ends on a single word. The cover headline was re-wrapped to avoid a widow ("Asking."). |
-| Behind the Message · A, photo-led (desk) | Section layouts. | The headline sits in navy on the bright wall of the photo. The steps use icons for message, calendar, stethoscope and route. | None beyond QA. |
+| Behind the Message · A, photo-led (desk, Pexels 4315997) | Section layouts. | The headline sits in navy over a soft white scrim on the bright wall of the photo. The steps use icons for message, calendar, stethoscope and route. | None beyond QA. |
 | Behind the Message · B, one route across the carousel | Hero-to-next transition: "great" means one continuous element across slides. This is that. | A single navy line runs through all six slides with one stop per step. It starts at the cover's "you reached out" (mail icon) and ends at "Not sure what to expect?" (help icon). | None. |
 | Behind the Message · C, poster type | Title/Body/CTA stack. | "Now What?" at 190 px. The widow rule first shrank the short display lines on slides 5 and 6. | Display lines of three words or fewer may now break naturally, and the shrink is capped at 75%. |
 
@@ -64,13 +65,13 @@ QA scan for Week 1 (`jan-build/qa.js`): 51 frames, each with one centred logo at
 
 | Version | Taste Engine said | Impeccable review | Change |
 |---|---|---|---|
-| Before You Try · A, photo-led (preconception flat-lay) | Section layouts. | The flat-lay (navy notebook, water, plain capsules) avoids pregnancy imagery, as the brief asks. The inner slides use icons for history, cycle, medications, conditions and partner. | Cover headline set to 86 so it ends "Be Reviewed?" instead of leaving "Reviewed?" alone. |
+| Before You Try · A, photo-led (water jug, glass and notebook, Pexels 8059290) | Section layouts. | The white flat-lay (water and a notebook) avoids pregnancy imagery, as the brief asks. The inner slides use icons for history, cycle, medications, conditions and partner. | Cover headline set to 86 so it ends "Be Reviewed?" instead of leaving "Reviewed?" alone. |
 | Before You Try · B, health record (brief's "personal health-record visual") | Card checks: no side-tab accents; hierarchy comes from state and type, not a colour stripe. | A clipboard sheet lists the five review areas, using the slide headings as row labels. Each slide checks one row and highlights it (navy@8% band, bold label). The explanation sits under the sheet. The closing slide shows all five checked: a resource worth saving. | None. |
 | Before You Try · C, poster type | Title/Body/CTA stack. | "Your" + the review area at 140. The cover ends with "Reviewed?" alone on a line; accepted as one long display word. | None. |
-| Medication · A, photo-led | Section layouts. | The unlabelled amber bottle keeps it calm, not alarming, as the brief asks. A plant ran behind the headline. | Photo re-cropped, plus a soft white scrim behind the headline. |
+| Medication · A, photo-led (Pexels 13779107) | Section layouts. | The unlabelled white bottle, water and capsules keep it calm, not alarming, as the brief asks. A plant ran behind the headline in the first version. | Photo re-cropped, plus a soft white scrim behind the headline. |
 | Medication · B, static (brief allows static) | Above the fold: one complete statement. | The cover headline sits on the photo-to-navy fade, with slide 5's "Before making a change, talk with your healthcare provider." as the one supporting line. That covers the internal note: consult before stopping or changing. | None. |
 | Medication · C, poster type | Title/Body/CTA stack. | The full statement at scale; the cover splits "Don't Stop a Medication" and "Because You're Trying to Conceive." "Medication" alone on a line is accepted as display. | None. |
-| Question Box · A, photo-led | Section layouts / transitions. | One photo (phone on a sofa) carries the feed post and Stories 1, 3 and 4. Story 2 sets the four topic questions one per line. The feed crop first hid the phone, and the body line sat on the light blanket. | Feed photo re-cropped to show the phone; fade deepened behind the text. |
+| Question Box · A, photo-led (Pexels 7283639) | Section layouts / transitions. | One photo (a woman on a sofa with her phone, face turned away) carries the feed post and Stories 1, 3 and 4. Story 2 sets the four topic questions one per line. The feed crop first hid the phone, and the body line sat on the light blanket. | Feed photo re-cropped to show the phone; fade deepened behind the text. |
 | Question Box · B, the conversation | Section layouts. | The same chat language as Three Questions B, so the series reads as one: topic questions in navy bubbles, RMA's replies in white. | None. |
 | Question Box · C, oversized question marks | Transitions: the glyph carries across, matching Three Questions C. | Story 3 has no glyph, so the sticker area stays clear. Story 4's headline had wrapped into a narrow 5-line column. | Set to 100, 3 lines. |
 
@@ -87,10 +88,10 @@ Illustrations (updated Dec 2, your request): the B rows of Cervical Health, AMH 
 | Cervical · A, illustration-led | Section layouts. | The navy cover carries the diagram in white with the cervix filled. Slide 2 labels Uterus, Cervix and Vagina, the words from the slide's own sentence. Screening slides make no fertility claim. | None. |
 | Cervical · B, scientific illustrations (OpenArt GPT vectors) | Section layouts / components: one figure panel per slide, same position and size. | Each slide has its own topic illustration: (1) the reproductive tract with the cervix in navy; (2) a close-up of the cervical canal connecting uterus and vagina; (3) a magnified callout of healthy squamous cervical cells (screening); (4) a typical next to a narrowed canal (stenosis); (5) the cervix in navy with the other organs in outline only (screening is not a fertility test); (6) back to the full tract. All six share one anchor drawing, embedded as SVG source in every prompt so the anatomy stays identical. | Figure panels replace the corner diagram; the closing slide is navy. |
 | Cervical · C, poster type | Title/Body/CTA stack. | Lead-in plus phrase at scale. | Cover re-wrapped to 92 so "Health." isn't alone. |
-| Endometriosis · A, photo-led (notebook, hot-water bottle) | Section layouts. | The photo is calm, not dramatic, and cropped so no face shows. The topics use icons for symptoms, history, cycle, goals and options, as the brief asks: "icons to distinguish symptoms, medical history, and questions". | Cover subhead restored to 64 after the widow rule shrank it, then re-wrapped. |
+| Endometriosis · A, photo-led (woman writing in bed, Pexels 8715972) | Section layouts. | The photo is calm, not dramatic. Her face sits below the title; the option photo (11025211) shows no face. The topics use icons for symptoms, history, cycle, goals and options, as the brief asks: "icons to distinguish symptoms, medical history, and questions". | Cover subhead restored to 64 after the widow rule shrank it, then re-wrapped. |
 | Endometriosis · B, appointment notebook | No side-tab accents: the tabs are the notebook's structure, not a stripe on a card. | Five icon tabs, one per topic; the active tab joins the white page, like a real tabbed notebook. It reads as an appointment-prep resource. The text first sat high on the page. | Page text centred. |
 | Endometriosis · C, bold poster | Title/Body/CTA stack. | "Endometriosis:" at 128 for the bold, straightforward cover the brief asks for. | None. |
-| AMH · A, photo-led (blood tube) | Section layouts. | The tube and rack carry no labels, values or ranges, so no lab results are fabricated. | None. |
+| AMH · A, photo-led (blood tube, Pexels 9628832) | Section layouts. | The tube and rack carry no labels, values or ranges, so no lab results are fabricated. | None. |
 | AMH · B, scientific illustrations (OpenArt GPT vectors) | Section layouts / components. Nested cards: AMH 5's three outlined boxes inside the figure panel would be cards in a card. | (1) The ovary with follicles at every stage (primordial, primary, secondary, antral with the egg on its cumulus); (2) one antral follicle with the granulosa cells, the cells that make AMH, in navy and hormone dots drifting out; (3) the ovarian reserve as many small antral follicles; (4) an egg in faint outline inside a dashed ring, for the egg quality AMH can't measure; (5) a blood tube, an ultrasound view and the ovary: one result among several. | AMH 5 box outlines removed, items enlarged 1.25×. AMH 4 outline tint darkened from #B9C9E4 to #8EA3C8 so it reads on a phone. The ovary's outline seam was fixed (redrawn as an ellipse). |
 | AMH · C, poster type | Typographic play: the variation is scale only, applied to the whole word. | "AMH" at 360 as the cover's anchor; inner slides use lead-in plus phrase. | "AMH" pulled inside the margins (it was 1043 px wide). |
 
@@ -100,13 +101,13 @@ QA scan for Week 3: 57 frames and 134 text layers, all copy from the brief excep
 
 | Version | Taste Engine said | Impeccable review | Change |
 |---|---|---|---|
-| Egg Freezing · A, photo-led (embryology lab) | Section layouts (same lookup as the other photo-led A rows). | Microscope, cryo tank with vapour, pipette over a dish; no labels or screens. The steps use icons for egg, syringe, procedure, microscope, snowflake and flask. | None. |
+| Egg Freezing · A, photo-led (lab, Pexels 8540136) | Section layouts (same lookup as the other photo-led A rows). | Navy-gloved hands with a pipette over a dish; no labels or screens. The steps use icons for egg, syringe, procedure, microscope, snowflake and flask. | None. |
 | Egg Freezing · B, step by step (OpenArt GPT vectors) | Weak matches only (0.39): typographic play and slide-to-slide continuity. No anti-pattern flagged. | The same drawn egg (zona pellucida, perivitelline space, cytoplasm, polar body) carries the story: (1) ice crystals around it; (2) the mature egg; (3) a stimulated ovary with several large follicles; (4) an aspiration needle collecting an egg into a tube; (5) GV, MI and MII eggs, with the mature one marked; (6) vitrification on a carrier into liquid nitrogen; (7) a sperm approaching; (8) back to the cover. | Cover and closing artwork scaled to 90% so the crystals clear the panel edge; slide 5 enlarged 1.2×; the egg's polar body enlarged to read at phone size. The dotted cytoplasm texture was converted so it survives Figma's SVG import. |
 | Egg Freezing · C, poster type | Title/Body/CTA stack. | The closing splits "…an option for the future," / "but it cannot guarantee a future pregnancy." so the guarantee caveat is the big line. | None. |
-| Dates Can Move · A, photo-led (pencil and eraser) | Section layouts. | The eraser makes the point without a calendar or scheduling look. A plant crossed the headline. | Soft white scrim behind the headline. |
+| Dates Can Move · A, photo-led (pencil and blank notebook, Pexels 6913313) | Section layouts. | A blank page and a pencil make the point without a calendar or scheduling look. | Soft white scrim behind the headline; closing crop tightened to drop a spreadsheet at the photo's edge. |
 | Dates Can Move · B, the calendar shifts (brief's calendar concept; the New Year B calendar language you liked) | Section layouts, side-tab accents and slide-to-slide continuity (0.46). No side-tab accents; the same calendar on every slide gives the continuity. | A two-week grid. Monitoring visits (activity, then ultrasound and blood-test icons) lead to the next-step block on day 9. On slide 5 it moves to day 11, with a dashed "moved from" outline and an arrow. The day numbers 1–14 are illustrative only, not real dates. There are no event labels, so it doesn't read as a scheduling announcement. | None. |
 | Dates Can Move · C, poster type | Title/Body/CTA stack. | "Dates Can Move." at 170 on the cover. | None. |
-| Pre-Pregnancy · A, photo-led (static + carousel) | Section layouts. | Two people at a kitchen table with an open notebook: no pregnancy imagery, as the brief asks. The questions use a question icon as the bullet. "Pre-Pregnancy" broke at the hyphen. | A word joiner keeps "Pre-Pregnancy" together. The fade was extended under the static's body line, and lead lines were re-wrapped so "Month." isn't alone. |
+| Pre-Pregnancy · A, photo-led (static + carousel, Pexels 8351179) | Section layouts. | Two people holding mugs at a wooden table: no pregnancy imagery, as the brief asks. The questions use a question icon as the bullet. "Pre-Pregnancy" broke at the hyphen. | A word joiner keeps "Pre-Pregnancy" together. The fade was extended under the static's body line, and lead lines were re-wrapped so "Month." isn't alone. |
 | Pre-Pregnancy · B, appointment notes (brief: "appointment-notes concept, with highlighted questions") | Weak matches only (0.34): contact-form layout and side-tab accents. The card has none. | A sand note card (the RMA note colour), one conversation per card. The questions carry a light navy highlighter, the established RMA emphasis. The headline highlight on the static sat across two lines and read as a block. | Headline highlight removed; questions keep theirs; content centred on the card. |
 | Pre-Pregnancy · C, poster type | Title/Body/CTA stack. | One conversation per slide at scale. Slide 4 ran 2 px past the safe line. | Slide 4 title set to 96. |
 
@@ -125,7 +126,13 @@ One scan over the four week sections found 0 issues across 220 frames and 665 te
 
 The scan is in `jan-build/qa.js`.
 
-All ten AI photos were checked at full size. Hands look natural, and there's no lettering on the microscope, cryo tank, lab, laptop or medicine bottle.
+All Pexels photos (main and options) were checked at full size. None shows a brand name, a product label or legible handwriting. The Dates option's planner shows only printed day numbers.
+
+Photo swap check (Dec 3), run across the whole Sandbox page:
+- No AI photo is left anywhere.
+- Every image fill in the January weeks and Photo options is either a Pexels photo or Dr. George's RMA portrait.
+- Every option frame has one centred logo, at y 1140 on feed posts and above the 340 px safe line on Stories.
+- No peach anywhere.
 
 ## Fact-check and suggestions (for RMA to decide; the graphics use the brief's copy as written)
 
@@ -144,15 +151,39 @@ All ten AI photos were checked at full size. Hands look natural, and there's no 
 
 ## Flags
 
-1. **AI images.** The photos below were generated with OpenArt (GPT Image 2.5 Sunburst) and saved to OpenArt › Personal Project. They contain no faces, labels or legible text.
-   - **Week 1:** hands and notebook (Three Questions); home-office desk with headset (Behind the Message).
-   - **Weeks 2–4:** preconception flat-lay, unlabelled medicine bottle, phone on a sofa, notebook in bed, blood tube in a rack, hands at a kitchen table, embryology lab, pencil and eraser.
+1. **Photos are now real Pexels stock photos, not AI (updated Dec 3, at your request).** Each AI photo in the A rows was replaced with a Pexels photo close to the same subject and framing. Each asset also has one alternate photo, built into the same A-row cover and closing in the "Photo options — January" section. Preview sheets: `previews/jan-pexels-main.jpg` and `previews/jan-pexels-options.jpg`.
 
-   **Behind the Message especially:** the brief asks for approved photos of the patient services team working remotely. The desk photo is a stand-in, so please swap in real team photos if they're available.
+   | Asset | Main photo (in the A row) | Option photo (Photo options section) |
+   |---|---|---|
+   | Behind the Message | [4315997](https://www.pexels.com/photo/4315997/): desk with laptop and headset | [5710687](https://www.pexels.com/photo/5710687/): laptop on a glass desk by a window |
+   | Before You Try | [8059290](https://www.pexels.com/photo/8059290/): water jug, glass and notebook | [3850673](https://www.pexels.com/photo/3850673/): capsules and supplements on marble |
+   | Medication (A row and B static) | [13779107](https://www.pexels.com/photo/13779107/): unlabelled pill bottle, water and capsules | [576831](https://www.pexels.com/photo/576831/): hand holding a pill and a glass of water |
+   | Question Box (feed and Stories) | [7283639](https://www.pexels.com/photo/7283639/): woman on a sofa with her phone, face turned away | [4068311](https://www.pexels.com/photo/person-holding-white-android-smartphone-4068311/): hand holding a phone, blank screen |
+   | Endometriosis | [8715972](https://www.pexels.com/photo/8715972/): woman writing in a notebook in bed | [11025211](https://www.pexels.com/photo/a-woman-sitting-on-sofa-while-writing-in-a-notebook-11025211/): woman writing on a sofa, seen from behind |
+   | AMH | [9628832](https://www.pexels.com/photo/9628832/): gloved hand placing a blood tube in a rack | [9628830](https://www.pexels.com/photo/9628830/): gloved hand holding a blood tube |
+   | Egg Freezing | [8540136](https://www.pexels.com/photo/a-hand-wearing-medical-gloves-putting-liquid-on-a-petri-dish-8540136/): navy-gloved hands, pipette and dish | [8940519](https://www.pexels.com/photo/close-up-of-a-laboratory-worker-wearing-rubber-glove-holding-a-container-8940519/): navy-gloved hand beside a lab well plate |
+   | Dates Can Move | [6913313](https://www.pexels.com/photo/6913313/): hands, pencil and a blank notebook | [4968719](https://www.pexels.com/photo/4968719/): hand writing in a spiral planner |
+   | Pre-Pregnancy (static and carousel) | [8351179](https://www.pexels.com/photo/8351179/): two people holding mugs at a wooden table | [374592](https://www.pexels.com/photo/374592/): two people with mugs at an outdoor table |
+   | Three Questions | [4841704](https://www.pexels.com/photo/4841704/): hands writing in a notebook | — |
 
-   **OpenArt credits:** these 10 images were quoted at 40 credits each (GPT Image 2.5 Sunburst, high, 2K), about 400 in total.
-   - The account balance fell from 4,298 to 2,265 during the session.
-   - The library also shows 21 other generations from today: product and Valentine's images made with Nano Banana 2 and GPT Image 2.6. They are not part of this work, so the balance drop isn't all from January.
+   - **Three Questions:** the A row is no longer in the file. Only Three Questions B_1–B_4 and C_5 remain, so its Pexels photo isn't placed anywhere. It sits in the Source section in case the photo version comes back.
+   - **Checking that the photos are real:**
+     - Pexels pages can't be opened from this build environment (the site blocks automated access), so photographers' names and EXIF data couldn't be read. The links go to each photo's page, where the photographer is credited.
+     - Authenticity was judged visually at full size, and by upload date. Most IDs are 2020–21 uploads (576831 and 374592 are from 2017), before AI image generators were common. 13779107 is a 2022 upload.
+   - **Licence:**
+     - The Pexels License allows free commercial use with no attribution required.
+     - It does not allow selling unaltered copies, implying that the people shown endorse anything, or showing identifiable people in an offensive or negative way.
+     - Because these are health posts, please have RMA's marketing or legal team decide whether an identifiable person can appear on a condition-specific post. The Endometriosis main photo shows the woman's face. The option photo shows her from behind, which avoids the question.
+   - **Changes made with the swap:**
+     - Crops were set slide by slide so faces stay clear of headlines and the logo.
+     - Endometriosis uses 8715972, from the same shoot as the first pick (8715968), because the first pick put her face under the title.
+     - Behind the Message's cover gained the white headline scrim already used on Medication, because the navy title sat on plant leaves.
+     - Before You Try and Medication covers have a stronger navy fade behind the logo, because both photos are very light.
+     - The Dates Can Move closing is cropped 1.25× to drop a spreadsheet at the photo's edge.
+     - Row labels and photo layers now carry the Pexels ID.
+   - **Removed from the file:** the original OpenArt AI photos (about 400 credits) and the unused Pexels uploads. The AI photos are still in OpenArt › Personal Project.
+
+   **Behind the Message especially:** the brief asks for approved photos of the patient services team working remotely. Both desk photos are stand-ins, so please swap in real team photos if they're available.
 2. **Illustrations need clinical review.** The B rows of Cervical Health, AMH and Egg Freezing use simplified vector illustrations generated with OpenArt GPT Image 2.6 (17 SVGs). Please check in particular:
    - the cervical canal close-up and the stenosis comparison (Cervical 2 and 4)
    - granulosa cells shown as the AMH source (AMH 2)
