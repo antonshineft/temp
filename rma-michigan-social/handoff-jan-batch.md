@@ -88,7 +88,7 @@ Illustrations (updated Dec 2, your request): the B rows of Cervical Health, AMH 
 | Cervical · A, illustration-led | Section layouts. | The navy cover carries the diagram in white with the cervix filled. Slide 2 labels Uterus, Cervix and Vagina, the words from the slide's own sentence. Screening slides make no fertility claim. | None. |
 | Cervical · B, scientific illustrations (OpenArt GPT vectors) | Section layouts / components: one figure panel per slide, same position and size. | Each slide has its own topic illustration: (1) the reproductive tract with the cervix in navy; (2) a close-up of the cervical canal connecting uterus and vagina; (3) a magnified callout of healthy squamous cervical cells (screening); (4) a typical next to a narrowed canal (stenosis); (5) the cervix in navy with the other organs in outline only (screening is not a fertility test); (6) back to the full tract. All six share one anchor drawing, embedded as SVG source in every prompt so the anatomy stays identical. | Figure panels replace the corner diagram; the closing slide is navy. |
 | Cervical · C, poster type | Title/Body/CTA stack. | Lead-in plus phrase at scale. | Cover re-wrapped to 92 so "Health." isn't alone. |
-| Endometriosis · A, photo-led (woman writing in bed, Pexels 8715972) | Section layouts. | The photo is calm, not dramatic. Her face sits below the title; the option photo (11025211) shows no face. The topics use icons for symptoms, history, cycle, goals and options, as the brief asks: "icons to distinguish symptoms, medical history, and questions". | Cover subhead restored to 64 after the widow rule shrank it, then re-wrapped. |
+| Endometriosis · A, photo-led (woman writing on a sofa, seen from behind, Pexels 11025211) | Section layouts. | The photo is calm, not dramatic, and shows no face. The topics use icons for symptoms, history, cycle, goals and options, as the brief asks: "icons to distinguish symptoms, medical history, and questions". | Cover subhead restored to 64 after the widow rule shrank it, then re-wrapped. |
 | Endometriosis · B, appointment notebook | No side-tab accents: the tabs are the notebook's structure, not a stripe on a card. | Five icon tabs, one per topic; the active tab joins the white page, like a real tabbed notebook. It reads as an appointment-prep resource. The text first sat high on the page. | Page text centred. |
 | Endometriosis · C, bold poster | Title/Body/CTA stack. | "Endometriosis:" at 128 for the bold, straightforward cover the brief asks for. | None. |
 | AMH · A, photo-led (blood tube, Pexels 9628832) | Section layouts. | The tube and rack carry no labels, values or ranges, so no lab results are fabricated. | None. |
@@ -159,7 +159,7 @@ Photo swap check (Dec 3), run across the whole Sandbox page:
    | Before You Try | [8059290](https://www.pexels.com/photo/8059290/): water jug, glass and notebook | [3850673](https://www.pexels.com/photo/3850673/): capsules and supplements on marble |
    | Medication (A row and B static) | [13779107](https://www.pexels.com/photo/13779107/): unlabelled pill bottle, water and capsules | [576831](https://www.pexels.com/photo/576831/): hand holding a pill and a glass of water |
    | Question Box (feed and Stories) | [7283639](https://www.pexels.com/photo/7283639/): woman on a sofa with her phone, face turned away | [4068311](https://www.pexels.com/photo/person-holding-white-android-smartphone-4068311/): hand holding a phone, blank screen |
-   | Endometriosis | [8715972](https://www.pexels.com/photo/8715972/): woman writing in a notebook in bed | [11025211](https://www.pexels.com/photo/a-woman-sitting-on-sofa-while-writing-in-a-notebook-11025211/): woman writing on a sofa, seen from behind |
+   | Endometriosis | [11025211](https://www.pexels.com/photo/a-woman-sitting-on-sofa-while-writing-in-a-notebook-11025211/): woman writing on a sofa, seen from behind (no face, like the original) | [8715972](https://www.pexels.com/photo/8715972/): woman writing in a notebook in bed (her face shows) |
    | AMH | [9628832](https://www.pexels.com/photo/9628832/): gloved hand placing a blood tube in a rack | [9628830](https://www.pexels.com/photo/9628830/): gloved hand holding a blood tube |
    | Egg Freezing | [8540136](https://www.pexels.com/photo/a-hand-wearing-medical-gloves-putting-liquid-on-a-petri-dish-8540136/): navy-gloved hands, pipette and dish | [8940519](https://www.pexels.com/photo/close-up-of-a-laboratory-worker-wearing-rubber-glove-holding-a-container-8940519/): navy-gloved hand beside a lab well plate |
    | Dates Can Move | [6913313](https://www.pexels.com/photo/6913313/): hands, pencil and a blank notebook | [4968719](https://www.pexels.com/photo/4968719/): hand writing in a spiral planner |
@@ -168,20 +168,26 @@ Photo swap check (Dec 3), run across the whole Sandbox page:
 
    - **Three Questions:** the A row is no longer in the file. Only Three Questions B_1–B_4 and C_5 remain, so its Pexels photo isn't placed anywhere. It sits in the Source section in case the photo version comes back.
    - **Checking that the photos are real:**
-     - Pexels pages can't be opened from this build environment (the site blocks automated access), so photographers' names and EXIF data couldn't be read. The links go to each photo's page, where the photographer is credited.
-     - Authenticity was judged visually at full size, and by upload date. Most IDs are 2020–21 uploads (576831 and 374592 are from 2017), before AI image generators were common. 13779107 is a 2022 upload.
+     - Pexels pages can't be opened from this build environment (the site blocks automated access), so photographers' names, upload dates and EXIF data couldn't be read.
+     - Each photo was checked visually at full size for AI tells. Upload years are estimated from the Pexels ID range: most IDs below about 10 million date from 2021 or earlier, before photoreal AI images were common.
+     - Two photos are above that line and are not date-cleared, only visually checked: 13779107 (Medication main, likely 2022) and 11025211 (Endometriosis main, likely 2022).
+     - If you want only pre-2022 photos, swap Medication to its option (576831, likely 2017). Endometriosis would then need its option, 8715972, which shows her face (see Licence).
+   - **Links:** the links with a descriptive slug came from search results. The ID-only links (`pexels.com/photo/<id>/`) weren't opened from here; Pexels normally redirects them to the photo page, but please spot-check one.
    - **Licence:**
      - The Pexels License allows free commercial use with no attribution required.
      - It does not allow selling unaltered copies, implying that the people shown endorse anything, or showing identifiable people in an offensive or negative way.
-     - Because these are health posts, please have RMA's marketing or legal team decide whether an identifiable person can appear on a condition-specific post. The Endometriosis main photo shows the woman's face. The option photo shows her from behind, which avoids the question.
+     - Because these are health posts, please have RMA's marketing or legal team decide whether an identifiable person can appear on a condition-specific post. The Endometriosis main photo shows the woman from behind, like the AI photo it replaces (no face). The option, 8715972, shows her face.
    - **Changes made with the swap:**
      - Crops were set slide by slide so faces stay clear of headlines and the logo.
-     - Endometriosis uses 8715972, from the same shoot as the first pick (8715968), because the first pick put her face under the title.
+     - Endometriosis: the first pick (8715968) put her face under the title. The same shoot's 8715972 fixed the crop but still shows her face, so the faceless 11025211 is the main photo and 8715972 is the option.
      - Behind the Message's cover gained the white headline scrim already used on Medication, because the navy title sat on plant leaves.
      - Before You Try and Medication covers have a stronger navy fade behind the logo, because both photos are very light.
      - The Dates Can Move closing is cropped 1.25× to drop a spreadsheet at the photo's edge.
+     - The Question Box Story 4 photo is cropped 1.2× so the phone sits below the logo rather than behind it.
+     - The Medication option cover is cropped 1.12× so the pill clears the headline.
      - Row labels and photo layers now carry the Pexels ID.
-   - **Removed from the file:** the original OpenArt AI photos (about 400 credits) and the unused Pexels uploads. The AI photos are still in OpenArt › Personal Project.
+   - **Removed from the file:** the original OpenArt AI photos (about 400 credits) and the unused Pexels uploads. The AI photos are still in OpenArt › Personal Project. The "no AI photo left" check covered the Sandbox page only.
+   - **Older previews:** `previews/jan-w1…w4-*.png` still show the AI photos on the photo-led A rows. `previews/jan-pexels-main.jpg` replaces them for those rows; the B and C rows in those sheets are unchanged.
 
    **Behind the Message especially:** the brief asks for approved photos of the patient services team working remotely. Both desk photos are stand-ins, so please swap in real team photos if they're available.
 2. **Illustrations need clinical review.** The B rows of Cervical Health, AMH and Egg Freezing use simplified vector illustrations generated with OpenArt GPT Image 2.6 (17 SVGs). Please check in particular:

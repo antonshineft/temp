@@ -41,10 +41,10 @@
     "replaces": "AI image (OpenArt), removed Dec 3"
   },
   "endo_notebook": {
-    "hash": "6eafa3cb5b42ad40c67496e580324483a57a3aab",
+    "hash": "347ea7cb8f582c9719a9d042474ae93629f1348d",
     "w": 2400,
-    "h": 3600,
-    "source": "Pexels 8715972 · woman writing in a notebook in bed · https://www.pexels.com/photo/8715972/ · Pexels License",
+    "h": 1600,
+    "source": "Pexels 11025211 · woman writing on a sofa, seen from behind · https://www.pexels.com/photo/a-woman-sitting-on-sofa-while-writing-in-a-notebook-11025211/ · Pexels License",
     "replaces": "AI image (OpenArt), removed Dec 3"
   },
   "amh_tube": {
@@ -104,10 +104,10 @@
     "use": "Photo options section (alternate)"
   },
   "endo_notebook_option": {
-    "hash": "347ea7cb8f582c9719a9d042474ae93629f1348d",
+    "hash": "6eafa3cb5b42ad40c67496e580324483a57a3aab",
     "w": 2400,
-    "h": 1600,
-    "source": "Pexels 11025211 · woman writing on a white sofa, seen from behind · https://www.pexels.com/photo/11025211/ · Pexels License",
+    "h": 3600,
+    "source": "Pexels 8715972 · woman writing in a notebook in bed (face shows) · https://www.pexels.com/photo/8715972/ · Pexels License",
     "use": "Photo options section (alternate)"
   },
   "amh_tube_option": {
