@@ -33,7 +33,7 @@ A hidden, locked frame on the Sandbox page, "_January build helpers (code, hidde
 | 1 | What Does a Reproductive Endocrinologist Actually Do? (6) | A, B, C | Built, QA passed |
 | 1 | Three Questions We Wish Every Fertility Patient Felt Comfortable Asking (5) | A, B, C | Built, QA passed |
 | 1 | Behind the Message: What Happens After You Contact RMA? (6) | A, B, C | Built, QA passed |
-| 2 | Before You Try to Conceive: What Should Actually Be Reviewed? (7) | A, B, C | Built, QA passed |
+| 2 | Before You Try to Conceive: What Should Actually Be Reviewed? (7) | The Record (redesign); the earlier A, B, C were removed Dec 10 | Approved Dec 10, see `handoff-before-you-try-redesign.md` |
 | 2 | Don't Stop a Medication Because You're Trying to Conceive (6, or static) | A carousel, B static, C carousel | Built, QA passed |
 | 2 | Fertility Question Box (feed + 4 Stories, 1080×1920) | A, B, C | Built, QA passed |
 | 3 | Cervical Health Awareness Month (6) | A, B, C | Built, QA passed |
@@ -65,9 +65,7 @@ QA scan for Week 1 (`jan-build/qa.js`): 51 frames, each with one centred logo at
 
 | Version | Taste Engine said | Impeccable review | Change |
 |---|---|---|---|
-| Before You Try · A, photo-led (water jug, glass and notebook, Pexels 8059290) | Section layouts. | The white flat-lay (water and a notebook) avoids pregnancy imagery, as the brief asks. The inner slides use icons for history, cycle, medications, conditions and partner. | Cover headline set to 86 so it ends "Be Reviewed?" instead of leaving "Reviewed?" alone. |
-| Before You Try · B, health record (brief's "personal health-record visual") | Card checks: no side-tab accents; hierarchy comes from state and type, not a colour stripe. | A clipboard sheet lists the five review areas, using the slide headings as row labels. Each slide checks one row and highlights it (navy@8% band, bold label). The explanation sits under the sheet. The closing slide shows all five checked: a resource worth saving. | None. |
-| Before You Try · C, poster type | Title/Body/CTA stack. | "Your" + the review area at 140. The cover ends with "Reviewed?" alone on a line; accepted as one long display word. | None. |
+| Before You Try · A, B, C | Removed Dec 10. | Replaced by the approved redesign, The Record (ruled record page). See `handoff-before-you-try-redesign.md`. | None. |
 | Medication · A, photo-led (Pexels 13779107) | Section layouts. | The unlabelled white bottle, water and capsules keep it calm, not alarming, as the brief asks. A plant ran behind the headline in the first version. | Photo re-cropped, plus a soft white scrim behind the headline. |
 | Medication · B, static (brief allows static) | Above the fold: one complete statement. | The cover headline sits on the photo-to-navy fade, with slide 5's "Before making a change, talk with your healthcare provider." as the one supporting line. That covers the internal note: consult before stopping or changing. | None. |
 | Medication · C, poster type | Title/Body/CTA stack. | The full statement at scale; the cover splits "Don't Stop a Medication" and "Because You're Trying to Conceive." "Medication" alone on a line is accepted as display. | None. |
@@ -156,7 +154,7 @@ Photo swap check (Dec 3), run across the whole Sandbox page:
    | Asset | Main photo (in the A row) | Option photo (Photo options section) |
    |---|---|---|
    | Behind the Message | [4315997](https://www.pexels.com/photo/4315997/): desk with laptop and headset | [5710687](https://www.pexels.com/photo/5710687/): laptop on a glass desk by a window |
-   | Before You Try | [8059290](https://www.pexels.com/photo/8059290/): water jug, glass and notebook | [3850673](https://www.pexels.com/photo/3850673/): capsules and supplements on marble |
+   | Before You Try (earlier rows removed Dec 10; the approved Record version uses no photo) | [8059290](https://www.pexels.com/photo/8059290/): water jug, glass and notebook | [3850673](https://www.pexels.com/photo/3850673/): capsules and supplements on marble |
    | Medication (A row and B static) | [13779107](https://www.pexels.com/photo/13779107/): unlabelled pill bottle, water and capsules | [576831](https://www.pexels.com/photo/576831/): hand holding a pill and a glass of water |
    | Question Box (feed and Stories) | [7283639](https://www.pexels.com/photo/7283639/): woman on a sofa with her phone, face turned away | [4068311](https://www.pexels.com/photo/person-holding-white-android-smartphone-4068311/): hand holding a phone, blank screen |
    | Endometriosis | [11025211](https://www.pexels.com/photo/a-woman-sitting-on-sofa-while-writing-in-a-notebook-11025211/): woman writing on a sofa, seen from behind (no face, like the original) | [8715972](https://www.pexels.com/photo/8715972/): woman writing in a notebook in bed (her face shows) |
@@ -181,7 +179,7 @@ Photo swap check (Dec 3), run across the whole Sandbox page:
      - Crops were set slide by slide so faces stay clear of headlines and the logo.
      - Endometriosis: the first pick (8715968) put her face under the title. The same shoot's 8715972 fixed the crop but still shows her face, so the faceless 11025211 is the main photo and 8715972 is the option.
      - Behind the Message's cover gained the white headline scrim already used on Medication, because the navy title sat on plant leaves.
-     - Before You Try and Medication covers have a stronger navy fade behind the logo, because both photos are very light.
+     - The Medication cover (and the since-removed Before You Try cover) has a stronger navy fade behind the logo, because both photos are very light.
      - The Dates Can Move closing is cropped 1.25× to drop a spreadsheet at the photo's edge.
      - The Question Box Story 4 photo is cropped 1.2× so the phone sits below the logo rather than behind it.
      - The Medication option cover is cropped 1.12× so the pill clears the headline.

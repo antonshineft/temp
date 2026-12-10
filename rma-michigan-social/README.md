@@ -10,6 +10,7 @@ Everything for this project lives in this folder so it stays separate from the a
 - `handoff-dec-batch.md` — December batch: status by week, three versions per asset, and client flags (weeks 5–6 built; weeks 7–9 next)
 - `handoff-sunfish-cares.md` — Sunfish Cares holiday promo: SpringCreek carousel converted to RMA fonts and colours, with confirmation flags (URL slug, offer terms)
 - `handoff-jan-batch.md` — January batch: status by week, three versions per asset, fact-check notes and client flags (`jan-build/` holds the copy file, helpers and QA scan)
+- `handoff-before-you-try-redesign.md` — Before You Try to Conceive carousel (Week 2 #1), approved redesign: The Record, a ruled record page in Century BT; earlier versions removed
 - `previews/` — contact sheets exported from the Figma Sandbox page
 
 Figma (Sandbox page): https://www.figma.com/design/4EVDWThiP9h3nuSMMQoArn/RMA-of-Michigan--Anton-?node-id=35-2
