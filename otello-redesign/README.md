@@ -43,27 +43,22 @@ plugin-home-search.js ТОЛЬКО ДЛЯ ПРЕДПРОСМОТРА: копия
 
 ## Как поставить выбранный вариант на сайт
 
-Готовую дочернюю тему WordPress можно собрать, когда будет доступ к коду плагина или шаблона, который выводит главную. Сейчас его не видно снаружи. Ниже ручной путь для разработчика сайта.
+Вариант C собран в дочернюю тему Astra: `wordpress/astra-child-otello` (готовый к загрузке архив `astra-child-otello.zip` лежит в архиве для разработчика `dist/otello-dev-handoff.zip`).
 
-1. **Сделайте резервную копию.** Это база и папка темы, или снимок хостинга.
-2. **Создайте дочернюю тему Astra**, например `astra-child`, и скопируйте в неё `otello.css`, `otello-search.css`, `favicon.svg`, `img/` и `assets/`.
-3. **Подключите стили.** В `functions.php` дочерней темы подключите на главной (`is_front_page()`) все `<link rel="stylesheet">` из `<head>` файла `index.html`, в том же порядке: шрифты Google, файлы `assets/…`, блок `<style>` с переменными палитры, `otello-search.css`, `otello.css`.
-4. **Подключите скрипты** `assets/system.js`, `assets/motion/motion.js` и `assets/layout/layout.js` как модули (`type="module"`), в подвале.
-5. **Перенесите разметку.** Содержимое `<body>` из `index.html` (шапка, `<main>`, подвал) переносится в шаблон главной: файл `front-page.php` дочерней темы или шаблон плагина.
-   - Строки `otello-preview.js` и `plugin-home-search.js` **не переносите.** На сайте настоящий скрипт и ключ выводит плагин.
-   - Пути `img/…` и `assets/…` замените на `get_stylesheet_directory_uri()`.
-6. **Проверьте на копии сайта.**
-   - Поиск находит гостиницу и показывает промокод.
-   - Кнопка «Скопировать» работает.
-   - Ссылки на города открываются.
-   - Метка «Реклама…» с erid на месте.
-7. **Откат.** Включите обратно тему Astra или удалите `front-page.php`. Нынешняя главная вернётся, так как её шаблон не трогали.
+Тема меняет только главную. Установка, проверки, настройки LiteSpeed и Rank Math, правки и откат описаны в `wordpress/INSTALL.md`.
+
+Коротко:
+1. Резервная копия, затем «Внешний вид → Темы → Загрузить тему» → `astra-child-otello.zip` → «Активировать».
+2. Проверить поиск, кнопки «Скопировать», калькулятор, ссылки и метку рекламы.
+3. Откат: включить обратно Astra.
+
+Тема собирается из `option-c/index.html` скриптом `python3 wordpress/build-theme.py`. Правки вносите в макет и пересобирайте.
 
 ## Что заменить до запуска
 
 - **Изображения варианта C** созданы Google Gemini (модель gemini-2.5-flash-image) специально для этой страницы: номер гостиницы, пять городов, стойка регистрации, хозяйка гостиницы, гостья с телефоном. Достопримечательности на них узнаваемы, но это не фотографии реальных мест: если важна точность, замените города фото каталога. Строку «Изображения в макете созданы Google Gemini» в подвале уберите или оставьте по своим правилам. У каждого `<img>` атрибут `data-source="generated"`.
 - **Фотографии варианта B** временные: Wikimedia Commons, свободные лицензии, авторы указаны в `credits.html`.
-- **Картинка для соцсетей.** В варианте C готов `share.jpg` (1200×630); в `<head>` указан адрес `https://promokod-otello.ru/share.jpg`. Положите файл в корень сайта или поправьте адрес.
+- **Картинка для соцсетей.** В варианте C готов `share.jpg` (1200×630); в теме WordPress он лежит в `otello/share.jpg`; поставьте его картинкой главной в Rank Math (см. `wordpress/INSTALL.md`).
 - **Цифры и сроки.** 6 030 гостиниц, 93 направления, SPATPM до 31.12.2026, акция для первых 100 гостиниц. Взяты с нынешнего сайта на 10.12.2026. Если они выводятся из базы, лучше подставить их из WordPress.
 - **Маркировка рекламы.** «Реклама. ООО «ДубльГИС», ИНН …, erid …» перенесена в подвал как есть. Если erid меняется, его нужно править в шаблоне.
 
@@ -83,6 +78,6 @@ plugin-home-search.js ТОЛЬКО ДЛЯ ПРЕДПРОСМОТРА: копия
 
 Three self-contained homepage options for promokod-otello.ru. The live site is WordPress, the Astra theme, LiteSpeed and Rank Math. Its homepage search is a custom plugin, an AJAX action called `promokod_home_promo_search`. All three options keep the plugin's markup contract (`.home-promo-search-form`, `.home-promo-search-input`, `#home-promo-result` inside `.home-promo-search-wrap`), so the plugin's script works unchanged. `otello-preview.js` and `plugin-home-search.js` exist only for offline preview and must not be deployed.
 
-To install, move the `<body>` markup into a child theme's `front-page.php` and enqueue the listed CSS and JS. Roll back by switching back to Astra.
+Option C is built into an Astra child theme, `wordpress/astra-child-otello` (installable zip in `dist/otello-dev-handoff.zip`). It changes only the front page. See `wordpress/INSTALL.md` for install, checks, LiteSpeed and Rank Math settings, editing (`python3 wordpress/build-theme.py`) and rollback (switch back to Astra).
 
 Option C was chosen. Its P1 review findings are fixed, the «Как получить скидку» steps were rebuilt as three static cards with interface mock-ups (the pinned-scroll animation rendered broken and left a blank screen), and every image was replaced with one generated by Google Gemini for the page. The photos in B are openly licensed stand-ins, credited in `credits.html`. Open each option through a local web server: browsers don't load JavaScript modules from a page opened as a file. See REVIEW.md for the design review.

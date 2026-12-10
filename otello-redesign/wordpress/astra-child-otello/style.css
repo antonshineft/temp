@@ -1,0 +1,10 @@
+/*
+Theme Name:   Astra Child: В отели — дешевле!
+Description:  Дочерняя тема Astra с новой главной страницей promokod-otello.ru (вариант C «Бренд»). Меняет только главную (front-page.php); остальные страницы остаются на Astra.
+Template:     astra
+Version:      1.0.0
+Requires at least: 6.5
+Requires PHP: 7.4
+Text Domain:  astra-child-otello
+*/
+/* Стили главной лежат в папке otello/ и подключаются в functions.php только на главной. */
