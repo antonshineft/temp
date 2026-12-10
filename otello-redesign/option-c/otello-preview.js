@@ -38,8 +38,8 @@
     b.textContent = 'Макет для согласования · поиск на тестовых данных';
     b.setAttribute('role', 'note');
     b.style.cssText = 'position:fixed;left:12px;bottom:12px;z-index:9999;padding:6px 10px;border-radius:6px;' +
-      'background:rgba(20,20,20,.82);color:#fff;font:500 12px/1.3 system-ui,sans-serif;pointer-events:none;max-width:calc(100vw - 24px)';
-    document.body.appendChild(b);
+      'background:#222;color:#fff;font:500 12px/1.3 system-ui,sans-serif;pointer-events:none;max-width:calc(100vw - 24px)';
+    (document.querySelector('.footer__legal') || document.body).appendChild(b);
   }
   if (document.body) badge(); else document.addEventListener('DOMContentLoaded', badge);
 })();

@@ -29,7 +29,7 @@
 
 /* города: строки-ссылки */
 #cities .rows a.rows__name { color: var(--ink); text-decoration: none; font-size: var(--t-lead); }
-#cities .rows a.rows__name:hover { color: var(--accent); }
+#cities .rows a.rows__name:hover { color: #11692f; }
 #cities .rows__value { color: var(--ink); font-weight: 500; }
 #cities .rows a.rows__name { min-height: 44px; display: flex; align-items: center; }
 #cities .rows > li > p { color: var(--ink); }
@@ -44,7 +44,6 @@
   .nav.nav--split:not(.is-open) .nav__actions + .nav__toggle { margin-left: auto; }
 }
 @media (max-width: 639px) {
-  .hero .home-promo-search-form label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   main > section > .wrap > .grid.fill { flex: none; }
   .side-photo { flex: none; aspect-ratio: 4 / 3; min-height: 0; }
   .calc { padding: var(--s-5); margin-top: var(--s-6); }
@@ -61,10 +60,74 @@
   #cities .rows > li { padding-block: var(--s-3); }
   #cities .frame--fill { flex: none; height: 180px; min-height: 0; }
   #promo .side-photo { flex: none; aspect-ratio: 2 / 1; }
-  #promo .calc__hint, #promo #calc-range, #promo .calc__note { display: none; }
+  #promo .calc__hint, #promo #calc-range { display: none; }
 }
 
 .calc .calc__hint { color: var(--muted); font-size: var(--t-small); font-weight: 400; }
-/* закреплённые шаги: текст и кадр от верха секции, как у остальных */
-main #how.is-live[data-moment] > .mo-pc__grid { align-content: start; padding-top: var(--padt); }
-main #how.is-live[data-moment] .mo-pc__visuals { aspect-ratio: auto; height: calc(100svh - var(--padt) - var(--padb)); max-height: none; border-radius: var(--r-lg); overflow: hidden; }
+
+/* поиск: ссылки на города под полем */
+.city-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-4); margin-top: var(--s-5); font-size: var(--t-small); }
+.city-links span { color: var(--muted); }
+.city-links a { color: var(--ink); font-weight: 500; text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; min-height: 32px; display: inline-flex; align-items: center; }
+.city-links a:hover { color: #11692f; text-decoration-color: currentColor; }
+
+/* карточка с кодом на фото — кнопка копирования */
+button.ly-float { display: grid; gap: var(--s-1); text-align: left; font: inherit; color: var(--ink); cursor: pointer; border: 1px solid var(--line); }
+button.ly-float:hover { border-color: var(--accent); }
+button.ly-float:focus-visible, .copy-code:focus-visible { outline: 2px solid var(--action); outline-offset: 2px; }
+button.ly-float .copy-code__label { color: var(--accent); font-weight: 600; font-size: var(--t-small); }
+.copy-code.is-copied .copy-code__label::before { content: "✓ "; }
+
+/* шаги: три карточки с макетом интерфейса */
+.steps { list-style: none; padding: 0; margin: 0; row-gap: var(--s-7); align-items: stretch; }
+.step { display: flex; flex-direction: column; gap: var(--s-3); min-width: 0; }
+.step h3 { font-size: var(--t-lead); font-weight: 500; }
+.step > p:last-child { color: var(--ink); max-width: 40ch; }
+.step__n { color: var(--accent); font-weight: 600; font-size: var(--t-small); margin-top: var(--s-3); }
+.step__ui { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; gap: var(--s-3); min-height: 196px; padding: var(--s-6) clamp(24px, 3vw, 48px);
+  border-radius: var(--r-lg); background: var(--surface); }
+.ui-field { display: flex; align-items: center; height: 48px; padding: 0 var(--s-4); border: 1px solid var(--line-strong); border-radius: var(--r-md); background: var(--bg); font-size: 17px; }
+.ui-field i { width: 2px; height: 22px; margin-left: 2px; background: var(--ink); }
+.ui-hit { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px var(--s-3); padding: var(--s-4); border-radius: var(--r-md); background: var(--bg); box-shadow: 0 1px 2px rgb(0 0 0 / .06); }
+.ui-hit span { color: var(--muted); font-size: var(--t-small); grid-column: 1; }
+.ui-hit em { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-style: normal; font-weight: 600; letter-spacing: .04em; color: var(--accent); }
+.ui-cap, .ui-terms { color: var(--muted); font-size: var(--t-small); }
+.ui-code { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); padding: var(--s-3) var(--s-3) var(--s-3) var(--s-4); border: 1.5px dashed var(--accent); border-radius: var(--r-md); background: var(--bg); }
+.ui-code b { font: 600 26px/1 var(--font-display); letter-spacing: .06em; color: var(--accent); }
+.ui-btn { padding: 8px 14px; border-radius: var(--r-md); background: var(--action); color: var(--action-ink); font-size: var(--t-small); font-weight: 600; white-space: nowrap; }
+.ui-line { display: flex; justify-content: space-between; gap: var(--s-3); font-variant-numeric: tabular-nums; }
+.ui-line span:last-child { white-space: nowrap; }
+.ui-line--off { color: var(--accent); font-weight: 600; }
+.ui-line--total { padding-top: var(--s-3); border-top: 1px solid var(--line-strong); font-weight: 600; font-size: var(--t-lead); }
+
+/* города: вся строка — ссылка; последняя строка ведёт ко всем направлениям */
+#cities .rows > li { position: relative; }
+#cities .rows a.rows__name::after { content: ""; position: absolute; inset: 0; }
+#cities .rows > li:hover .rows__value { color: #11692f; }
+#cities .rows__all a.rows__name { font-weight: 600; }
+#cities .rows > li { padding-block: var(--s-3); }
+#cities .rows > li:first-child { padding-top: 0; }
+
+/* скидка: копирование и переход на Отелло */
+#promo .btn-row { gap: var(--s-3) var(--s-5); }
+
+/* финал: две кнопки */
+.closing__cta .btn-row { gap: var(--s-3) var(--s-6); }
+.closing__cta .btn-row .link { color: var(--ink); min-height: 44px; }
+
+@media (max-width: 639px) {
+  main > #how > .wrap > .steps.fill { flex: 1 1 auto; display: flex; flex-direction: column; row-gap: var(--s-6); }
+  .step { flex: 1 1 auto; }
+  .step__ui { min-height: 0; padding: var(--s-5); }
+  .hero__kicker { display: none; }
+  .hero__text { min-width: 0; max-width: 100%; }
+  .city-links { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; margin-top: var(--s-4); scrollbar-width: none; }
+  .city-links > * { flex: none; }
+  footer .closing__cta .btn-row { flex-direction: column; align-items: stretch; flex-wrap: wrap; }
+  footer .closing__cta .btn-row > * { width: 100%; justify-content: center; }
+}
+@media (min-width: 640px) {
+  .steps { grid-template-rows: minmax(0, 1fr) auto auto auto; row-gap: 0; }
+  .step { display: grid; grid-row: span 4; grid-template-rows: subgrid; gap: var(--s-3) 0; }
+  .step__n { margin-top: var(--s-4); }
+}

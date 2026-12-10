@@ -149,3 +149,34 @@ These come from the content and the plugin, not the styling, so each of them app
   - the ad marking and erid.
 - `share.jpg` for `og:image` doesn't exist yet.
 - The preview JS files (`otello-preview.js`) fake the AJAX answer and **must not be deployed**; see README.md.
+
+---
+
+## Round 2: option C chosen, fixes applied (10.12.2026)
+
+**P1 fixes**
+- **Search label:** it now says «Название гостиницы», and the example is a hotel the preview knows (Славянка). Under the field, a row of city links («Или выберите город: Москва, Санкт-Петербург, Сочи, Казань, Все 93») goes to the /location/ pages.
+- **The code can be copied without searching:** the hero card is now a button, #promo has «Скопировать код» plus «Выбрать номер на Отелло» (marked `rel="sponsored"`), and the closing section has «Скопировать SPATPM». Each shows «Скопировано», and a screen reader hears it through a live region.
+- **#cities:** the whole row is a link now (before, «Открыть» couldn't be clicked), and a last row «Все 93 города и региона» goes to /locations/.
+- **One universal code or one per hotel:** the FAQ now says SPATPM works for a first booking at any hotel, and that a hotel's own offer is listed on its card. **The owner still needs to confirm this.**
+
+**Also fixed**
+- **Hotel-owner terms** read the same in both places: «0 ₽ навсегда для первых 100 гостиниц, подключённых до 31.12.2026».
+- **Calculator:** the discount is rounded down (16 666 → 2 499 ₽); an empty or negative entry keeps the last result instead of showing 0 ₽; the cap note now shows on phones.
+- **Search label on phones** stays visible.
+- **FAQ:** «Почему скидка не видна сразу?» became «Скидка не появилась. Что проверить?».
+- **Share image:** `share.jpg` (1200×630) was added, with an absolute `og:image` URL and its size.
+- **City link hover** is darker (#11692f), for AA contrast.
+
+**«Как получить скидку на гостиницу»**
+- **The problem:** the pinned-scroll animation drew its three photos as a jumbled strip inside an empty frame. On phones it left an empty box and nearly a screen of blank space before «Гостиницы по городам».
+- **The fix:** the animation is gone. The section now has three cards in a row, each showing the actual step as an interface mock-up: the search finding Славянка, the code with its «Скопировать» button, and Otello's checkout with the discount applied.
+- **Fit:** the section is exactly one screen on desktop. On phones the three cards fill the section's two screens, with no gap.
+
+**Images:** all nine content images and the share image were generated with Google Gemini (gemini-2.5-flash-image on Vertex AI) for this page, replacing every stand-in photo; the Imagen models are not enabled on the project. Each is about 1 250 px on its long side, served as 640 px and full-size JPGs.
+
+**Design check (taste-skill gate):** a new run started for the changed page. Round 1 found 10 problems and round 2 found 3; round 3 **PASSED**.
+- Waived: `hero-lines`, as before.
+- Waived: `moment-none`. The kit expects one scroll animation per page, and the pinned one was removed at the client's request.
+
+**Delivery bug found and fixed:** the earlier file pruning loaded the pages straight from disk, where browsers block JavaScript modules, so a few files that other scripts import looked unused and were removed. That was `assets/ui/ui.js` in all three options, plus the letters-assemble and word-highlight `moment.css` files in A and B. They are restored, and each page now loads over HTTP with no missing files.

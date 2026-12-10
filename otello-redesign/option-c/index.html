@@ -4,12 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>В отели — дешевле! Промокоды Отелло на гостиницы России</title>
-<meta name="claude:search" content="Homepage redesign option C for a Russian hotel promo-code catalog: brand green page with hotel search, pinned how-it-works steps, city list, a discount calculator, plans for hotel owners and FAQ. Preview build with a mocked search.">
+<meta name="claude:search" content="Homepage redesign option C for a Russian hotel promo-code catalog: brand green page with hotel search, three how-it-works steps with interface mock-ups, city list, a discount calculator, plans for hotel owners and FAQ. Preview build with a mocked search.">
 <meta name="description" content="Каталог 6 030 гостиниц с промокодами Отелло: найдите отель по названию, посчитайте скидку и бронируйте на Отелло или на сайте гостиницы.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="В отели — дешевле! Промокоды Отелло на гостиницы России">
 <meta property="og:description" content="Промокод SPATPM: 15 % на первую бронь на Отелло, до 2 500 ₽. 6 030 гостиниц в 93 городах и регионах.">
-<meta property="og:image" content="share.jpg">
+<meta property="og:image" content="https://promokod-otello.ru/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#f5f7f3">
@@ -42,9 +44,6 @@
 <link rel="stylesheet" href="otello.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-<link rel="modulepreload" href="assets/moments/moments.js">
-<link rel="modulepreload" href="assets/moments/lib.js">
-<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
 <!-- ПРЕДПРОСМОТР: две строки ниже только для просмотра без сервера. В WordPress их нет (см. README). -->
 <script src="otello-preview.js" defer></script>
 <script src="plugin-home-search.js" defer></script>
@@ -54,8 +53,8 @@
      deal: hero split (фото и карточка с промокодом), nav nav-split, close close-type, footer footer-dark,
            rhythm surface-pairs (#cities и #promo на одной подложке), buttons solid, mark initial
      palette: цвета нынешнего сайта (зелёный #15803d на светлом), сведённые к одному акценту; type manrope (кириллица)
-     moments: pinned-chapters в #how
-     photographs: все — замена до своих фото каталога (список в REVIEW.md) -->
+     #how: три шага с макетами интерфейса (без закреплённой прокрутки)
+     images: созданы Google Gemini для макета; замените на фото каталога, если нужны настоящие места -->
 
 <header class="nav nav--split">
   <div class="wrap nav__bar">
@@ -103,48 +102,71 @@
         <p class="hero__lead">6&nbsp;030 гостиниц в 93 городах и регионах. Найдите свою по названию и бронируйте со скидкой на Отелло.</p>
         <div class="home-promo-search-wrap" id="search">
           <form class="home-promo-search-form" autocomplete="off" role="search" aria-label="Поиск промокода для гостиницы">
-            <label for="hotel-q">Название гостиницы или города</label>
+            <label for="hotel-q">Название гостиницы</label>
             <div class="search__row">
-              <input id="hotel-q" type="search" class="home-promo-search-input" name="hotel_name" placeholder="Например: Ильмень, Миасс" minlength="2" required>
+              <input id="hotel-q" type="search" class="home-promo-search-input" name="hotel_name" placeholder="Например: Славянка, Челябинск" minlength="2" required>
               <button type="submit" class="btn btn--primary home-promo-search-button">Найти промокод</button>
             </div>
           </form>
           <div id="home-promo-result" class="home-promo-result" aria-live="polite" hidden></div>
         </div>
+        <nav class="city-links" aria-label="Гостиницы по городам">
+          <span>Или выберите город:</span>
+          <a href="https://promokod-otello.ru/location/gostinicy-moskvy/">Москва</a>
+          <a href="https://promokod-otello.ru/location/gostinicy-sankt-peterburga/">Санкт-Петербург</a>
+          <a href="https://promokod-otello.ru/location/oteli-sochi-i-krasnodarskogo-kraya/">Сочи</a>
+          <a href="https://promokod-otello.ru/location/gostinicy-kazani-i-oteli-tatarstana/">Казань</a>
+          <a href="https://promokod-otello.ru/locations/">Все 93</a>
+        </nav>
       </div>
       <div class="hero__media span-6 start-7">
-        <img src="img/m61880133-1280.jpg" srcset="img/m61880133-640.jpg 640w, img/m61880133-1280.jpg 1280w" sizes="(max-width: 1023px) 100vw, 50vw" alt="Подушки на подоконнике под белой шторой, маленькая лампа у окна" style="--ly-pos: 50% 62%" fetchpriority="high" data-source="library" data-subject="деталь гостиничного номера">
-        <div class="ly-float">
-          <div class="ly-float__row"><span class="ly-live">Первая бронь на Отелло</span><span>до 2&nbsp;500&nbsp;₽</span></div>
-          <div class="ly-float__title">Промокод SPATPM, скидка 15&nbsp;%</div>
-        </div>
+        <img src="img/g-hero-896.jpg" srcset="img/g-hero-640.jpg 640w, img/g-hero-896.jpg 896w" sizes="(max-width: 1023px) 100vw, 50vw" alt="Светлый номер гостиницы утром: белая постель с зелёным пледом, окно с лёгкими шторами" style="--ly-pos: 50% 55%" fetchpriority="high" data-source="generated">
+        <button class="ly-float copy-code" type="button" data-code="SPATPM" aria-label="Скопировать промокод SPATPM">
+          <span class="ly-float__row"><span class="ly-live">Первая бронь на Отелло</span><span>до 2&nbsp;500&nbsp;₽</span></span>
+          <span class="ly-float__title">Промокод SPATPM, скидка 15&nbsp;%</span>
+          <span class="copy-code__label">Скопировать</span>
+        </button>
       </div>
     </div></div>
   </section>
 
-  <section class="section" id="how" style="--h: 2" data-moment="pinned-chapters" aria-labelledby="how-h">
-    <div class="wrap mo-pc__grid">
-      <div class="mo-pc__text">
+  <section class="section" id="how" style="--hm: 2" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="section-head">
         <h2 id="how-h">Как получить скидку на гостиницу</h2>
-        <ol class="mo-pc__steps">
-          <li class="mo-pc__step">
-            <h3>Найдите гостиницу в каталоге</h3>
-            <p>Поиск по названию или адресу, либо список гостиниц города. На карточке все действующие акции Отелло.</p>
-            <figure class="mo-pc__visual"><img src="img/f92412513-1280.jpg" srcset="img/f92412513-640.jpg 640w, img/f92412513-1280.jpg 1280w" sizes="(max-width: 639px) 100vw, 80vw" alt="Парусник у причала на Неве, за ним Троицкий мост" loading="lazy" data-source="stand-in" data-subject="Санкт-Петербург"></figure>
-          </li>
-          <li class="mo-pc__step">
-            <h3>Скопируйте промокод</h3>
-            <p>Кнопка на карточке копирует код и открывает Отелло в новой вкладке. Срок и предел скидки указаны рядом.</p>
-            <figure class="mo-pc__visual"><img src="img/f48393828-1280.jpg" srcset="img/f48393828-640.jpg 640w, img/f48393828-1280.jpg 1280w" sizes="(max-width: 639px) 100vw, 80vw" alt="Белые стены Казанского кремля, купола собора и башня Сююмбике" loading="lazy" data-source="stand-in" data-subject="Казань"></figure>
-          </li>
-          <li class="mo-pc__step">
-            <h3>Введите его при оплате</h3>
-            <p>Отелло пересчитает цену до оплаты. Если тариф не участвует в акции, сервис скажет об этом.</p>
-            <figure class="mo-pc__visual"><img src="img/m61777357-1280.jpg" srcset="img/m61777357-640.jpg 640w, img/m61777357-1280.jpg 1280w" sizes="(max-width: 639px) 100vw, 80vw" alt="Окно спальни с тонкой шторой, смятое одеяло на кровати" loading="lazy" data-source="library" data-subject="гостиничный номер"></figure>
-          </li>
-        </ol>
+        <p>Три шага, около минуты. Каталог подсказывает код, а бронь и оплата проходят на Отелло.</p>
       </div>
-      <div class="mo-pc__visuals frame"></div>
+      <ol class="steps grid fill">
+        <li class="step span-4">
+          <div class="step__ui" role="img" aria-label="Поиск: введено «Славян», найдена гостиница Славянка в Челябинске с промокодом SPATPM">
+            <div class="ui-field"><span>Славян</span><i aria-hidden="true"></i></div>
+            <div class="ui-hit"><b>Гостиница Славянка</b><span>Челябинск</span><em>SPATPM</em></div>
+          </div>
+          <p class="step__n">Шаг 1</p>
+          <h3>Найдите гостиницу</h3>
+          <p>Начните вводить название, результат появится сразу. Или откройте список гостиниц города.</p>
+        </li>
+        <li class="step span-4">
+          <div class="step__ui" role="img" aria-label="Промокод SPATPM с кнопкой «Скопировать»: 15 процентов, до 2 500 рублей, до 31.12.2026">
+            <p class="ui-cap">Промокод на первую бронь</p>
+            <div class="ui-code"><b>SPATPM</b><span class="ui-btn">Скопировать</span></div>
+            <p class="ui-terms">15&nbsp;% · до 2&nbsp;500&nbsp;₽ · до 31.12.2026</p>
+          </div>
+          <p class="step__n">Шаг 2</p>
+          <h3>Скопируйте промокод</h3>
+          <p>Кнопка рядом с кодом. Скидка, предел и срок указаны тут же.</p>
+        </li>
+        <li class="step span-4">
+          <div class="step__ui" role="img" aria-label="Оформление брони на Отелло: проживание 15 000 рублей, промокод SPATPM минус 2 250, к оплате 12 750 рублей">
+            <div class="ui-line"><span>Проживание, 2 ночи</span><span>15&nbsp;000&nbsp;₽</span></div>
+            <div class="ui-line ui-line--off"><span>Промокод SPATPM</span><span>−2&nbsp;250&nbsp;₽</span></div>
+            <div class="ui-line ui-line--total"><span>К оплате</span><span>12&nbsp;750&nbsp;₽</span></div>
+          </div>
+          <p class="step__n">Шаг 3</p>
+          <h3>Введите его при оплате</h3>
+          <p>В поле промокода на Отелло. Цена пересчитается до оплаты; если тариф не участвует, Отелло скажет об этом.</p>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -152,22 +174,23 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="cities-h">Гостиницы по городам</h2>
-        <p>Пять направлений, где ищут чаще всего, и ещё 88 городов и регионов в каталоге.</p>
+        <p>Пять направлений, где ищут чаще всего.</p>
       </div>
       <div class="grid grid--top fill" data-peek>
         <ul class="rows span-6">
-          <li data-peek-to="msk"><a class="rows__name" href="https://promokod-otello.ru/location/gostinicy-moskvy/">Москва</a><span class="rows__value">Открыть</span><p>Гостиницы и апарт-отели в центре и у вокзалов</p></li>
-          <li data-peek-to="spb"><a class="rows__name" href="https://promokod-otello.ru/location/gostinicy-sankt-peterburga/">Санкт-Петербург</a><span class="rows__value">Открыть</span><p>Центр, набережные и пригороды</p></li>
-          <li data-peek-to="sochi"><a class="rows__name" href="https://promokod-otello.ru/location/oteli-sochi-i-krasnodarskogo-kraya/">Сочи и Краснодарский край</a><span class="rows__value">Открыть</span><p>Побережье и Красная Поляна</p></li>
-          <li data-peek-to="kzn"><a class="rows__name" href="https://promokod-otello.ru/location/gostinicy-kazani-i-oteli-tatarstana/">Казань и Татарстан</a><span class="rows__value">Открыть</span><p>Гостиницы у Кремля и по республике</p></li>
-          <li data-peek-to="ekb"><a class="rows__name" href="https://promokod-otello.ru/location/gostinicy-ekaterinburga/">Екатеринбург</a><span class="rows__value">Открыть</span><p>Гостиницы Урала</p></li>
+          <li data-peek-to="msk"><a class="rows__name" href="https://promokod-otello.ru/location/gostinicy-moskvy/">Москва</a><span class="rows__value" aria-hidden="true">Открыть</span><p>Гостиницы и апарт-отели в центре и у вокзалов</p></li>
+          <li data-peek-to="spb"><a class="rows__name" href="https://promokod-otello.ru/location/gostinicy-sankt-peterburga/">Санкт-Петербург</a><span class="rows__value" aria-hidden="true">Открыть</span><p>Центр, набережные и пригороды</p></li>
+          <li data-peek-to="sochi"><a class="rows__name" href="https://promokod-otello.ru/location/oteli-sochi-i-krasnodarskogo-kraya/">Сочи и Краснодарский край</a><span class="rows__value" aria-hidden="true">Открыть</span><p>Побережье и Красная Поляна</p></li>
+          <li data-peek-to="kzn"><a class="rows__name" href="https://promokod-otello.ru/location/gostinicy-kazani-i-oteli-tatarstana/">Казань и Татарстан</a><span class="rows__value" aria-hidden="true">Открыть</span><p>Гостиницы у Кремля и по республике</p></li>
+          <li data-peek-to="ekb"><a class="rows__name" href="https://promokod-otello.ru/location/gostinicy-ekaterinburga/">Екатеринбург</a><span class="rows__value" aria-hidden="true">Открыть</span><p>Гостиницы Урала</p></li>
+          <li class="rows__all"><a class="rows__name" href="https://promokod-otello.ru/locations/">Все 93 города и региона</a><span class="rows__value" aria-hidden="true">→</span></li>
         </ul>
         <div class="frame frame--photo frame--fill span-6 start-7">
-          <img class="frame__img" data-peek-for="msk" src="img/f202764685-1280.jpg" srcset="img/f202764685-640.jpg 640w, img/f202764685-1280.jpg 1280w, img/f202764685-1920.jpg 1920w" sizes="(max-width: 1023px) 100vw, 60vw" alt="Особняки Софийской набережной в Москве летним вечером" loading="lazy" data-source="stand-in" data-subject="Москва">
-          <img class="frame__img" data-peek-for="spb" src="img/f92412513-1280.jpg" srcset="img/f92412513-640.jpg 640w, img/f92412513-1280.jpg 1280w" sizes="(max-width: 1023px) 100vw, 60vw" alt="Парусник у причала на Неве" loading="lazy" hidden data-source="stand-in" data-subject="Санкт-Петербург">
-          <img class="frame__img" data-peek-for="sochi" src="img/f44594373-1280.jpg" srcset="img/f44594373-640.jpg 640w, img/f44594373-1280.jpg 1280w, img/f44594373-1920.jpg 1920w" sizes="(max-width: 1023px) 100vw, 60vw" alt="Заснеженные вершины над Красной Поляной" loading="lazy" hidden data-source="stand-in" data-subject="Сочи">
-          <img class="frame__img" data-peek-for="kzn" src="img/f113277944-1280.jpg" srcset="img/f113277944-640.jpg 640w, img/f113277944-1280.jpg 1280w, img/f113277944-1920.jpg 1920w" sizes="(max-width: 1023px) 100vw, 60vw" alt="Белые храмы и купола Казани с высоты Кремля" loading="lazy" hidden data-source="stand-in" data-subject="Казань">
-          <img class="frame__img" data-peek-for="ekb" src="img/f135626579-1280.jpg" srcset="img/f135626579-640.jpg 640w, img/f135626579-1280.jpg 1280w, img/f135626579-1920.jpg 1920w" sizes="(max-width: 1023px) 100vw, 60vw" alt="Набережная Городского пруда в Екатеринбурге летом" loading="lazy" hidden data-source="stand-in" data-subject="Екатеринбург">
+          <img class="frame__img" loading="lazy" data-peek-for="msk" src="img/g-msk-1248.jpg" srcset="img/g-msk-640.jpg 640w, img/g-msk-1248.jpg 1248w" sizes="(max-width: 1023px) 100vw, 62vw" alt="Московский Кремль и набережная на закате" data-source="generated">
+          <img class="frame__img" loading="lazy" data-peek-for="spb" src="img/g-spb-1248.jpg" srcset="img/g-spb-640.jpg 640w, img/g-spb-1248.jpg 1248w" sizes="(max-width: 1023px) 100vw, 62vw" alt="Дворцовая набережная Невы и разведённый мост светлым вечером" data-source="generated" hidden>
+          <img class="frame__img" loading="lazy" data-peek-for="sochi" src="img/g-sochi-1248.jpg" srcset="img/g-sochi-640.jpg 640w, img/g-sochi-1248.jpg 1248w" sizes="(max-width: 1023px) 100vw, 62vw" alt="Курорт в Красной Поляне: шале среди зелёных склонов и снежные вершины" data-source="generated" hidden>
+          <img class="frame__img" loading="lazy" data-peek-for="kzn" src="img/g-kzn-1248.jpg" srcset="img/g-kzn-640.jpg 640w, img/g-kzn-1248.jpg 1248w" sizes="(max-width: 1023px) 100vw, 62vw" alt="Казанский кремль и мечеть Кул-Шариф в сумерках" data-source="generated" hidden>
+          <img class="frame__img" loading="lazy" data-peek-for="ekb" src="img/g-ekb-1248.jpg" srcset="img/g-ekb-640.jpg 640w, img/g-ekb-1248.jpg 1248w" sizes="(max-width: 1023px) 100vw, 62vw" alt="Набережная Городского пруда и каменная плотина в Екатеринбурге" data-source="generated" hidden>
         </div>
       </div>
     </div>
@@ -180,7 +203,11 @@
           <h2 id="promo-h">Сколько вы сэкономите</h2>
           <p>15&nbsp;% на первую бронь на Отелло, не больше 2&nbsp;500&nbsp;₽. Бонусы СберСпасибо принимаются, код действует до 31.12.2026.</p>
           <p class="promo-code" aria-label="Промокод S P A T P M">SPATPM</p>
-          <div class="frame frame--photo side-photo"><img class="frame__img" src="img/d88-1280.jpg" srcset="img/d88-640.jpg 640w, img/d88-1280.jpg 1280w" sizes="(max-width: 1023px) 100vw, 40vw" alt="Лампа с абажуром на тумбочке в солнечном свете" loading="lazy" data-source="library" data-subject="деталь гостиничного номера" style="--pos: 50% 30%"></div>
+          <div class="btn-row">
+            <button class="btn btn--primary copy-code" type="button" data-code="SPATPM"><span class="copy-code__label">Скопировать код</span></button>
+            <a class="link" href="https://otello.tpk.lv/eCpwivRb?erid=2VtzqvYDHMf" rel="sponsored noopener" target="_blank">Выбрать номер на Отелло<span class="sr-only"> (откроется в новой вкладке)</span></a>
+          </div>
+          <div class="frame frame--photo side-photo"><img class="frame__img" src="img/g-promo-1184.jpg" srcset="img/g-promo-640.jpg 640w, img/g-promo-1184.jpg 1184w" sizes="(max-width: 1023px) 100vw, 40vw" alt="Стойка регистрации гостиницы: звонок, ключ-карта и телефон на деревянной стойке" loading="lazy" style="--pos: 50% 60%" data-source="generated"></div>
         </div>
         <form class="calc span-6 start-7" id="calc" aria-label="Расчёт скидки по промокоду SPATPM">
           <label for="calc-sum">Стоимость проживания, ₽</label>
@@ -203,7 +230,7 @@
         <div class="span-4 side-col">
           <h2 id="hotels-h">Размещение для гостиниц</h2>
           <p>Первые 100 гостиниц, подключённые до 31.12.2026, получают прямое бронирование бесплатно и навсегда.</p>
-          <div class="frame frame--photo side-photo"><img class="frame__img" src="img/m61856012-1280.jpg" srcset="img/m61856012-640.jpg 640w, img/m61856012-1280.jpg 1280w" sizes="(max-width: 639px) 230vw, 40vw" alt="Полосатая льняная подушка на белой постели, настенная лампа и свет из окна" loading="lazy" data-source="library" data-subject="деталь гостиничного номера"></div>
+          <div class="frame frame--photo side-photo"><img class="frame__img" src="img/g-hotels-864.jpg" srcset="img/g-hotels-640.jpg 640w, img/g-hotels-864.jpg 864w" sizes="(max-width: 639px) 100vw, 34vw" alt="Хозяйка небольшой гостиницы за стойкой регистрации в уютном холле" loading="lazy" style="--pos: 50% 35%" data-source="generated"></div>
         </div>
         <article class="card card--plan span-4 start-5">
           <h3>Базовая карточка</h3>
@@ -218,7 +245,7 @@
         </article>
         <article class="card card--plan is-featured span-4 start-9">
           <h3>С прямым бронированием</h3>
-          <p class="price"><span class="t-stat">0&nbsp;₽</span><span>при подключении до 31.12.2026</span></p>
+          <p class="price"><span class="t-stat">0&nbsp;₽</span><span>навсегда для первых 100 гостиниц, подключённых до 31.12.2026</span></p>
           <a class="btn btn--primary" href="https://promokod-otello.ru/add-hotel/">Подключить бронирование</a>
           <ul class="checks">
             <li>Ссылка на официальный сайт</li>
@@ -238,12 +265,12 @@
           <h2 id="faq-h">Вопросы о промокодах</h2>
           <p>Промокод не сработал или ссылка ведёт не туда? Напишите, проверим.</p>
           <a class="link" href="https://promokod-otello.ru/kontakty/">Написать в поддержку</a>
-          <div class="frame frame--photo side-photo"><img class="frame__img" src="img/m61777177-1280.jpg" srcset="img/m61777177-640.jpg 640w, img/m61777177-1280.jpg 1280w" sizes="(max-width: 639px) 230vw, 50vw" alt="Стопка вязаных пледов на деревянном столе" loading="lazy" data-source="library" data-subject="деталь гостиничного номера"></div>
+          <div class="frame frame--photo side-photo"><img class="frame__img" src="img/g-faq-864.jpg" srcset="img/g-faq-640.jpg 640w, img/g-faq-864.jpg 864w" sizes="(max-width: 639px) 100vw, 40vw" alt="Путешественница на кровати в номере проверяет бронь в телефоне, рядом открытый чемодан" loading="lazy" style="--pos: 50% 40%" data-source="generated"></div>
         </div>
         <div class="faq span-6 start-7">
-          <div class="faq__item"><h3>Где взять промокод для гостиницы?</h3><p>На её карточке в каталоге. У каждой акции указаны скидка, предел и срок.</p></div>
+          <div class="faq__item"><h3>Где взять промокод для гостиницы?</h3><p>Код SPATPM действует на первую бронь на Отелло в любой гостинице каталога. Если у гостиницы есть своя акция, она указана на её карточке со скидкой, пределом и сроком.</p></div>
           <div class="faq__item"><h3>Куда вводить промокод?</h3><p>На Отелло, в поле промокода при оформлении брони. Цена пересчитается до оплаты.</p></div>
-          <div class="faq__item"><h3>Почему скидка не видна сразу?</h3><p>Отелло применяет код на шаге оплаты и проверяет тариф. Если тариф не участвует в акции, сервис скажет об этом.</p></div>
+          <div class="faq__item"><h3>Скидка не появилась. Что проверить?</h3><p>SPATPM действует только на первую бронь на Отелло и не на всех тарифах. Код применяется на шаге оплаты; вводите его латиницей.</p></div>
           <div class="faq__item"><h3>Можно ли платить бонусами СберСпасибо?</h3><p>Да, по большинству акций бонусами можно оплатить до 99&nbsp;% брони.</p></div>
           <div class="faq__item"><h3>Вы бронируете номера?</h3><p>Нет. Каталог не турагентство и не система бронирования: бронь и оплата проходят на Отелло или у гостиницы.</p></div>
         </div>
@@ -259,7 +286,11 @@
         <h2 id="close-h">Промокод для вашей поездки</h2>
         <p>SPATPM: 15&nbsp;% на первое бронирование на Отелло, не больше 2&nbsp;500&nbsp;₽, до 31 декабря 2026.</p>
       </div>
-      <a class="btn btn--primary btn--xl btn--wide" href="#search">Найти промокод<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      <div class="btn-row">
+        <button class="btn btn--primary copy-code" type="button" data-code="SPATPM"><span class="copy-code__label">Скопировать SPATPM</span></button>
+        <a class="link" href="#search">Найти гостиницу по названию</a>
+      </div>
+      <p class="sr-only" id="copy-status" aria-live="polite"></p>
     </div>
     <div class="closing__links">
       <div class="grid">
@@ -275,25 +306,45 @@
       <div class="footer__legal">
         <span>&copy; 2026 «В отели — дешевле!». Не турагентство и не система бронирования.</span>
         <span class="ad-mark">Реклама. ООО «ДубльГИС», ИНН 5405276278, erid 2VtzqwJcFe1</span>
-        <a class="credits-link" href="credits.html">Фотографии: Wikimedia Commons, авторы и лицензии</a>
+        <span class="credits-link">Изображения в макете созданы Google Gemini.</span>
       </div>
     </div>
   </div>
 </footer>
 
 <script>
+/* кнопки «Скопировать» у промокода */
+(() => {
+  const status = document.getElementById('copy-status');
+  const fallback = code => { const t = document.createElement('textarea'); t.value = code; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); return ok; };
+  document.querySelectorAll('.copy-code').forEach(btn => {
+    const label = btn.querySelector('.copy-code__label'), text = label.textContent;
+    btn.addEventListener('click', async () => {
+      const code = btn.dataset.code; let ok = false;
+      try { await navigator.clipboard.writeText(code); ok = true; } catch (e) { ok = fallback(code); }
+      label.textContent = ok ? 'Скопировано' : code; btn.classList.toggle('is-copied', ok);
+      status.textContent = ok ? 'Промокод ' + code + ' скопирован' : 'Не удалось скопировать, код: ' + code;
+      clearTimeout(btn._t); btn._t = setTimeout(() => { label.textContent = text; btn.classList.remove('is-copied'); }, 2400);
+    });
+  });
+})();
+</script>
+<script>
 /* расчёт скидки SPATPM: 15 %, не больше 2 500 ₽ */
 (() => {
   const sum = document.getElementById('calc-sum'), range = document.getElementById('calc-range');
   const off = document.getElementById('calc-off'), total = document.getElementById('calc-total'), note = document.getElementById('calc-note');
   if (!sum) return;
-  const rub = n => Math.round(n).toLocaleString('ru-RU').replace(/\s/g, ' ') + ' ₽';
+  const rub = n => Math.floor(n).toLocaleString('ru-RU').replace(/\s/g, ' ') + ' ₽';
   const run = v => {
-    const s = Math.max(0, Number(v) || 0), d = Math.min(s * 0.15, 2500);
+    const s = Number(v);
+    if (v === '' || !Number.isFinite(s) || s <= 0) return;  /* пустое поле: оставить прошлый расчёт */
+    const d = Math.min(Math.floor(s * 0.15), 2500);
     off.textContent = rub(d); total.textContent = rub(s - d);
     note.textContent = d >= 2500 ? 'Скидка упёрлась в предел 2 500 ₽.' : 'Предел 2 500 ₽ наступает при брони от 16 667 ₽.';
   };
-  sum.addEventListener('input', () => { range.value = sum.value; run(sum.value); });
+  sum.addEventListener('input', () => { if (Number(sum.value) > 0) range.value = sum.value; run(sum.value); });
   range.addEventListener('input', () => { sum.value = range.value; run(range.value); });
   document.getElementById('calc').addEventListener('submit', e => e.preventDefault());
 })();
