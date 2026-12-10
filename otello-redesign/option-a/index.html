@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="ru" data-type="software" data-radius="soft" data-buttons="pill" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>В отели — дешевле! Промокоды Отелло для 6 030 гостиниц</title>
+<meta name="claude:search" content="Homepage redesign option A for a Russian hotel promo-code catalog: teal software-style landing page with app-window mockups, hotel search, steps, plans for hotel owners and FAQ. Preview build with a mocked search.">
+<meta name="description" content="Найдите гостиницу по названию и получите действующий промокод Отелло: условия, срок и расчёт скидки на карточке отеля.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="В отели — дешевле! Промокоды Отелло для 6 030 гостиниц">
+<meta property="og:description" content="Поиск гостиницы по названию, промокод Отелло и расчёт скидки на одной карточке.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f7f9f8">
+<link rel="canonical" href="https://promokod-otello.ru/">
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400..700&family=JetBrains+Mono:wght@400..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #f7f9f8; --p-surface: #ebf0ee; --p-ink: #06525c; --p-muted: #2f737d;
+  --p-accent: #06525c; --p-accent-ink: #f7f9f8; --p-action: #06525c; --p-action-ink: #f7f9f8;
+  --p-inv-bg: #06525c; --p-inv-surface: #205d66; --p-inv-ink: #f7f9f8; --p-inv-muted: #c1d0d2;
+  --p-inv-accent: #f7f9f8; --p-inv-accent-ink: #06525c; --p-inv-action: #f7f9f8; --p-inv-action-ink: #06525c;
+  --font-display: "Onest", system-ui, sans-serif;
+  --font-text: "Onest", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.04em;
+}
+</style>
+<link rel="stylesheet" href="assets/ui/base.css">
+<link rel="stylesheet" href="assets/ui/window/fragment.css">
+<link rel="stylesheet" href="assets/layout/demo.css">
+<link rel="stylesheet" href="otello-search.css">
+<link rel="stylesheet" href="otello.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/letters-assemble/moment.js">
+<!-- ПРЕДПРОСМОТР: две строки ниже только для просмотра без сервера. В WordPress их нет:
+     настройки поиска и скрипт выводит плагин сайта (см. README). -->
+<script src="otello-preview.js" defer></script>
+<script src="plugin-home-search.js" defer></script>
+</head>
+<body>
+<!-- type: software (поиск промокода — продукт сайта)
+     deal: hero collage, nav nav-centre (nav-cards без фотографий → nav-centre), close close-type, footer footer-dark,
+           rhythm space, buttons pill, mark initial, grounds none
+     palette teal-on-paper: холодный бумажный фон и тёмно-бирюзовый акцент продолжают зелёный цвет нынешнего сайта
+           и не спорят с цветом Отелло в результатах; type onest (первые три пары без кириллицы)
+     moments: letters-assemble в #commission -->
+
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">К содержанию</a>
+    <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">В</span>В отели — дешевле!</a>
+    <nav class="nav__links" aria-label="Главное меню">
+      <div class="nav__item">
+        <a class="nav__link" href="#card">Каталог <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">Направления</p>
+              <a href="https://promokod-otello.ru/location/gostinicy-moskvy/">Москва<span>Гостиницы и апарт-отели</span></a>
+              <a href="https://promokod-otello.ru/location/gostinicy-sankt-peterburga/">Санкт-Петербург<span>Центр и пригороды</span></a>
+              <a href="https://promokod-otello.ru/location/oteli-sochi-i-krasnodarskogo-kraya/">Сочи<span>Побережье и Красная Поляна</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Ещё города</p>
+              <a href="https://promokod-otello.ru/location/gostinicy-kazani-i-oteli-tatarstana/">Казань<span>Гостиницы Татарстана</span></a>
+              <a href="https://promokod-otello.ru/location/gostinicy-ekaterinburga/">Екатеринбург<span>Гостиницы Урала</span></a>
+              <a href="https://promokod-otello.ru/locations/">Все направления<span>93 города и региона</span></a>
+            </div>
+            <div class="menu-col span-3 start-10">
+              <p class="t-label">Гостиницам</p>
+              <a href="https://promokod-otello.ru/add-hotel/">Добавить гостиницу<span>Модерация до 24 часов</span></a>
+              <a href="https://promokod-otello.ru/dlya-oteley/">Условия размещения<span>Бесплатно до 31.12.2026</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#how">Скидка</a></div>
+      <div class="nav__item"><a class="nav__link" href="#hotels">Гостиницам</a></div>
+      <div class="nav__item"><a class="nav__link" href="#faq">Вопросы</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#search">Найти промокод</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Меню">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--collage" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <h1 id="hero-h">Промокоды Отелло для 6&nbsp;030 гостиниц</h1>
+        <p class="hero__lead">Введите название гостиницы: на её карточке действующий промокод Отелло, условия и срок.</p>
+        <!-- Поиск: классы и id как у плагина сайта (home-promo-*), его скрипт работает с этой разметкой как есть -->
+        <div class="home-promo-search-wrap" id="search">
+          <form class="home-promo-search-form" autocomplete="off" role="search" aria-label="Поиск промокода для гостиницы">
+            <label for="hotel-q">Название гостиницы или города</label>
+            <div class="search__row">
+              <input id="hotel-q" type="search" class="home-promo-search-input" name="hotel_name" placeholder="Например: Славянка, Челябинск" minlength="2" required>
+              <button type="submit" class="btn btn--primary home-promo-search-button">Найти промокод</button>
+            </div>
+          </form>
+          <div id="home-promo-result" class="home-promo-result" aria-live="polite" hidden></div>
+        </div>
+        <p class="hero__proof">Нет вашей гостиницы? <a class="link" href="https://promokod-otello.ru/add-hotel/">Добавить гостиницу</a></p>
+      </div>
+      <div class="hero__art span-6 start-7" role="img" aria-label="Поиск по каталогу: гостиницы Челябинска и области с промокодами, и промокод, скопированный для брони за 15 000 ₽">
+        <div class="ly-piece ly-piece--main d-win" aria-hidden="true">
+          <div class="d-win__bar"><span class="d-win__dots"><i></i><i></i><i></i></span><span>Челябинская область</span></div>
+          <div class="d-win__body">
+            <div class="d-side">
+              <span class="is-on"><i></i>По названию</span><span><i></i>По адресу</span>
+              <span class="d-side__label">Города</span><span><i></i>Челябинск</span><span><i></i>Миасс</span><span><i></i>Чебаркуль</span>
+            </div>
+            <div class="d-main">
+              <div class="d-main__head"><h4>Гостиницы</h4><span class="d-btn">Славянка</span></div>
+              <div class="d-tabs"><span class="is-on">Все</span><span>С промокодом</span><span>Премиум</span></div>
+              <div class="d-rows">
+                <div class="d-row"><span class="d-thumb" style="background:#cfe0dc"></span><div><b>Гостиница Славянка</b><small>Челябинск, проспект Ленина</small></div><span class="num">2 кода</span><span class="d-chip">Актуально</span></div>
+                <div class="d-row"><span class="d-thumb" style="background:#dfe7d6"></span><div><b>Парк-отель ELOVOE</b><small>Чебаркуль, санаторий Еловое</small></div><span class="num">Скидка</span><span class="d-chip">Актуально</span></div>
+                <div class="d-row"><span class="d-thumb" style="background:#e6e1d3"></span><div><b>Гостиница Ильмень</b><small>Миасс, Автозаводская</small></div><span class="num">Скидка</span><span class="d-chip">Актуально</span></div>
+                <div class="d-row"><span class="d-thumb" style="background:#d8e4ea"></span><div><b>Гостиница ShelestoFF</b><small>Кострома, Коммунаров</small></div><span class="num">Сайт</span><span class="d-chip d-chip--low">Премиум</span></div>
+                <div class="d-row"><span class="d-thumb" style="background:#e9e2d8"></span><div><b>Апарт-отель Тета</b><small>Москва, Окружной проезд</small></div><span class="num">Скидка</span><span class="d-chip">Актуально</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ly-piece ly-piece--note d-card" aria-hidden="true" data-ly-steps="700">
+          <div class="d-card__row"><h5>Промокод SPATPM</h5><span class="d-chip" data-step data-step-at="4">Скопирован</span></div>
+          <div class="d-note__line" data-step><i>✓</i><span><b>15&nbsp;%</b>, не больше 2&nbsp;500&nbsp;₽</span></div>
+          <div class="d-note__line" data-step><i>✓</i><span>Бронь на <b>15&nbsp;000&nbsp;₽</b>: скидка 2&nbsp;250&nbsp;₽</span></div>
+          <div class="d-note__line" data-step><i>✓</i><span>Отелло открыт в новой вкладке</span></div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="card" aria-labelledby="card-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <h2 id="card-h" class="span-5">Карточка гостиницы с промокодами</h2>
+        <p class="span-6 start-7">Слева гостиницы города, справа открытая карточка: каждая акция Отелло со сроком и условиями, кнопка, которая копирует код и открывает бронирование, и калькулятор скидки. <a class="link" href="https://promokod-otello.ru/hotels/gostinica-slavyanka-chelyabinsk/">Открыть карточку Славянки</a></p>
+      </div>
+      <div class="ui app fill" role="img" aria-label="Каталог гостиниц Челябинска и открытая карточка гостиницы Славянка с двумя промокодами Отелло и калькулятором скидки">
+        <div class="app__pane app__pane--list">
+          <div class="ui ui-panel ui-win">
+            <div class="ui-win__bar">
+              <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="ui-win__crumb">Каталог <i>/</i> <b>Челябинск</b></span>
+              <span class="ui-spacer"></span>
+              <span class="ui-win__search" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg><span class="ui-win__ph">Название</span></span>
+            </div>
+            <div class="ui-win__body">
+              <nav class="ui-win__side" aria-hidden="true">
+                <span class="ui-win__nav is-on">Все<em>12</em></span>
+                <span class="ui-win__nav">Промокод<em>9</em></span>
+                <span class="ui-win__nav">Премиум<em>1</em></span>
+                <span class="ui-win__label">Рядом</span>
+                <span class="ui-win__nav"><span class="ui-win__hash">#</span>Миасс</span>
+                <span class="ui-win__nav"><span class="ui-win__hash">#</span>Чебаркуль</span>
+              </nav>
+              <div class="ui-win__main">
+                <div class="ui-win__cols" aria-hidden="true"><span>Гостиница</span><span>Адрес</span><span>Статус</span><span></span></div>
+                <ul class="ui-win__rows">
+                  <li class="ui-win__row is-sel"><span class="ui-avatar" data-tone="1">С</span><span class="ui-win__who">Гостиница Славянка</span><span class="ui-win__sub">Челябинск, проспект Ленина</span><span class="ui-win__st">2 кода</span><span class="ui-win__age"></span></li>
+                  <li class="ui-win__row"><span class="ui-avatar" data-tone="3">E</span><span class="ui-win__who">Парк-отель ELOVOE</span><span class="ui-win__sub">Чебаркуль, санаторий Еловое</span><span class="ui-win__st">Скидка</span><span class="ui-win__age"></span></li>
+                  <li class="ui-win__row"><span class="ui-avatar" data-tone="4">И</span><span class="ui-win__who">Гостиница Ильмень</span><span class="ui-win__sub">Миасс, Автозаводская</span><span class="ui-win__st">Скидка</span><span class="ui-win__age"></span></li>
+                  <li class="ui-win__row"><span class="ui-avatar" data-tone="2">Т</span><span class="ui-win__who">Апарт-отель Тета</span><span class="ui-win__sub">Москва, Окружной проезд</span><span class="ui-win__st">Скидка</span><span class="ui-win__age"></span></li>
+                  <li class="ui-win__row"><span class="ui-avatar" data-tone="5">Ш</span><span class="ui-win__who">Гостиница ShelestoFF</span><span class="ui-win__sub">Кострома, Коммунаров</span><span class="ui-win__st is-done">Премиум</span><span class="ui-win__age"></span></li>
+                  <li class="ui-win__row"><span class="ui-avatar" data-tone="3">Г</span><span class="ui-win__who">Отель Грин Флоу</span><span class="ui-win__sub">Сочи, Красная Поляна</span><span class="ui-win__st is-done">Премиум</span><span class="ui-win__age"></span></li>
+                  <li class="ui-win__row"><span class="ui-avatar" data-tone="1">С</span><span class="ui-win__who">Гостиница Славянка</span><span class="ui-win__sub">Ресторан на 50 гостей</span><span class="ui-win__st">2 кода</span><span class="ui-win__age"></span></li>
+                  <li class="ui-win__row"><span class="ui-avatar" data-tone="4">И</span><span class="ui-win__who">Гостиница Ильмень</span><span class="ui-win__sub">Миасс, у озера</span><span class="ui-win__st">Скидка</span><span class="ui-win__age"></span></li>
+                  <li class="ui-win__row"><span class="ui-avatar" data-tone="3">E</span><span class="ui-win__who">Парк-отель ELOVOE</span><span class="ui-win__sub">Чебаркуль, лес у озера</span><span class="ui-win__st">Скидка</span><span class="ui-win__age"></span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="app__pane app__pane--open">
+          <div class="ui ui-panel hc">
+            <div class="hc__head"><p class="hc__title">Гостиница Славянка, Челябинск</p><p class="hc__addr">Челябинск, проспект Ленина</p></div>
+            <div class="hc__offer">
+              <div class="hc__row"><span class="hc__tag">Агрегатор: Отелло</span><span class="hc__ok">Актуально</span></div>
+              <p class="hc__name">Промокод Отелло на любые поездки</p>
+              <p class="hc__terms">Скидка 15&nbsp;%, но не больше 1&nbsp;000&nbsp;₽. Списание бонусами СберСпасибо до 99&nbsp;%.</p>
+              <div class="hc__code"><span>Ваш промокод</span><b>SH0TELTP0</b></div>
+              <span class="hc__btn">Скопировать промокод и открыть Отелло</span>
+              <p class="hc__date">Действует до 31.12.2026</p>
+            </div>
+            <div class="hc__calc">
+              <p class="hc__name">Расчёт скидки</p>
+              <div class="hc__calc-grid"><span>Стоимость проживания</span><b>15&nbsp;000&nbsp;₽</b><span>Ваша скидка</span><b>1&nbsp;000&nbsp;₽</b><span>К оплате</span><b>14&nbsp;000&nbsp;₽</b></div>
+            </div>
+            <div class="hc__offer">
+              <div class="hc__row"><span class="hc__tag">Агрегатор: Отелло</span><span class="hc__ok">Актуально</span></div>
+              <p class="hc__name">2&nbsp;000&nbsp;₽ за заказ от 40&nbsp;000&nbsp;₽</p>
+              <p class="hc__terms">На сайте и в приложении Отелло, бонусы СберСпасибо до 99&nbsp;%.</p>
+              <div class="hc__code"><span>Ваш промокод</span><b>2K40</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how" aria-labelledby="how-h" style="--hm: 2">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="how-h">Скидка на бронь в 3 шага</h2>
+        <p>Промокод вводится на Отелло при оформлении. Итоговую цену и лимит скидки Отелло показывает до оплаты.</p>
+      </div>
+      <div class="grid steps">
+        <article class="card card--row card--open span-4">
+          <span class="step-num">1</span>
+          <h3>Найдите гостиницу по названию</h3>
+          <p>Хватает части названия или улицы: подсказки появятся после трёх букв.</p>
+          <div class="panel"><div class="stage"><div class="at-rise fit" style="--fit-max:300px;--ax:max(20px, 50% - 150px);--ay:28px">
+            <div class="d-card mini">
+              <div class="mini__field">слав<i class="mini__caret"></i></div>
+              <div class="d-note__line"><i>⌂</i><span><b>Славянка</b>, Челябинск</span></div>
+              <div class="d-note__line"><i>⌂</i><span><b>Слав</b>яна, Тверь</span></div>
+            </div>
+          </div></div></div>
+        </article>
+        <article class="card card--row card--open span-4">
+          <span class="step-num">2</span>
+          <h3>Скопируйте промокод</h3>
+          <p>Кнопка на карточке копирует код и открывает Отелло в новой вкладке.</p>
+          <div class="panel"><div class="stage"><div class="at-rise fit" style="--fit-max:300px;--ax:max(20px, 50% - 150px);--ay:28px">
+            <div class="d-card mini">
+              <div class="d-card__row"><h4>SH0TELTP0</h4><span class="d-chip">Скопирован</span></div>
+              <div class="d-note__line"><i>✓</i><span><b>15&nbsp;%</b>, не больше 1&nbsp;000&nbsp;₽</span></div>
+              <div class="d-note__line"><i>✓</i><span>До 31.12.2026</span></div>
+            </div>
+          </div></div></div>
+        </article>
+        <article class="card card--row card--open span-4">
+          <span class="step-num">3</span>
+          <h3>Вставьте код при оплате</h3>
+          <p>Отелло пересчитает цену. Если тариф не подходит под акцию, сообщит до оплаты.</p>
+          <div class="panel"><div class="stage"><div class="at-rise fit" style="--fit-max:300px;--ax:max(20px, 50% - 150px);--ay:28px">
+            <div class="d-card mini">
+              <div class="d-card__row"><h4>Оплата на Отелло</h4><span class="d-chip">Применён</span></div>
+              <div class="d-note__line"><i>₽</i><span>Проживание <b>15&nbsp;000&nbsp;₽</b></span></div>
+              <div class="d-note__line"><i>−</i><span>Промокод <b>1&nbsp;000&nbsp;₽</b></span></div>
+            </div>
+          </div></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="commission" data-moment="letters-assemble" aria-labelledby="commission-h">
+    <div class="wrap">
+      <h2 class="mo-la__type" id="commission-h">Каталог без комиссии</h2>
+      <p class="mo-la__sub">Гость бронирует и платит на Отелло или на сайте гостиницы. Каталог не принимает оплату и не берёт процент ни с гостя, ни с отеля.</p>
+      <dl class="stats la-stats">
+        <div><dt>комиссия с брони</dt><dd class="t-stat">0&nbsp;%</dd></div>
+        <div><dt>гостиниц в каталоге</dt><dd class="t-stat">6&nbsp;030</dd></div>
+        <div><dt>городов и регионов</dt><dd class="t-stat">93</dd></div>
+        <div><dt>на публикацию карточки</dt><dd class="t-stat">24&nbsp;часа</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="hotels" aria-labelledby="hotels-h">
+    <div class="wrap">
+      <div class="grid grid--top fill">
+        <div class="span-4 stack-4 side-col">
+          <h2 id="hotels-h">Размещение гостиниц</h2>
+          <p>Акция для первых 100 гостиниц: кто подключится до 31 декабря 2026, получит прямое бронирование бесплатно и навсегда.</p>
+          <a class="link" href="https://promokod-otello.ru/dlya-oteley/">Прочитать условия размещения</a>
+          <div class="panel side-panel" role="img" aria-label="Заявка гостиницы: карточка проверена и опубликована за 24 часа, комиссия 0 ₽">
+            <div class="d-card mini side-mini" aria-hidden="true">
+              <div class="d-card__row"><h4>Заявка гостиницы</h4><span class="d-chip">Опубликована</span></div>
+              <div class="d-note__line"><i>✓</i><span>Карточка проверена <b>за 24 часа</b></span></div>
+              <div class="d-note__line"><i>✓</i><span>Ссылка на сайт гостиницы</span></div>
+              <div class="d-note__line"><i>✓</i><span>Комиссия с брони <b>0&nbsp;₽</b></span></div>
+            </div>
+          </div>
+        </div>
+        <article class="card card--plan span-4 start-5">
+          <h3>Базовая карточка</h3>
+          <p class="muted">Для гостиницы, которой нужна страница в каталоге</p>
+          <p class="t-stat">0&nbsp;₽</p><p class="t-small muted">навсегда</p>
+          <a class="btn btn--secondary" href="https://promokod-otello.ru/add-hotel/">Добавить гостиницу</a>
+          <ul class="checks">
+            <li>Карточка в каталоге города</li>
+            <li>Поиск по названию и адресу</li>
+            <li>Блок промокодов Отелло</li>
+          </ul>
+        </article>
+        <article class="card card--plan is-featured span-4 start-9">
+          <h3>С прямым бронированием</h3>
+          <p class="muted">Для гостиницы со своим сайтом или модулем брони</p>
+          <p class="t-stat">0&nbsp;₽</p><p class="t-small muted">навсегда, если подключиться до 31.12.2026</p>
+          <a class="btn btn--secondary" href="https://promokod-otello.ru/add-hotel/">Добавить гостиницу</a>
+          <ul class="checks">
+            <li>Ссылка на официальный сайт</li>
+            <li>Кнопка прямого бронирования</li>
+            <li>Приоритет в списке города</li>
+            <li>Витрина номеров и статистика просмотров</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-h" style="--hm: 2">
+    <div class="wrap">
+      <div class="grid grid--top fill">
+        <div class="span-5 stack-4 side-col">
+          <h2 id="faq-h">Вопросы о промокодах</h2>
+          <p>Не нашли ответ или промокод не сработал? Напишите, проверим ссылку и условия.</p>
+          <a class="link" href="https://promokod-otello.ru/kontakty/">Написать в поддержку</a>
+          <div class="panel side-panel" role="img" aria-label="Оформление брони на Отелло: промокод SPATPM применён, скидка 2 250 ₽">
+            <div class="d-card mini side-mini" aria-hidden="true">
+              <div class="d-card__row"><h4>Оформление брони</h4><span class="d-chip">Применён</span></div>
+              <div class="mini__field">SPATPM</div>
+              <div class="d-note__line"><span>Проживание</span><b class="num-r">15&nbsp;000&nbsp;₽</b></div>
+              <div class="d-note__line"><span>Скидка по промокоду</span><b class="num-r">−2&nbsp;250&nbsp;₽</b></div>
+              <div class="d-note__line"><span>К оплате</span><b class="num-r">12&nbsp;750&nbsp;₽</b></div>
+            </div>
+          </div>
+        </div>
+        <div class="faq span-6 start-7">
+          <div class="faq__item"><h3>Где взять промокод для гостиницы?</h3><p>На её карточке в каталоге. Найдите гостиницу поиском выше: у каждой акции указаны условия и срок.</p></div>
+          <div class="faq__item"><h3>Куда вводить промокод?</h3><p>На Отелло, в поле промокода при оформлении брони. Цена пересчитается до оплаты.</p></div>
+          <div class="faq__item"><h3>Почему скидка не видна сразу?</h3><p>Отелло применяет код на шаге оплаты и проверяет тариф. Если тариф не участвует в акции, сервис скажет об этом.</p></div>
+          <div class="faq__item"><h3>Можно ли платить бонусами СберСпасибо?</h3><p>Да, по большинству акций Отелло бонусами можно оплатить до 99&nbsp;% брони. Лимит указан на карточке.</p></div>
+          <div class="faq__item"><h3>Вы бронируете номера?</h3><p>Нет. Каталог не турагентство и не система бронирования: бронь и оплата проходят на Отелло или у гостиницы.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Промокод для вашей поездки</h2>
+        <p class="t-small muted">SPATPM: 15&nbsp;% на первое бронирование на Отелло, не больше 2&nbsp;500&nbsp;₽, до 31 декабря 2026.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="#search">Найти промокод<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top">В отели — дешевле!</a>
+          <p class="footer__lede">Каталог гостиниц России с промокодами Отелло.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Каталог</h3><ul><li><a href="https://promokod-otello.ru/hotels/">Все гостиницы</a></li><li><a href="#card">Карточка гостиницы</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Скидка</h3><ul><li><a href="#how">Как применить</a></li><li><a href="https://promokod-otello.ru/uslugi/">Услуги</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Гостиницам</h3><ul><li><a href="https://promokod-otello.ru/add-hotel/">Добавить гостиницу</a></li><li><a href="https://promokod-otello.ru/dlya-oteley/">Условия</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Вопросы</h3><ul><li><a href="#faq">Частые вопросы</a></li><li><a href="https://promokod-otello.ru/kontakty/">Контакты</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 В отели — дешевле! Каталог не является турагентством, туроператором, гостиницей или системой бронирования.</span>
+        <div class="socials"></div>
+        <span class="ad-mark">Реклама. ООО «ДубльГИС», ИНН 5405276278, erid 2VtzqwJcFe1</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+КАК ОТКРЫТЬ МАКЕТЫ НА СВОЁМ КОМПЬЮТЕРЕ
+
+1. Распакуйте архив в любую папку.
+2. Запустите файл для своей системы:
+   - Mac:     start-mac.command (двойной щелчок; если macOS не даёт открыть,
+              щёлкните правой кнопкой > «Открыть» > «Открыть»)
+   - Windows: start-windows.bat (двойной щелчок)
+   - Linux:   ./start-linux.sh
+3. Откроется браузер со страницей http://localhost:8765/ и ссылками на три варианта.
+   Чтобы остановить, закройте окно терминала.
+
+Нужен Python 3 (на Mac и Linux обычно уже есть; для Windows: python.org)
+или Node.js (nodejs.org).
+
+Просто открыть index.html двойным щелчком не получится: браузер не запускает
+скрипты страницы, открытой как файл, и анимации, меню и часть кнопок не заработают.
+
+Без скриптов, вручную: в папке с макетами выполните
+   python3 -m http.server 8765
+и откройте http://localhost:8765/
+
+---
+HOW TO RUN: unzip, then double-click start-mac.command (Mac) or start-windows.bat
+(Windows), or run ./start-linux.sh. It serves the folder at http://localhost:8765/
+and opens it. Needs Python 3 or Node.js.
