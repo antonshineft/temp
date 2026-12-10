@@ -1,0 +1,40 @@
+/* Поиск промокода на главной. Классы и id те же, что у плагина сайта (home-promo-*),
+   поэтому его скрипт работает с новой разметкой без правок. Цвета и размеры берутся из токенов
+   страницы (system.css), так что файл один на все три варианта. */
+.home-promo-search-wrap { position: relative; width: 100%; max-width: 560px; }
+.home-promo-search-form { display: grid; gap: var(--s-2); }
+.home-promo-search-form label { font: 500 var(--t-label, 13px)/1.3 var(--font-text); color: var(--muted); }
+.search__row { display: flex; gap: var(--s-2); }
+.home-promo-search-input {
+  flex: 1 1 auto; min-width: 0; height: var(--btn-h, 48px); padding: 0 var(--s-4);
+  font: 400 16px/1 var(--font-text); color: var(--ink); background: var(--bg);
+  border: 1px solid var(--line-strong); border-radius: var(--r-btn, var(--r-sm));
+}
+.home-promo-search-input::placeholder { color: var(--muted); opacity: 1; }
+.home-promo-search-input:focus-visible { outline: 2px solid var(--action); outline-offset: 2px; border-color: var(--action); }
+.home-promo-search-input::-webkit-search-cancel-button { cursor: pointer; }
+.home-promo-search-button { flex: none; }
+.home-promo-result {
+  margin-top: var(--s-3); padding: var(--s-4); background: var(--bg); color: var(--ink);
+  border: 1px solid var(--line-strong); border-radius: var(--r-md);
+  font: 400 16px/1.5 var(--font-text);
+}
+.home-promo-result[hidden] { display: none; }
+.home-promo-result-line { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-3); }
+.home-promo-separator { display: none; }
+.home-promo-hotel { flex-basis: 100%; font-weight: 500; color: var(--ink); text-decoration: none; }
+.home-promo-hotel:hover { text-decoration: underline; }
+.home-promo-label { color: var(--muted); }
+.home-promo-code { font: 500 18px/1 var(--font-mono, var(--font-text)); letter-spacing: .06em; }
+.home-promo-copy {
+  min-height: 44px; padding: 0 var(--s-4); font: 500 14px/1 var(--font-text); color: var(--ink);
+  background: transparent; border: 1px solid var(--line-strong); border-radius: var(--r-btn, var(--r-sm)); cursor: pointer;
+}
+.home-promo-copy:disabled { opacity: .7; cursor: default; }
+.home-promo-booking, .home-promo-otello-search, .home-promo-add { color: var(--action); font-weight: 500; text-underline-offset: 3px; min-height: 44px; display: inline-flex; align-items: center; }
+.home-promo-result-not-found > span:first-child { flex-basis: 100%; }
+.home-promo-empty { color: var(--muted); }
+@media (max-width: 639px) {
+  .search__row { flex-direction: column; }
+  .home-promo-search-button { width: 100%; }
+}
