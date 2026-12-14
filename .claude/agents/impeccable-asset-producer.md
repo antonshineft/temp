@@ -1,5 +1,6 @@
 ---
 name: impeccable-asset-producer
+tools: Read, Write, Bash, Glob
 description: Produces clean reusable raster assets from approved Impeccable mock references without redesigning the direction.
 model: inherit
 effort: medium

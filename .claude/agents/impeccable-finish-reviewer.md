@@ -1,5 +1,6 @@
 ---
 name: impeccable-finish-reviewer
+tools: Read, Glob, Grep
 description: Reviews a finished Impeccable build against its direction contract, the approved comp, and the chosen world's quality bar, returning an ordered list of material fixes.
 disallowedTools: Write, Edit, NotebookEdit
 model: inherit

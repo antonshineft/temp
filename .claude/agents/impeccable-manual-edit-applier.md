@@ -1,5 +1,6 @@
 ---
 name: impeccable-manual-edit-applier
+tools: Read, Edit, Write, Glob, Grep, Bash
 description: Applies leased Impeccable live manual copy-edit batches to source and returns canonical Apply results.
 model: inherit
 effort: medium
