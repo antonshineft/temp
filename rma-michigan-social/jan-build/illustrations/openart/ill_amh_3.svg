@@ -1,0 +1,190 @@
+<svg width="2304" height="1296" viewBox="0 0 2304 1296" xmlns="http://www.w3.org/2000/svg">
+  <rect width="2304" height="1296" fill="#FFFFFF" />
+  <g id="ovary">
+    <ellipse cx="1152" cy="647" rx="928" ry="540" fill="#DCE5F3" stroke="#003887" stroke-width="8" stroke-linejoin="round" />
+    <g id="primordial-follicles" fill="#FFFFFF" stroke="#003887" stroke-width="8">
+      <circle cx="414" cy="461" r="34" />
+      <circle cx="462" cy="368" r="29" />
+      <circle cx="534" cy="286" r="29" />
+      <circle cx="625" cy="230" r="30" />
+      <circle cx="719" cy="202" r="29" />
+      <circle cx="817" cy="189" r="29" />
+      <circle cx="913" cy="184" r="29" />
+      <circle cx="352" cy="565" r="31" />
+      <circle cx="341" cy="663" r="28" />
+      <circle cx="365" cy="761" r="28" />
+      <circle cx="412" cy="850" r="29" />
+      <circle cx="489" cy="956" r="28" />
+    </g>
+    <g fill="#003887">
+      <circle cx="414" cy="461" r="13" />
+      <circle cx="462" cy="368" r="11" />
+      <circle cx="534" cy="286" r="11" />
+      <circle cx="625" cy="230" r="12" />
+      <circle cx="719" cy="202" r="11" />
+      <circle cx="817" cy="189" r="11" />
+      <circle cx="913" cy="184" r="11" />
+      <circle cx="352" cy="565" r="12" />
+      <circle cx="341" cy="663" r="11" />
+      <circle cx="365" cy="761" r="11" />
+      <circle cx="412" cy="850" r="11" />
+      <circle cx="489" cy="956" r="11" />
+    </g>
+    <g id="small-antral-follicles">
+      <g transform="translate(825 365)">
+        <circle r="65" fill="#FFFFFF" />
+        <g fill="#FFFFFF" stroke="#003887" stroke-width="4">
+          <circle cx="-14" cy="48" r="8" /><circle cy="49" r="8" /><circle cx="14" cy="48" r="8" />
+          <circle cx="-8" cy="36" r="8" /><circle cx="7" cy="36" r="8" />
+        </g>
+        <circle r="65" fill="none" stroke="#003887" stroke-width="20" />
+        <circle r="65" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-dasharray="0.1 17" />
+        <circle cx="22" cy="23" r="17" fill="#FFFFFF" stroke="#003887" stroke-width="5" />
+        <circle cx="22" cy="23" r="6" fill="#003887" />
+      </g>
+      <g transform="translate(1165 310)">
+        <circle r="65" fill="#FFFFFF" />
+        <g fill="#FFFFFF" stroke="#003887" stroke-width="4">
+          <circle cx="-14" cy="48" r="8" /><circle cy="49" r="8" /><circle cx="14" cy="48" r="8" />
+          <circle cx="-8" cy="36" r="8" /><circle cx="7" cy="36" r="8" />
+        </g>
+        <circle r="65" fill="none" stroke="#003887" stroke-width="20" />
+        <circle r="65" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-dasharray="0.1 17" />
+        <circle cx="22" cy="23" r="17" fill="#FFFFFF" stroke="#003887" stroke-width="5" />
+        <circle cx="22" cy="23" r="6" fill="#003887" />
+      </g>
+      <g transform="translate(1505 350)">
+        <circle r="65" fill="#FFFFFF" />
+        <g fill="#FFFFFF" stroke="#003887" stroke-width="4">
+          <circle cx="-14" cy="48" r="8" /><circle cy="49" r="8" /><circle cx="14" cy="48" r="8" />
+          <circle cx="-8" cy="36" r="8" /><circle cx="7" cy="36" r="8" />
+        </g>
+        <circle r="65" fill="none" stroke="#003887" stroke-width="20" />
+        <circle r="65" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-dasharray="0.1 17" />
+        <circle cx="22" cy="23" r="17" fill="#FFFFFF" stroke="#003887" stroke-width="5" />
+        <circle cx="22" cy="23" r="6" fill="#003887" />
+      </g>
+      <g transform="translate(630 515)">
+        <circle r="65" fill="#FFFFFF" />
+        <g fill="#FFFFFF" stroke="#003887" stroke-width="4">
+          <circle cx="-14" cy="48" r="8" /><circle cy="49" r="8" /><circle cx="14" cy="48" r="8" />
+          <circle cx="-8" cy="36" r="8" /><circle cx="7" cy="36" r="8" />
+        </g>
+        <circle r="65" fill="none" stroke="#003887" stroke-width="20" />
+        <circle r="65" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-dasharray="0.1 17" />
+        <circle cx="22" cy="23" r="17" fill="#FFFFFF" stroke="#003887" stroke-width="5" />
+        <circle cx="22" cy="23" r="6" fill="#003887" />
+      </g>
+      <g transform="translate(960 510)">
+        <circle r="65" fill="#FFFFFF" />
+        <g fill="#FFFFFF" stroke="#003887" stroke-width="4">
+          <circle cx="-14" cy="48" r="8" /><circle cy="49" r="8" /><circle cx="14" cy="48" r="8" />
+          <circle cx="-8" cy="36" r="8" /><circle cx="7" cy="36" r="8" />
+        </g>
+        <circle r="65" fill="none" stroke="#003887" stroke-width="20" />
+        <circle r="65" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-dasharray="0.1 17" />
+        <circle cx="22" cy="23" r="17" fill="#FFFFFF" stroke="#003887" stroke-width="5" />
+        <circle cx="22" cy="23" r="6" fill="#003887" />
+      </g>
+      <g transform="translate(1290 500)">
+        <circle r="65" fill="#FFFFFF" />
+        <g fill="#FFFFFF" stroke="#003887" stroke-width="4">
+          <circle cx="-14" cy="48" r="8" /><circle cy="49" r="8" /><circle cx="14" cy="48" r="8" />
+          <circle cx="-8" cy="36" r="8" /><circle cx="7" cy="36" r="8" />
+        </g>
+        <circle r="65" fill="none" stroke="#003887" stroke-width="20" />
+        <circle r="65" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-dasharray="0.1 17" />
+        <circle cx="22" cy="23" r="17" fill="#FFFFFF" stroke="#003887" stroke-width="5" />
+        <circle cx="22" cy="23" r="6" fill="#003887" />
+      </g>
+      <g transform="translate(1650 500)">
+        <circle r="65" fill="#FFFFFF" />
+        <g fill="#FFFFFF" stroke="#003887" stroke-width="4">
+          <circle cx="-14" cy="48" r="8" /><circle cy="49" r="8" /><circle cx="14" cy="48" r="8" />
+          <circle cx="-8" cy="36" r="8" /><circle cx="7" cy="36" r="8" />
+        </g>
+        <circle r="65" fill="none" stroke="#003887" stroke-width="20" />
+        <circle r="65" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-dasharray="0.1 17" />
+        <circle cx="22" cy="23" r="17" fill="#FFFFFF" stroke="#003887" stroke-width="5" />
+        <circle cx="22" cy="23" r="6" fill="#003887" />
+      </g>
+      <g transform="translate(700 690)">
+        <circle r="65" fill="#FFFFFF" />
+        <g fill="#FFFFFF" stroke="#003887" stroke-width="4">
+          <circle cx="-14" cy="48" r="8" /><circle cy="49" r="8" /><circle cx="14" cy="48" r="8" />
+          <circle cx="-8" cy="36" r="8" /><circle cx="7" cy="36" r="8" />
+        </g>
+        <circle r="65" fill="none" stroke="#003887" stroke-width="20" />
+        <circle r="65" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-dasharray="0.1 17" />
+        <circle cx="22" cy="23" r="17" fill="#FFFFFF" stroke="#003887" stroke-width="5" />
+        <circle cx="22" cy="23" r="6" fill="#003887" />
+      </g>
+      <g transform="translate(1030 690)">
+        <circle r="65" fill="#FFFFFF" />
+        <g fill="#FFFFFF" stroke="#003887" stroke-width="4">
+          <circle cx="-14" cy="48" r="8" /><circle cy="49" r="8" /><circle cx="14" cy="48" r="8" />
+          <circle cx="-8" cy="36" r="8" /><circle cx="7" cy="36" r="8" />
+        </g>
+        <circle r="65" fill="none" stroke="#003887" stroke-width="20" />
+        <circle r="65" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-dasharray="0.1 17" />
+        <circle cx="22" cy="23" r="17" fill="#FFFFFF" stroke="#003887" stroke-width="5" />
+        <circle cx="22" cy="23" r="6" fill="#003887" />
+      </g>
+      <g transform="translate(1360 690)">
+        <circle r="65" fill="#FFFFFF" />
+        <g fill="#FFFFFF" stroke="#003887" stroke-width="4">
+          <circle cx="-14" cy="48" r="8" /><circle cy="49" r="8" /><circle cx="14" cy="48" r="8" />
+          <circle cx="-8" cy="36" r="8" /><circle cx="7" cy="36" r="8" />
+        </g>
+        <circle r="65" fill="none" stroke="#003887" stroke-width="20" />
+        <circle r="65" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-dasharray="0.1 17" />
+        <circle cx="22" cy="23" r="17" fill="#FFFFFF" stroke="#003887" stroke-width="5" />
+        <circle cx="22" cy="23" r="6" fill="#003887" />
+      </g>
+      <g transform="translate(1660 700)">
+        <circle r="65" fill="#FFFFFF" />
+        <g fill="#FFFFFF" stroke="#003887" stroke-width="4">
+          <circle cx="-14" cy="48" r="8" /><circle cy="49" r="8" /><circle cx="14" cy="48" r="8" />
+          <circle cx="-8" cy="36" r="8" /><circle cx="7" cy="36" r="8" />
+        </g>
+        <circle r="65" fill="none" stroke="#003887" stroke-width="20" />
+        <circle r="65" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-dasharray="0.1 17" />
+        <circle cx="22" cy="23" r="17" fill="#FFFFFF" stroke="#003887" stroke-width="5" />
+        <circle cx="22" cy="23" r="6" fill="#003887" />
+      </g>
+      <g transform="translate(865 900)">
+        <circle r="65" fill="#FFFFFF" />
+        <g fill="#FFFFFF" stroke="#003887" stroke-width="4">
+          <circle cx="-14" cy="48" r="8" /><circle cy="49" r="8" /><circle cx="14" cy="48" r="8" />
+          <circle cx="-8" cy="36" r="8" /><circle cx="7" cy="36" r="8" />
+        </g>
+        <circle r="65" fill="none" stroke="#003887" stroke-width="20" />
+        <circle r="65" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-dasharray="0.1 17" />
+        <circle cx="22" cy="23" r="17" fill="#FFFFFF" stroke="#003887" stroke-width="5" />
+        <circle cx="22" cy="23" r="6" fill="#003887" />
+      </g>
+      <g transform="translate(1185 935)">
+        <circle r="65" fill="#FFFFFF" />
+        <g fill="#FFFFFF" stroke="#003887" stroke-width="4">
+          <circle cx="-14" cy="48" r="8" /><circle cy="49" r="8" /><circle cx="14" cy="48" r="8" />
+          <circle cx="-8" cy="36" r="8" /><circle cx="7" cy="36" r="8" />
+        </g>
+        <circle r="65" fill="none" stroke="#003887" stroke-width="20" />
+        <circle r="65" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-dasharray="0.1 17" />
+        <circle cx="22" cy="23" r="17" fill="#FFFFFF" stroke="#003887" stroke-width="5" />
+        <circle cx="22" cy="23" r="6" fill="#003887" />
+      </g>
+      <g transform="translate(1510 900)">
+        <circle r="65" fill="#FFFFFF" />
+        <g fill="#FFFFFF" stroke="#003887" stroke-width="4">
+          <circle cx="-14" cy="48" r="8" /><circle cy="49" r="8" /><circle cx="14" cy="48" r="8" />
+          <circle cx="-8" cy="36" r="8" /><circle cx="7" cy="36" r="8" />
+        </g>
+        <circle r="65" fill="none" stroke="#003887" stroke-width="20" />
+        <circle r="65" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-dasharray="0.1 17" />
+        <circle cx="22" cy="23" r="17" fill="#FFFFFF" stroke="#003887" stroke-width="5" />
+        <circle cx="22" cy="23" r="6" fill="#003887" />
+      </g>
+    </g>
+  </g>
+</svg>
