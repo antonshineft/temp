@@ -16,10 +16,13 @@ Client feedback asked for a gentler tone than "Sending a Little Holiday Cheer!".
 
 - **Copy:** taken from the client's example revision, word for word: "We're Still Here" and "Cycles don't pause for the holidays, and neither does our care." There are no exclamation marks, gifts or sign-off. The caption wasn't received, so the wording still needs checking against it.
 - **Type:** the current brand set, CenturyExpd BT Roman 96 and Hanken Grotesk 40, white on navy #003887. The example's Lora and greyer navy weren't used. The body breaks after "holidays,".
-- **A · team member photo** (`…_Holiday still here_A (team photo)`): follows the example. A photo slot on top (0–760) and a navy panel below with the text, and the white logo at (440, 1140).
-  - The slot is a marked placeholder. RMA's photo goes there; no stock or AI person stands in for the team.
-  - Real RMA staff photos already in the file, if RMA wants one of them: Dr. Jenny S. George (from the Sept spotlight), and eight nurses from the December nurses post (Ashley L., Courtney S., Kayla J., Kayla R., Lauren T., Sarah H., Taylor J., Taylor S.).
-  - The photo blends into the navy over y 520–760 with a soft linear fade. Once the photo is placed, refit it as a radial that clears the person, as on the January covers.
+- **A · team collage** (`…_Holiday still here_A (team collage)`): follows the example, with the team on top and a navy panel holding the text below, and the white logo at (440, 1140).
+  - The six physicians' portraits from [rmami.com/about-reproductive-medicine-of-michigan.html](https://www.rmami.com/about-reproductive-medicine-of-michigan.html), with backgrounds removed: Drs. Brad Miller and Molly Moravek in the back row, and Drs. Annette Lee, Jenny George, Dana Siegel and Lynda Wolf in front.
+  - Head sizes were matched across the six, and Dr. Moravek's portrait (seated at a table) was cropped to her upper body.
+  - Each cut-out is its own layer, so people can be moved, reordered or removed. They sit on a mist background.
+  - The bottom of each portrait is feathered so the group runs into the navy fade (y 430–720) without hard edges.
+  - Three of the website portraits are only 500 px square (Drs. George, Lee and Wolf). They are sharp at this size, but larger originals from RMA would print better.
+  - Dr. Siegel's portrait was shot against a sunset, so her hair carries a warm rim light.
 - **B · no team photo** (`…_Holiday still here_B (no team photo)`): the fallback if no photo comes.
   - Photo: [Pexels 4946941](https://www.pexels.com/photo/coniferous-trees-covered-with-snow-in-sunny-winter-day-4946941/), snowy pines with soft sun and a footpath. It is cool-toned, with nothing festive in it.
   - A radial navy fade stays clear around the sun and goes navy under the text.
