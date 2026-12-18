@@ -10,6 +10,35 @@ Figma: Sandbox page, title "December batch — RMA of Michigan" (node 316:15684)
 - Each asset has rows A / B / C.
 - Frames are named `RMA Michigan_Instagram_Dec_<asset>_<version>_<slide>`.
 
+## Dec 18: Holiday post, gentler revision (for review)
+
+Client feedback asked for a gentler tone than "Sending a Little Holiday Cheer!". Four new frames sit to the right of `RMA Michigan_Instagram_Dec_Holiday cheer_A` on the Sandbox page. The original is unchanged.
+
+- **Copy:** taken from the client's example revision, word for word: "We're Still Here" and "Cycles don't pause for the holidays, and neither does our care." There are no exclamation marks, gifts or sign-off. The caption wasn't received, so the wording still needs checking against it.
+- **Type:** the current brand set, CenturyExpd BT Roman 96 and Hanken Grotesk 40, white on navy #003887. The example's Lora and greyer navy weren't used. The body breaks after "holidays,".
+- **A · team member photo** (`…_Holiday still here_A (team photo)`): follows the example. A photo slot on top (0–760) and a navy panel below with the text, and the white logo at (440, 1140).
+  - The slot is a marked placeholder. RMA's photo goes there; no stock or AI person stands in for the team.
+  - Real RMA staff photos already in the file, if RMA wants one of them: Dr. Jenny S. George (from the Sept spotlight), and eight nurses from the December nurses post (Ashley L., Courtney S., Kayla J., Kayla R., Lauren T., Sarah H., Taylor J., Taylor S.).
+  - The photo blends into the navy over y 520–760 with a soft linear fade. Once the photo is placed, refit it as a radial that clears the person, as on the January covers.
+- **B · no team photo** (`…_Holiday still here_B (no team photo)`): the fallback if no photo comes.
+  - Photo: [Pexels 4946941](https://www.pexels.com/photo/coniferous-trees-covered-with-snow-in-sunny-winter-day-4946941/), snowy pines with soft sun and a footpath. It is cool-toned, with nothing festive in it.
+  - A radial navy fade stays clear around the sun and goes navy under the text.
+- **C · window** (`…_Holiday still here_C (window)`), added on request:
+  - Photo: [Pexels 30185616](https://www.pexels.com/photo/winter-view-through-a-snowy-window-in-sweden-30185616/), a snowy view through a cottage window with a lamp and a plant on the sill. It feels like home.
+  - The text sits at the top, on navy over the ceiling and the top panes, with the logo glow from Egg Freezing A_1 at the bottom.
+  - A small figurine on the sill is barely visible under the navy; it could be retouched out.
+- **D · frosted branches** (`…_Holiday still here_D (frosted branches)`), added on request:
+  - Photo: [Pexels 19948216](https://www.pexels.com/photo/view-of-frosty-tree-branches-against-a-clear-blue-sky-19948216/), frosted branches against a clear blue sky. This is the most minimal of the four.
+  - The text sits on the sky, deepened to navy at the top, with the same logo glow.
+- **Contrast** (measured on the renders, glyphs masked):
+  - A: 11:1 throughout
+  - B: headline 6.9:1, body 9.7:1, behind the logo 10.5:1
+  - C: headline 11.2:1, body 7.3:1, logo 11.1:1
+  - D: headline 10.7:1, body 10.1:1, logo 8.6:1
+- **Flag:** "neither does our care" could read as a promise of full availability. The Holiday Office Reminder post carries "[Closed]" placeholder rows, so RMA should confirm the two posts agree.
+- **Checks:** Taste Engine `lookup_slop` is no longer available, and Impeccable wasn't run on this revision.
+- **Preview:** `previews/dec-w8-holiday-still-here-A-D.png` (before, then A–D).
+
 ## Status
 
 | Week | Asset | Status |
